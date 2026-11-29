@@ -10,4 +10,5 @@ alt: "One small pale mushroom seen from above, its cap finely striated from the 
 order: 112
 competitions: [DCC, WNPA, IPF-Nature]
 subjects: [Fungi, Woodland]
+unlisted: true
 ---
