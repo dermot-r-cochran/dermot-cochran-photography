@@ -516,6 +516,31 @@ look like camera shake at 100%; check a cable or a sign edge before calling
 shake. And the park comes before the streets: the OPW gates close at dusk,
 which orders the outing on its own.
 
+**The first frame of the day is the check, not the shot** (added 29 November
+2026, from this card). The day's first exposure went out at f/9 — the
+aperture the dial was left at from an earlier use — which at the ISO 1600
+ceiling meant 1/6 s in grey daylight. The subject was the best moment of the
+afternoon, someone feeding the pigeons with the birds rising around her, and
+it was gone to whole-frame blur before the setting was noticed, with AF-S
+single point still hunting for its lock in the flat light. Aperture priority
+carries yesterday's aperture into today without comment — the f/29 herring
+gull was the same slip at the other end — so a test frame inside the gate,
+with one glance at aperture, ISO and shutter, costs ten seconds and is the
+only real defence. Every frame after the first was at f/1.8.
+
+**For an outing planned around low light, the 50 mm on the D7200 is worth a
+home swap.** The split that keeps the 18-400 on the D7200 exists to avoid
+lens changes in the field; a swap at home the night before is a different
+risk. The dust caution behind the split is earned — the old sensor spot
+arrived in the lens-change era — but indoors in still air, camera off, mount
+facing down, caps to hand, a swap is over in seconds, and a speck that does
+land is findable (one f/16 frame at a blank sky) and removable, where a
+missed blue-hour outing is not. The pairing gives the same f/1.8 glass about
+two stops more usable ISO for the blue-hour frames, and an AF module that
+locks in light where the D3100's hunts — part of how the pigeon moment was
+lost. The D3100 + 50 mm stays the light walk-around default; the swap earns
+its place when the outing is after dark from the start.
+
 ## Saturday Shutters venues ruled out
 
 Places a Saturday Shutters outing should not be planned for, with the
