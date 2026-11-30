@@ -15,3 +15,7 @@ comments: false
   for non-commercial purposes; a licence for any other use is arranged by email. Comments on a
   photograph are welcome on the page itself, where the discussion box is open.
 </p>
+<p>
+  If you believe you appear in a photograph here and would like it changed or taken down, write
+  to the same address and it will be dealt with promptly.
+</p>
