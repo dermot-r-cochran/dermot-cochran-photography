@@ -552,6 +552,24 @@ nothing about the pixels that remain.
   against a sunrise, strangers a hundred metres off, a walker ten pixels tall at
   the end of a path. `poolbeg-watchers-at-sunrise` is published on exactly this
   basis.
+- **One exception: a street or documentary photograph taken with clear
+  permission** (Dermot, 30 November 2026, verbatim: *"If I took a street or
+  documentary photo with clear permission and decided it had enough artistic
+  merit then it might also appear on my site, but no one should appear by
+  accident."*). A recognisable person may appear only when all three hold:
+  the person gave clear permission for the photograph; Dermot himself decides
+  it has the artistic merit to go up (a taste call that is his alone, never
+  proposed on a frame's behalf); and it is a deliberate street or documentary
+  picture of that person, not a frame they wandered into. Everyone else in it
+  is still cropped, blurred or left in the folder. The permission record is
+  kept on the desktop, never in this repository, since issues and commits are
+  public and the permission is personal data. The exception does not reach
+  family and friends (next point).
+- **No one appears by accident.** The exception is the only route in; a
+  recognisable stranger with no recorded permission is cropped, blurred or the
+  frame stays off the site, however good it is. The Contact page tells anyone
+  who believes they appear how to ask for a change or a take-down (30 November
+  2026): re-crop or blur the image, or unlist the page; pages are never deleted.
 - **Family and friends are never published at all**, recognisable or not. This
   is a category rule and not a permission question: don't propose asking them.
 - **Check the frame, not the title.** People hide at the far end of paths, in
