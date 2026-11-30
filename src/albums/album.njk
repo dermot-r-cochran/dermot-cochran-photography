@@ -14,6 +14,14 @@ comments: true
 eleventyComputed:
   title: "{{ group.key }}"
   description: "The {{ group.key }} album."
+  # An album of one or two photographs stays on the site and in the Albums
+  # list, but asks search engines not to index it and leaves the sitemap.
+  # Google read such a page as empty and flagged five of them "Soft 404"
+  # (14 November 2026); the photographs are indexed on their own pages, which
+  # is where the content is. A third photograph makes the album indexable
+  # again with no edit. "yes" or "", because computed values are strings and
+  # an empty string is falsy in Nunjucks (base.njk, sitemap.njk).
+  noindex: "{% if group.items.length <= 2 %}yes{% endif %}"
 ---
 <h1 class="page-title">{{ group.key }}</h1>
 <p class="page-intro"><a href="/albums/">All albums</a></p>

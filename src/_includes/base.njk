@@ -7,8 +7,10 @@
   {#- What this domain is serving; also at /version.txt. See src/_data/build.js. -#}
   <meta name="site-version" content="{{ build.version }}" />
   {#- An unlisted photo keeps its URL for anyone who has it, but asks search
-      engines not to index it, since it is in no gallery or sitemap either. -#}
-  {%- if unlisted %}
+      engines not to index it, since it is in no gallery or sitemap either.
+      `noindex` does the same for a page that is listed but too thin to
+      index: an album of one or two photographs (src/albums/album.njk). -#}
+  {%- if unlisted or noindex %}
   <meta name="robots" content="noindex" />
   {%- endif %}
   <title>{% if title %}{{ title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
