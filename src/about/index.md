@@ -11,8 +11,8 @@ description: "About Dermot R. Cochran, photographer."
   He is a member of Dublin Camera Club.
 </p>
 <p>
-  Outside of photography and engineering, he writes <em>Fian Ilchruinne</em>, a multi-viewpoint
-  hard-science-fiction novel, at
+  Outside photography and engineering, he writes <em>Fian Ilchruinne</em>, a multi-viewpoint
+  hard-science-fiction series, at
   <a href="https://fianilchruinne.com">fianilchruinne.com</a>.
 </p>
 <p>
