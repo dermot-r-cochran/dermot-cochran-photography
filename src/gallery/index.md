@@ -6,13 +6,14 @@ comments: true
 ---
 <h1 class="page-title">Gallery</h1>
 <p class="page-intro">
-  A selection of recent nature, wildlife, landscape, and macro photography, with the
-  occasional architecture shot. Browse by
+  Every photograph on the site: nature, wildlife, landscape and macro, with the occasional
+  architecture shot. For a shorter pick, start with <a href="/selected/">Selected</a>. Browse by
   <a href="/category/">category</a>, <a href="/country/">country</a>,
   <a href="/location/">location</a>, <a href="/year/">year</a>,
   <a href="/albums/">album</a>, or <a href="/subjects/">subject</a> — or see
   the plants and fungi split into
-  <a href="/wild-or-cultivated/">wild and cultivated</a>.
+  <a href="/wild-or-cultivated/">wild and cultivated</a>, and the places into
+  <a href="/natural-or-built/">natural and built</a>.
 </p>
 
 <ul class="gallery-grid">

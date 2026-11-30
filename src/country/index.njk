@@ -1,9 +1,9 @@
 ---
 layout: base.njk
-title: "Countries"
-description: "Browse photos by country."
+title: "Countries and waters"
+description: "Browse photos by country, or by the sea they were taken on."
 ---
-<h1 class="page-title">Countries</h1>
+<h1 class="page-title">Countries and waters</h1>
 <ul class="archive-list">
 {% for group in collections.photoCountries %}
   <li><a href="/country/{{ group.slug }}/">{{ group.key }}</a> <span class="archive-list__count">({{ group.items.length }})</span></li>

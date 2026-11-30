@@ -401,7 +401,7 @@ Wildlife was 65 photos with nothing between it and a 29-photo album. So:
   cultivated**: it is a scope laid over the subjects, not the subject itself
   (Flowers holds both a spear thistle and a dahlia), and the rows are grouped
   so the four that describe the picture — Category, Subjects, Wild or
-  cultivated, Setting — come before the four that describe the outing.
+  cultivated, Natural or built — come before the four that describe the outing.
 
 **Wild vs cultivated is derived too.** No field for it either.
 `/wild-or-cultivated/` reads `competitions:` — `IPF-Nature` bans cultivated
@@ -686,7 +686,7 @@ the title alone (Sunset at Sea is DCC-only for exactly that reason).
 ## Natural / Altered / Built
 
 A second derived facet alongside wild-or-cultivated, added 15 August 2026.
-`/natural-or-built/`, plus a Setting row on each photo page.
+`/natural-or-built/`, plus a row on each photo page, labelled "Natural or built" since 30 November 2026 (it was "Setting", which a visitor could not connect to the page).
 
 **It describes the ENVIRONMENT, never the subject standing in it** (Dermot's
 wording, and the distinction the whole thing turns on). Natural *environment*,
