@@ -16,8 +16,8 @@ description: "About Dermot R. Cochran, photographer."
   <a href="https://fianilchruinne.com">fianilchruinne.com</a>.
 </p>
 <p>
-  He is also writing two small browser games about wildlife photography, both drawn from the
-  outings on this site and both works in progress:
+  He has also written two small browser games about wildlife photography, both drawn from the
+  outings on this site and both finished:
   <a href="https://dermot-r-cochran.github.io/photo-safari-tutorial-game/">Photo Safari</a>, a
   tutorial that puts the field's choices to you and develops the frame you would have got, and
   <a href="https://dermot-r-cochran.github.io/photo-safari-range/">Photo Safari Range</a>, an
