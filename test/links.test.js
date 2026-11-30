@@ -217,6 +217,25 @@ test("checkListing catches an unlisted page in the sitemap", () => {
   );
 });
 
+test("checkListing lets the Albums list link to a noindexed small album, but not the sitemap name it", () => {
+  const smallAlbum = {
+    "albums/index.html": '<main id="main-content"><a href="/albums/skagen-may-2026/">Skagen</a></main>',
+    "albums/skagen-may-2026/index.html":
+      NOINDEX + '<main id="main-content"><a href="/photos/the-path/">The Path</a><a href="/photos/the-far-shore/">The Far Shore</a></main>',
+  };
+  assert.deepEqual(
+    checkListing(listedSite(smallAlbum)).map((p) => `${p.file}: ${p.value}`),
+    ["albums/skagen-may-2026/index.html: /photos/the-far-shore/"]
+  );
+  const sitemap = SITEMAP.replace("</urlset>", "<url><loc>https://dermotcochran.com/albums/skagen-may-2026/</loc></url></urlset>");
+  assert.deepEqual(
+    checkListing(listedSite({ ...smallAlbum, "albums/skagen-may-2026/index.html": NOINDEX, "sitemap.xml": sitemap })).map(
+      (p) => `${p.file}: ${p.reason}`
+    ),
+    ["sitemap.xml: the sitemap names an unlisted (noindex) page"]
+  );
+});
+
 test("checkListing lets one unlisted page link to another, and needs no sitemap", () => {
   const twoUnlisted = {
     "photos/the-far-shore/index.html":
