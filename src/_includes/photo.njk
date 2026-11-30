@@ -71,7 +71,7 @@ eleventyComputed:
     {% set place = { category: category, competitions: competitions, setting: setting } | naturalOrBuilt %}
     {% if place %}
     <div class="photo-meta__row">
-      <dt>Setting</dt>
+      <dt>Natural or built</dt>
       <dd>{% if collections.photoNaturalOrBuilt | hasGroup(place) %}<a href="/natural-or-built/{{ place | slugify }}/">{{ place }}</a>{% else %}{{ place }}{% endif %}</dd>
     </div>
     {% endif %}

@@ -11,7 +11,7 @@ description: "Licensing for the photographs and the site code."
 
 <h2>Photographs and the writing about them</h2>
 <p>
-  Every photograph on this site (<code>src/images/photos/</code> in the site's repository), and
+  Every photograph on this site, and
   the writing about them (each photograph's title, alt text and note, and the About page), is
   licensed under
   <strong>Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International</strong>

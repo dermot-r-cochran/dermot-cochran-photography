@@ -4,8 +4,21 @@ title: "Categories"
 description: "Browse photos by category."
 ---
 <h1 class="page-title">Categories</h1>
+<p class="page-intro">
+  Each photograph sits in one category, chosen by what the frame is and where it was made.
+</p>
+{% set blurbs = {
+  "Wildlife": "Free-living animals in wild country, with no human element in the frame.",
+  "Urban Wildlife": "Free-living animals in a built or urban setting.",
+  "Landscape": "The land, the coast and the sky as the subject.",
+  "Architecture": "Buildings, bridges and other built structures.",
+  "Nature": "Plants, fungi and small natural subjects seen up close, short of true macro.",
+  "Macro": "Very close work, where a small subject fills the frame at or near life size.",
+  "Documentary": "Wildlife and places with people or the hand of man in the picture.",
+  "Creative": "Composites, panels, abstracts and other constructed or expressive pictures."
+} %}
 <ul class="archive-list">
 {% for group in collections.photoCategorys %}
-  <li><a href="/category/{{ group.slug }}/">{{ group.key }}</a> <span class="archive-list__count">({{ group.items.length }})</span></li>
+  <li><a href="/category/{{ group.slug }}/">{{ group.key }}</a> <span class="archive-list__count">({{ group.items.length }})</span>{% if blurbs[group.key] %}: {{ blurbs[group.key] }}{% endif %}</li>
 {% endfor %}
 </ul>

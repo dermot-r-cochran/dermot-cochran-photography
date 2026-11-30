@@ -13,7 +13,8 @@ comments: false
 <p>
   The photographs are licensed under CC BY-NC-ND 4.0, which already allows sharing with credit
   for non-commercial purposes; a licence for any other use is arranged by email. Comments on a
-  photograph are welcome on the page itself, where the discussion box is open.
+  photograph are welcome on the page itself, where the discussion box is open (it needs a GitHub
+  account); otherwise, write to the address above.
 </p>
 <p>
   If you believe you appear in a photograph here and would like it changed or taken down, write
