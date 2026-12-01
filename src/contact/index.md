@@ -1,13 +1,12 @@
 ---
 layout: base.njk
 title: "Contact"
-description: "How to reach Dermot R. Cochran about a photograph, a licence, or a talk."
+description: "How to reach Dermot R. Cochran about a photograph or a licence."
 comments: false
 ---
 <h1 class="page-title">Contact</h1>
 <p class="page-intro">
-  For anything about a photograph on this site, a licence to use one, or a talk for a camera
-  club or a group, write to
+  For anything about a photograph on this site or a licence to use one, write to
   <a href="mailto:contact@dermotcochran.com">contact@dermotcochran.com</a>.
 </p>
 <p>
