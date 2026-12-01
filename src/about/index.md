@@ -29,7 +29,7 @@ description: "About Dermot R. Cochran, photographer."
   arcade in which the shutter speed has to follow the subject, and each frame is scored on
   that rule.
   Each shows his own photograph from that outing beside your frame, as a comparison and never
-  as the answer. They are written by a novice for other novices: every lesson in them was
+  as the answer. They are written by a novice photographer for other novices: every lesson in them was
   learned by getting it wrong first.
 </p>
 
@@ -49,6 +49,7 @@ description: "About Dermot R. Cochran, photographer."
 
 <h2>Licensing</h2>
 <p>
-  Photographs on this site, and the writing about them, are licensed under CC BY-NC-ND 4.0; the
+  Photographs on this site, apart from the portrait above, and the writing about them,
+  are licensed under CC BY-NC-ND 4.0; the
   site's own code is MIT-licensed. The <a href="/license/">License page</a> has the full terms.
 </p>
