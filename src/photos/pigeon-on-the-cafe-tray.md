@@ -10,5 +10,5 @@ alt: "A feral pigeon standing on a black rubber serving tray on a wooden café t
 order: 94
 competitions: [DCC, WNPA]
 unlisted: true
-subjects: [Birds]
+subjects: [Pigeons and Doves]
 ---

@@ -10,7 +10,7 @@ alt: "A feral pigeon standing on a black serving tray on a round wooden table ou
 order: 95
 selected: true
 competitions: [DCC, WNPA]
-subjects: [Birds]
+subjects: [Pigeons and Doves]
 ---
 
 A city pigeon is a rock dove whose ancestors were kept for the table, and it

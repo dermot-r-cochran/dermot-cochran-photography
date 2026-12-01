@@ -305,7 +305,7 @@ Wildlife was 65 photos with nothing between it and a 29-photo album. So:
   (Drying Wings, Three Ways to Dry, The Pinnacle) are sibling kinds, not
   nested, so Waterbirds falls to 18 and carries a *More waterbirds* line to
   both; Seabirds links Cormorants too, since the pinnacle birds are on the
-  sea. Three pages each, which is a group by his 21 September ruling. Roses was dropped because
+  sea. Three pages each, which is a group by his 21 September ruling. *Pigeons and Doves* followed on 1 December 2026 (Dermot: *"Yes, open it"*): a kind, not a treatment, one family under one name (*Doves* alone would misname a feral pigeon), so it replaces `Birds` on the Nairobi doves, the Ireland's Eye tower pigeons and the two Malmö café frames, nests under nothing and sits on the *More birds* line. Roses was dropped because
   the St Anne's Park album *is* the roses page. Treatment tags
   (Silhouettes, Reflections, Birds in Flight, Feeding) describe the photograph
   rather than the subject and are the most subjective to tag — one look at the
