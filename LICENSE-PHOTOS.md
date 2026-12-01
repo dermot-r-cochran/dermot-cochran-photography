@@ -7,8 +7,10 @@ The facts in a page's front matter (year, location, category, album, tags) are
 not covered, since facts cannot be licensed.
 
 Third-party images, audio and video are not covered by this licence: each
-follows its own existing licence and copyright. There are none at present;
-every photograph on the site is the author's own work.
+follows its own existing licence and copyright. There is one: the
+portrait on the About page (`src/images/about/dermot-cochran-pigeons.jpg`) is
+by Declan Clarke and remains his copyright; only the crop is the author's. Every
+photograph in `src/images/photos/` is the author's own work.
 
 You are free to share (copy and redistribute the material in any medium or
 format) under the following terms:

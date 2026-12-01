@@ -31,8 +31,9 @@ description: "Licensing for the photographs and the site code."
 </p>
 <p>
   The facts on a photograph's page, such as its year, place and category, are not covered,
-  since facts cannot be licensed. Third-party images, audio and video would follow their own
-  existing licence and copyright; there are none here, and every photograph is the author's own
+  since facts cannot be licensed. Third-party images, audio and video follow their own
+  existing licence and copyright. There is one: the portrait on the About page is by Declan
+  Clarke and remains his copyright. Every photograph in the portfolio is the author's own
   work.
 </p>
 
