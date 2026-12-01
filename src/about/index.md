@@ -10,7 +10,7 @@ description: "About Dermot R. Cochran, photographer."
   <figcaption>Photograph by Declan Clarke, Dublin Camera Club.</figcaption>
 </figure>
 <p class="page-intro">
-  Dermot R. Cochran is a senior software engineer working in applied AI and human-AI systems,
+  Dermot R. Cochran is a senior software engineer working in applied AI,
   based in Dublin, Ireland, with a keen interest in wildlife, nature, landscape and
   architecture photography.
   He is a member of Dublin Camera Club.
