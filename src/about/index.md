@@ -43,7 +43,7 @@ description: "About Dermot R. Cochran, photographer."
 
 <h2>Contact</h2>
 <p>
-  For licensing a photograph, a talk for a club, or anything else, see the
+  For licensing a photograph or anything else, see the
   <a href="/contact/">Contact page</a>.
 </p>
 
