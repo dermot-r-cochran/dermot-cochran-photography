@@ -84,6 +84,7 @@ const SUBJECTS = new Set([
   "Mixed Herds",
   "Monochrome",
   "Mountains",
+  "Pigeons and Doves",
   "Reflections",
   "Rhinos",
   "Sea",
