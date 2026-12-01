@@ -141,6 +141,35 @@ img {
   margin-bottom: var(--spacing-lg);
 }
 
+/* About page portrait: beside the prose on wide screens, above it on narrow */
+.about-portrait {
+  float: right;
+  width: min(280px, 40%);
+  margin: 0 0 var(--spacing-md) var(--spacing-lg);
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.about-portrait figcaption {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-xs);
+}
+
+@media (max-width: 600px) {
+  .about-portrait {
+    float: none;
+    width: min(280px, 100%);
+    margin: 0 0 var(--spacing-md);
+  }
+}
+
 .page-hero-image {
   width: 100%;
   border-radius: var(--radius);
