@@ -7,7 +7,7 @@ description: "About Dermot R. Cochran, photographer."
 <figure class="about-portrait">
   <img src="/images/about/dermot-cochran-pigeons.jpg" width="734" height="860"
        alt="Dermot Cochran in a blue rain jacket, smiling at the camera, with three pigeons along his outstretched arm in a Dublin park">
-  <figcaption>Photograph by Declan Clarke, Dublin Camera Club.</figcaption>
+  <figcaption>Photograph &copy;&nbsp;Declan Clarke, Dublin Camera Club.</figcaption>
 </figure>
 <p class="page-intro">
   Dermot R. Cochran is a senior software engineer working in applied AI,
