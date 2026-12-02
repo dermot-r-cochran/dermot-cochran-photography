@@ -141,6 +141,24 @@ img {
   margin-bottom: var(--spacing-lg);
 }
 
+/* Text pages (About, License, Contact): the reset zeroes every margin, so
+   paragraphs, lists and section headings need their own spacing back */
+.main-content > p,
+.main-content > ul,
+.main-content > ol {
+  margin-bottom: var(--spacing-md);
+}
+
+.main-content > ul,
+.main-content > ol {
+  padding-left: var(--spacing-lg);
+}
+
+.main-content > h2 {
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
 /* About page portrait: beside the prose on wide screens, above it on narrow */
 .about-portrait {
   float: right;
