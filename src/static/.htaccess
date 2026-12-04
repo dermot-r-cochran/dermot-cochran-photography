@@ -53,6 +53,18 @@ Options -Indexes
   RewriteRule ^(s|u|content)(/|$) - [G,L]
 </IfModule>
 
+# Two photo pages Dermot withdrew: 410 Gone.
+#
+# gull-in-high-key and three-stops-over were removed on 2026-09-03 at his
+# instruction, eight days before the 11 September rule that pages are never
+# removed. CLAUDE.md says those withdrawals stand. They 404 today; 410 says
+# "gone" and is dropped faster. Exact paths only, anchored at both ends with an
+# optional trailing slash, so no other photo slug can match.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^photos/(gull-in-high-key|three-stops-over)/?$ - [G,L]
+</IfModule>
+
 # Prevent content-type sniffing
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"

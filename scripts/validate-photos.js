@@ -23,7 +23,7 @@ const path = require("path");
 const matter = require("gray-matter");
 // The subject nesting is declared once, in the library the site builds from, so
 // the check and the pages cannot drift apart.
-const { SUBJECT_PARENTS, SUBJECT_SEE_ALSO, subjectsWithParents } = require("../lib/derivations.js");
+const { SUBJECT_PARENTS, SUBJECT_SEE_ALSO, RETIRED_SUBJECTS, slugify, subjectsWithParents } = require("../lib/derivations.js");
 const { jpegSize, readPanelSpec, panelSlices } = require("../lib/panels.js");
 const { SOFT_CEILING, validateRegistry, ceilingCount, unlistedInRegistry } = require("../lib/commented-photos.js");
 
@@ -401,6 +401,37 @@ for (const [s, related] of Object.entries(SUBJECT_SEE_ALSO)) {
   for (const name of [s, ...related]) {
     if (!SUBJECTS.has(name)) {
       fail("lib/derivations.js", `SUBJECT_SEE_ALSO names "${name}", which is not in the subject vocabulary - the link would 404`);
+    }
+  }
+}
+
+// A retired subject keeps its URL as a noindexed pointer page
+// (RETIRED_SUBJECTS in lib/derivations.js, src/subjects/retired.njk). The page
+// links each successor, so a successor outside the vocabulary is a dead link;
+// a retired name back in the vocabulary, or a slug shared with a live subject
+// or another retired one, would make two pages claim one URL.
+{
+  const liveSlugs = new Map([...SUBJECTS].map((name) => [slugify(name), name]));
+  const retiredSlugs = new Map();
+  for (const [name, r] of Object.entries(RETIRED_SUBJECTS)) {
+    if (SUBJECTS.has(name)) {
+      fail("lib/derivations.js", `RETIRED_SUBJECTS names "${name}", which is also in the subject vocabulary - a subject is live or retired, not both`);
+    }
+    for (const succ of r.successors) {
+      if (!SUBJECTS.has(succ)) {
+        fail("lib/derivations.js", `RETIRED_SUBJECTS "${name}" names successor "${succ}", which is not in the subject vocabulary - the link would 404`);
+      }
+    }
+    if (liveSlugs.has(r.slug)) {
+      fail("lib/derivations.js", `RETIRED_SUBJECTS "${name}" has slug "${r.slug}", which is the live subject "${liveSlugs.get(r.slug)}" - two pages would claim one URL`);
+    }
+    if (retiredSlugs.has(r.slug)) {
+      fail("lib/derivations.js", `RETIRED_SUBJECTS "${name}" and "${retiredSlugs.get(r.slug)}" share the slug "${r.slug}" - two pages would claim one URL`);
+    }
+    retiredSlugs.set(r.slug, name);
+    const valid = /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(String(r.retired)) && !Number.isNaN(Date.parse(r.retired)) && new Date(r.retired).toISOString().slice(0, 10) === r.retired;
+    if (!valid) {
+      fail("lib/derivations.js", `RETIRED_SUBJECTS "${name}" has retired "${r.retired}", which is not a YYYY-MM-DD date`);
     }
   }
 }

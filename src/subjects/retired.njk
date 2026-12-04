@@ -1,0 +1,24 @@
+---
+pagination:
+  data: retiredSubjects
+  size: 1
+  alias: subject
+permalink: "/subjects/{{ subject.slug }}/"
+layout: base.njk
+# A retired subject keeps its URL (lib/derivations.js, RETIRED_SUBJECTS) but is
+# in no list: noindex for search engines, out of collections so the sitemap
+# (which reads collections.all) never sees it.
+noindex: true
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ subject.name }}"
+  description: "{{ subject.name }} was retired as a subject; its photographs are filed elsewhere."
+---
+<h1 class="page-title">{{ subject.name }}</h1>
+<p class="page-intro">This subject was retired on {{ subject.retiredLong }}. Its photographs are now under:</p>
+<ul class="archive-list">
+{%- for name in subject.successors %}
+  <li><a href="/subjects/{{ name | slugify }}/">{{ name }}</a></li>
+{%- endfor %}
+</ul>
+<p class="page-intro"><a href="/subjects/">All subjects</a></p>
