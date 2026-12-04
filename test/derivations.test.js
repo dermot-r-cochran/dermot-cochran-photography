@@ -16,6 +16,7 @@ const {
   slugify,
   subjectsWithParents,
   SUBJECT_SEE_ALSO,
+  RETIRED_SUBJECTS,
   wildOrCultivated
 } = require("../lib/derivations.js");
 
@@ -241,4 +242,21 @@ test("SUBJECT_SEE_ALSO: Birds links the bird kinds without being their parent", 
 test("SUBJECT_SEE_ALSO: Flowers links Garden Flowers and Blossom; Blossom still rolls up into Trees", () => {
   assert.deepEqual(SUBJECT_SEE_ALSO.Flowers, ["Garden Flowers", "Blossom"]);
   assert.deepEqual(subjectsWithParents(["Blossom"]), ["Blossom", "Trees"]);
+});
+
+test("RETIRED_SUBJECTS: the four retired subjects keep their fixed URLs", () => {
+  const slugs = Object.fromEntries(Object.entries(RETIRED_SUBJECTS).map(([name, r]) => [name, r.slug]));
+  assert.deepEqual(slugs, {
+    "Big Five": "big-five",
+    "Skies and Cloud": "skies-and-cloud",
+    "Coast and Sea": "coast-and-sea",
+    Bees: "bees"
+  });
+});
+
+test("RETIRED_SUBJECTS: every successor is distinct from the retired name", () => {
+  for (const [name, r] of Object.entries(RETIRED_SUBJECTS)) {
+    assert.ok(r.successors.length > 0, name + " has successors");
+    assert.ok(!r.successors.includes(name), name + " is not its own successor");
+  }
 });

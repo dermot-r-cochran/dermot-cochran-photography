@@ -382,6 +382,15 @@ Wildlife was 65 photos with nothing between it and a 29-photo album. So:
   been unlisted, so it showed one photo. The four keep `Insects` and
   `Garden Flowers`; add the word back when enough listed bee frames exist
   to make a page.
+- **A retired subject keeps its URL** (Dermot's ruling, 4 December 2026, the
+  same rule as `unlisted:`). Retiring a subject adds it to `RETIRED_SUBJECTS` in
+  `lib/derivations.js` in the same change, with its slug, its date and the
+  subjects that now hold its photographs. Its `/subjects/<slug>/` URL then
+  serves a noindexed pointer page (`src/subjects/retired.njk`): in no list and
+  not in the sitemap, naming the date and linking the successors, instead of
+  a 404. The validator fails a retired name still in the vocabulary, a dead
+  successor, a slug collision or a bad date. The four so far are Big Five,
+  Skies and Cloud, Coast and Sea, and Bees.
 - **`Coast` means the coast is the picture, not the place it was taken**
   (Dermot's ruling, 22 September 2026, looking at the page: *not all those
   images show enough coast*). Land and sea have to be in the same frame and the
