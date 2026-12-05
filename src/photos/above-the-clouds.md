@@ -10,4 +10,5 @@ alt: "A forested ridge descending into a sea of clouds, with the islands of La P
 order: 36
 competitions: [DCC, WNPA, IPF-Nature]
 subjects: [Cloud, Mountains]
+unlisted: true
 ---
