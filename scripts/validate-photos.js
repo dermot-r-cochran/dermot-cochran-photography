@@ -150,6 +150,7 @@ const subjectPageCounts = new Map([...SUBJECTS].map((k) => [k, 0]));
 // A qualifying page with none has lost its champion (see CHAMPION_THRESHOLD).
 const subjectChampions = new Map([...SUBJECTS].map((k) => [k, 0]));
 let featuredCount = 0;
+const featuredAlbums = new Map(); // album -> featured files in it
 let awardCount = 0;
 const parsedPages = []; // {path, data} for every page that parsed, for the ceiling count
 
@@ -246,6 +247,15 @@ for (const file of files) {
     } else {
       fail(file, `featured ${JSON.stringify(data.featured)} must be true or a positive integer - a quoted number reads as an unranked slide, and 0/false silently behave as unflagged; remove the key for a photo that is not featured`);
     }
+    // Featured is the best subset of the selected and awarded photos
+    // (Dermot's rule, 6 December 2026). Test the fields, not membership of
+    // /selected/: awarded photos leave that page at the fourth award, and
+    // the rule has to survive the move.
+    if (data.selected !== true && data.award === undefined) {
+      fail(file, "featured: needs selected: true or award: - the slideshow's featured slides are chosen only from the selected and awarded photos (Dermot, 6 December 2026)");
+    }
+    if (!featuredAlbums.has(data.album)) featuredAlbums.set(data.album, []);
+    featuredAlbums.get(data.album).push(file);
   }
 
   // `competitions` must always be present, possibly as an empty list -
@@ -385,6 +395,14 @@ for (const img of fs.readdirSync(IMAGES_DIR).sort()) {
 // intended behaviour, so it is surfaced rather than enforced.
 if (featuredCount > 10) {
   warnings.push(`${featuredCount} photos carry \`featured:\` but the homepage slideshow caps at 10 - the back of the sequence will not appear`);
+}
+
+// One slide per album: a second featured photo from the same album never
+// shows, and nothing else says so.
+for (const [album, files] of featuredAlbums) {
+  if (files.length > 1) {
+    warnings.push(`${files.length} featured photos share the album "${album}" (${files.join(", ")}) - the slideshow shows one slide per album, so only the first in the featured sequence appears`);
+  }
 }
 
 // Four or more awarded photos leave /selected/ for a section of their own

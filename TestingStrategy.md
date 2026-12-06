@@ -57,7 +57,11 @@ Fails on:
   key); and a numeric featured *position* claimed twice, which makes the
   slide order arbitrary the same way a duplicate `order` does. More than 10
   featured photos only **warns**: the cap dropping the back of the sequence
-  is documented behaviour, so it is surfaced, not enforced.
+  is documented behaviour, so it is surfaced, not enforced. So does a second
+  featured photo in one album, which the one-slide-per-album rule hides.
+- a `featured:` on a page with neither `selected: true` nor `award:`
+  (6 December 2026) — featured slides are the best subset of the selected
+  and awarded photos, by Dermot's rule
 - a UTF-8 byte order mark before the opening `---` (22 September 2026). This
   is the one check here that exists for readers *other* than the build: it
   parses front matter with `gray-matter`, the same parser Eleventy uses, and
