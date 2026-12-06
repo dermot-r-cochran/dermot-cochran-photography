@@ -192,6 +192,21 @@ test("a featured photo represents its album instead of the album's newest", () =
   assert.deepEqual(picks.map((p) => p.data.order), [1, 3]);
 });
 
+test("featured slides stop at 7, so three slots always go to recent photos", () => {
+  const featured = Array.from({ length: 9 }, (_, i) => slide(i + 1, `feat-${i + 1}`, i + 1));
+  const recent = Array.from({ length: 4 }, (_, i) => slide(100 + i, `new-${i}`));
+  const picks = selectHomepagePhotos([...featured, ...recent]);
+  assert.equal(picks.length, 10);
+  assert.deepEqual(picks.map((p) => p.data.order), [1, 2, 3, 4, 5, 6, 7, 103, 102, 101]);
+});
+
+test("fewer than 7 featured leaves the rest to recency", () => {
+  const photos = [slide(1, "a", 1), ...Array.from({ length: 12 }, (_, i) => slide(10 + i, `r-${i}`))];
+  const picks = selectHomepagePhotos(photos);
+  assert.equal(picks.length, 10);
+  assert.equal(picks[0].data.order, 1);
+});
+
 test("the cap is 10 slides however many albums exist", () => {
   const photos = Array.from({ length: 14 }, (_, i) => slide(i + 1, `album-${i + 1}`));
   const picks = selectHomepagePhotos(photos);
