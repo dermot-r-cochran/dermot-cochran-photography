@@ -131,7 +131,12 @@ chains two reviews:
   recent ten (Dermot, the same day). The most recent ten is the default; the
   best ten is a comparison like the Selected one, worth making when he asks
   or when an older winner plainly outclasses a newer one. Either way the
-  featured set is then all awards and no selected photo shows.
+  featured set is then all awards and no selected photo shows. **The cap
+  stays at 10** (agreed the same day, when growing it to 12 or 14 was
+  raised): a longer rotation would not bring back the selected and recent
+  photos that ten awards displace, and at 6 seconds a slide ten is already
+  a minute. If that day comes, the fix to weigh is a reserved recency slot,
+  not a bigger slideshow.
 
 The validator fails a `featured:` on a page with neither `selected: true` nor
 `award:` (it tests the fields, not membership of `/selected/`, because the
