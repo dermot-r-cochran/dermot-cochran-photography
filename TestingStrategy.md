@@ -59,6 +59,10 @@ Fails on:
   featured photos only **warns**: the cap dropping the back of the sequence
   is documented behaviour, so it is surfaced, not enforced. So does a second
   featured photo in one album, which the one-slide-per-album rule hides.
+- an awarded photo that is not featured (unless another awarded photo holds
+  its album), or whose featured position is not a number below every
+  non-awarded slide's (6 December 2026) — awarded images take priority, by
+  Dermot's rule
 - a `featured:` on a page with neither `selected: true` nor `award:`
   (6 December 2026) — featured slides are the best subset of the selected
   and awarded photos, by Dermot's rule

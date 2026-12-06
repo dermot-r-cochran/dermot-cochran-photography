@@ -121,16 +121,24 @@ chains two reviews:
   displace. "Best" means the same as it does for Selected — distinctive over
   conventional. The size of the set is not fixed; it is however many earn it,
   up to the cap of 10.
+- **Awarded images take priority** (Dermot, the same day). Every awarded
+  photo is featured, with no comparison, and leads the rotation: its numbered
+  position comes before every selected slide. Where an awarded photo shares an
+  album with a selected one, the award wins the album's one slide. The
+  comparison above only decides the selected photos that follow the awards.
 
 The validator fails a `featured:` on a page with neither `selected: true` nor
 `award:` (it tests the fields, not membership of `/selected/`, because the
 winners leave that page at the fourth award), and warns when two featured
-photos share an album, since the second never shows. Applying the rule the
-day it was made took the flag off *Nine Mustangs over Bray* and *Grey Seals
-Hauled Out*, two of Dermot's August picks that are on neither list; the
-three numbered champions stay. *Cheetah on the Mound*, the one awarded photo,
-shares the Maasai Mara album with *Three Suns over the Mara*, so featuring it
-would mean dropping slide 1.
+photos share an album, since the second never shows. It also fails an
+awarded photo that is not featured (unless another awarded photo already
+holds its album) and an awarded slide whose position is not a number below
+every non-awarded slide's. Applying the rule the day it was made took the
+flag off *Nine Mustangs over Bray* and *Grey Seals Hauled Out*, two of
+Dermot's August picks that are on neither list. The award priority then put
+*Cheetah on the Mound*, the one awarded photo, at slide 1, and took the flag
+off *Three Suns over the Mara*: they share the Maasai Mara album, so only one
+of them could show. *Three Suns* stays on Selected.
 
 **`award:` (optional) records a competition result** on the photo page, as the first row of the metadata list — one string, the placing then the competition, e.g. `"First place, Digital Novice Mono — Dublin Camera Club Summer Competition 2026"` (added 8 September 2026 for *Cheetah on the Mound*, the first). Name the section exactly as the club does: DCC runs Digital and Print sections separately, so *Digital Novice Mono* is a different section from the Prints one, and *Novice Mono* on its own names neither (Dermot's correction, 9 September 2026). It is a fact, not a taste call, so add it the day the result is announced; the SUBMISSION LOG in `F:\Competition Masters\README.txt` gets the same result line. **A page that carries `award:` shows the exact version that won** (Dermot's rule, 11 September 2026): the same crop, tone and mono/colour as the file entered, downsized to site size. Add the award line and check the site image against the entered file in the same change; if they differ, swap the image to the entered version, or leave the award line off the page and log it in the masters README only. *Cheetah on the Mound* is the worked example: the monochrome that placed replaced the colour frame, and the note says the colour frame stays in the folder. **Two versions that win different competitions each get their own page** (Dermot's rule, same day): if a colour cut and a mono cut, or two crops, are entered separately and each places, that is a clear exception to the no-duplicates rule, because each page has to show the exact version that won. Each page carries its own `award:` and its own image; the notes cross-reference the other. Placing is not the only route to a second page: a colour and a mono from one raw are not duplicates in any case (see *What is not a duplicate* under Source material), so an unplaced second version may still go up on its own merits. **A competition winner is always added to the site and is on the Selected page** (Dermot's rule, same day, "for completeness, despite my disdain for external validation"): a placing is a fact about the work, so the winning version goes up even if it would not otherwise have been chosen for the site, with its award line, which puts it on `/selected/` by that fact. This never puts anything below his standards on the site, because nothing below them is ever entered: **a competition entry must meet Dermot's own taste standards and every other rule here, the people rule and the sensitive-topic rules included** (his words, 11 September 2026: submitting otherwise "would be a serious error"). Venue-fitting shapes the cut; it never lowers the bar on what is cut. So a winner going up for completeness is a photo that would have cleared the site's bars anyway. **At four or more awarded photos, the winners leave `/selected/` for a section of their own** (Dermot's direction, 11 September 2026). Until then the Selected page carries them, as above; the trigger is the count of pages carrying `award:` (one today, *Cheetah on the Mound*), and four is the same threshold a subject needs before it earns a page. When the fourth lands, the same change builds the awards section, stops `selected/index.md` admitting a photo by `award:` alone, and updates this file and the `selected:` paragraph below; an awarded photo that Dermot has also flagged `selected: true` stays on Selected by that flag. **The Selected page keeps its name** (Dermot's ruling, same day, "leave it as selected"): after the split it holds only his own picks, which is exactly what the word describes, so only the intro sentence admitting competition placings comes out; no rename, and the `/selected/` URL stays. The validator warns at the threshold so the count is not missed.
 
@@ -898,7 +906,9 @@ it.
   position claimed twice (since 27 August 2026; a quoted `"1"` silently
   becomes an unranked slide and `0`/`false` silently behave as unflagged, so
   only the two meaningful shapes are accepted), or a `featured:` on a page
-  with neither `selected: true` nor `award:` (since 6 December 2026), or a **UTF-8 byte order
+  with neither `selected: true` nor `award:` (since 6 December 2026), or an
+  awarded photo that is not featured or does not lead the featured slides
+  (the same day), or a **UTF-8 byte order
   mark** before the opening `---` (since 22 September 2026). That last one is
   the only check here written for a reader other than this build: gray-matter
   strips a BOM, so a marked file renders perfectly and the mark is invisible
