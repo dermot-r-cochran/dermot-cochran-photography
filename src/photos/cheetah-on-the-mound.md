@@ -10,6 +10,7 @@ alt: "A cheetah standing on a termite mound scanning the plain, in monochrome, i
 order: 67
 selected: true
 award: "First place, Digital Novice Mono, for this monochrome edit — Dublin Camera Club Summer Competition 2026"
+featured: 1
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Wild Cats, Monochrome]
 ---

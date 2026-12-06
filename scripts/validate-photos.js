@@ -151,6 +151,8 @@ const subjectPageCounts = new Map([...SUBJECTS].map((k) => [k, 0]));
 const subjectChampions = new Map([...SUBJECTS].map((k) => [k, 0]));
 let featuredCount = 0;
 const featuredAlbums = new Map(); // album -> featured files in it
+const featuredEntries = []; // { file, featured, awarded }
+const awardedPhotos = []; // { file, album, featured }
 let awardCount = 0;
 const parsedPages = []; // {path, data} for every page that parsed, for the ceiling count
 
@@ -256,6 +258,10 @@ for (const file of files) {
     }
     if (!featuredAlbums.has(data.album)) featuredAlbums.set(data.album, []);
     featuredAlbums.get(data.album).push(file);
+    featuredEntries.push({ file, featured: data.featured, awarded: data.award !== undefined });
+  }
+  if (data.award !== undefined && data.unlisted !== true) {
+    awardedPhotos.push({ file, album: data.album, featured: data.featured !== undefined });
   }
 
   // `competitions` must always be present, possibly as an empty list -
@@ -395,6 +401,29 @@ for (const img of fs.readdirSync(IMAGES_DIR).sort()) {
 // intended behaviour, so it is surfaced rather than enforced.
 if (featuredCount > 10) {
   warnings.push(`${featuredCount} photos carry \`featured:\` but the homepage slideshow caps at 10 - the back of the sequence will not appear`);
+}
+
+// Awarded photos take priority among the featured slides (Dermot,
+// 6 December 2026). Every awarded photo is featured, unless another awarded
+// photo already holds its album (one slide per album), and every awarded
+// slide comes before every other one: a numbered position lower than any
+// non-awarded slide's. `featured: true` slides always follow the numbered
+// ones, so an awarded photo on `true` is behind any numbered selected slide.
+const awardedAlbumsFeatured = new Set(
+  awardedPhotos.filter((p) => p.featured).map((p) => p.album)
+);
+for (const p of awardedPhotos) {
+  if (!p.featured && !awardedAlbumsFeatured.has(p.album)) {
+    fail(p.file, `an awarded photo must be featured - awarded images take priority on the homepage slideshow (Dermot, 6 December 2026); give it a numbered featured: position ahead of the selected slides`);
+  }
+}
+const rank = (e) => (typeof e.featured === "number" ? e.featured : Infinity);
+const otherRanks = featuredEntries.filter((e) => !e.awarded).map(rank);
+const firstOther = otherRanks.length ? Math.min(...otherRanks) : Infinity;
+for (const e of featuredEntries.filter((e) => e.awarded)) {
+  if (otherRanks.length && rank(e) >= firstOther) {
+    fail(e.file, `awarded slides lead the slideshow (Dermot, 6 December 2026) - its featured position must be a number lower than every non-awarded featured slide's`);
+  }
 }
 
 // One slide per album: a second featured photo from the same album never
