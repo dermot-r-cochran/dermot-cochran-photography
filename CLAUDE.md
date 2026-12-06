@@ -126,13 +126,20 @@ chains two reviews:
   position comes before every selected slide. Where an awarded photo shares an
   album with a selected one, the award wins the album's one slide. The
   comparison above only decides the selected photos that follow the awards.
+  **Above ten awarded photos** (counted by album, since one slide per album)
+  the slideshow cannot hold them all: then feature the best ten, or the most
+  recent ten (Dermot, the same day). The most recent ten is the default; the
+  best ten is a comparison like the Selected one, worth making when he asks
+  or when an older winner plainly outclasses a newer one. Either way the
+  featured set is then all awards and no selected photo shows.
 
 The validator fails a `featured:` on a page with neither `selected: true` nor
 `award:` (it tests the fields, not membership of `/selected/`, because the
 winners leave that page at the fourth award), and warns when two featured
 photos share an album, since the second never shows. It also fails an
 awarded photo that is not featured (unless another awarded photo already
-holds its album) and an awarded slide whose position is not a number below
+holds its album; above ten awarded albums it fails only fewer than ten
+featured) and an awarded slide whose position is not a number below
 every non-awarded slide's. Applying the rule the day it was made took the
 flag off *Nine Mustangs over Bray* and *Grey Seals Hauled Out*, two of
 Dermot's August picks that are on neither list. The award priority then put
@@ -908,7 +915,7 @@ it.
   only the two meaningful shapes are accepted), or a `featured:` on a page
   with neither `selected: true` nor `award:` (since 6 December 2026), or an
   awarded photo that is not featured or does not lead the featured slides
-  (the same day), or a **UTF-8 byte order
+  (the same day; above ten awarded albums, fewer than ten featured), or a **UTF-8 byte order
   mark** before the opening `---` (since 22 September 2026). That last one is
   the only check here written for a reader other than this build: gray-matter
   strips a BOM, so a marked file renders perfectly and the mark is invisible
