@@ -23,7 +23,7 @@ const path = require("path");
 const matter = require("gray-matter");
 // The subject nesting is declared once, in the library the site builds from, so
 // the check and the pages cannot drift apart.
-const { SUBJECT_PARENTS, SUBJECT_SEE_ALSO, RETIRED_SUBJECTS, slugify, subjectsWithParents } = require("../lib/derivations.js");
+const { FEATURED_CAP, SUBJECT_PARENTS, SUBJECT_SEE_ALSO, RETIRED_SUBJECTS, slugify, subjectsWithParents } = require("../lib/derivations.js");
 const { jpegSize, readPanelSpec, panelSlices } = require("../lib/panels.js");
 const { SOFT_CEILING, validateRegistry, ceilingCount, unlistedInRegistry } = require("../lib/commented-photos.js");
 
@@ -396,11 +396,12 @@ for (const img of fs.readdirSync(IMAGES_DIR).sort()) {
   }
 }
 
-// The slideshow is capped at 10 slides, so featuring more than 10 photos
-// silently drops the back of the sequence. CLAUDE.md documents the drop as
-// intended behaviour, so it is surfaced rather than enforced.
-if (featuredCount > 10) {
-  warnings.push(`${featuredCount} photos carry \`featured:\` but the homepage slideshow caps at 10 - the back of the sequence will not appear`);
+// Featured slides are capped at FEATURED_CAP (7) so three slots always go to
+// recent work (Dermot, 6 December 2026); featuring more silently drops the
+// back of the sequence. CLAUDE.md documents the drop as intended behaviour,
+// so it is surfaced rather than enforced.
+if (featuredCount > FEATURED_CAP) {
+  warnings.push(`${featuredCount} photos carry \`featured:\` but the homepage slideshow takes at most ${FEATURED_CAP} featured slides (the other three are for recent photos) - the back of the sequence will not appear`);
 }
 
 // Awarded photos take priority among the featured slides (Dermot,
@@ -409,21 +410,21 @@ if (featuredCount > 10) {
 // slide comes before every other one: a numbered position lower than any
 // non-awarded slide's. `featured: true` slides always follow the numbered
 // ones, so an awarded photo on `true` is behind any numbered selected slide.
-// The slideshow holds 10 slides, so above ten awarded albums only ten can be
-// featured: then the best ten, or the most recent ten (Dermot, the same
-// day), and the check is only that ten of them are.
+// At most FEATURED_CAP (7) slides are featured, so above seven awarded
+// albums only seven can be: then the best seven, or the most recent seven
+// (Dermot, the same day), and the check is only that seven of them are.
 const awardedAlbumsFeatured = new Set(
   awardedPhotos.filter((p) => p.featured).map((p) => p.album)
 );
 const awardedAlbums = new Set(awardedPhotos.map((p) => p.album));
-if (awardedAlbums.size <= 10) {
+if (awardedAlbums.size <= FEATURED_CAP) {
   for (const p of awardedPhotos) {
     if (!p.featured && !awardedAlbumsFeatured.has(p.album)) {
       fail(p.file, `an awarded photo must be featured - awarded images take priority on the homepage slideshow (Dermot, 6 December 2026); give it a numbered featured: position ahead of the selected slides`);
     }
   }
-} else if (awardedAlbumsFeatured.size < 10) {
-  fail("(featured)", `awarded photos span ${awardedAlbums.size} albums but only ${awardedAlbumsFeatured.size} are featured - with more than ten, feature the best ten or the most recent ten (Dermot, 6 December 2026)`);
+} else if (awardedAlbumsFeatured.size < FEATURED_CAP) {
+  fail("(featured)", `awarded photos span ${awardedAlbums.size} albums but only ${awardedAlbumsFeatured.size} are featured - with more than ${FEATURED_CAP}, feature the best ${FEATURED_CAP} or the most recent ${FEATURED_CAP} (Dermot, 6 December 2026)`);
 }
 const rank = (e) => (typeof e.featured === "number" ? e.featured : Infinity);
 const otherRanks = featuredEntries.filter((e) => !e.awarded).map(rank);

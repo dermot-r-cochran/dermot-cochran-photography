@@ -55,16 +55,17 @@ Fails on:
   position, so a quoted `"1"` silently becomes an unranked slide, and `0` or
   `false`, being falsy, silently behave as unflagged (not-featured = omit the
   key); and a numeric featured *position* claimed twice, which makes the
-  slide order arbitrary the same way a duplicate `order` does. More than 10
-  featured photos only **warns**: the cap dropping the back of the sequence
+  slide order arbitrary the same way a duplicate `order` does. More than 7
+  featured photos only **warns**: the featured cap (7 of the 10 slides, the
+  other 3 kept for recent photos) dropping the back of the sequence
   is documented behaviour, so it is surfaced, not enforced. So does a second
   featured photo in one album, which the one-slide-per-album rule hides.
 - an awarded photo that is not featured (unless another awarded photo holds
   its album), or whose featured position is not a number below every
   non-awarded slide's (6 December 2026) — awarded images take priority, by
-  Dermot's rule. Above ten awarded albums the slideshow cannot hold them
-  all, so the check becomes "ten are featured" (the best ten or the most
-  recent ten, his rule the same day)
+  Dermot's rule. Above seven awarded albums the featured slots cannot
+  hold them all, so the check becomes "seven are featured" (the best seven
+  or the most recent seven, his rule the same day)
 - a `featured:` on a page with neither `selected: true` nor `award:`
   (6 December 2026) — featured slides are the best subset of the selected
   and awarded photos, by Dermot's rule
@@ -104,7 +105,7 @@ scope),
 deliberate null), `slugify` (the Scandinavian letter map and NFD accent
 stripping), `groupPhotosBy` (including the list-valued case `subjects:`
 relies on — one photo filed under every entry), and `selectHomepagePhotos` (featured ordering,
-one slide per album, the cap of 10, pure recency when nothing is flagged) —
+one slide per album, at most 7 featured and 10 in all, pure recency when nothing is flagged) —
 CLAUDE.md's worked examples as executable fixtures.
 
 `test/panels.test.js` (11 October 2026) pins `lib/panels.js`, the geometry

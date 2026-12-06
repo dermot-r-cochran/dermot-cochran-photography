@@ -101,8 +101,11 @@ and leads the rotation, and within its album it represents the album instead
 of the newest photo. `featured: <n>` fixes the slide's position (`1` opens the
 rotation); `featured: true` slides follow the numbered ones, newest first. One
 slide per album still holds (two featured photos in one album: the first in
-that sequence wins), and the cap is still 10, so featuring more than 10 drops
-the ones at the back of the sequence. Unflagged behaviour is unchanged — with
+that sequence wins). The slideshow holds 10 slides and **featured photos take
+at most 7 of them; at least 3 always go to recent photos** (Dermot, 6
+December 2026), so featuring more than 7 drops the ones at the back of the
+sequence. The two numbers are `FEATURED_CAP` and `SLIDESHOW_CAP` in
+`lib/derivations.js`. Unflagged behaviour is unchanged — with
 no `featured:` anywhere, the slideshow is pure recency.
 
 **Which photos are featured is a rule since 6 December 2026** (Dermot's
@@ -120,30 +123,33 @@ chains two reviews:
   does it belong among the best, and if so which slide does it take or
   displace. "Best" means the same as it does for Selected — distinctive over
   conventional. The size of the set is not fixed; it is however many earn it,
-  up to the cap of 10.
+  up to 7.
 - **Awarded images take priority** (Dermot, the same day). Every awarded
   photo is featured, with no comparison, and leads the rotation: its numbered
   position comes before every selected slide. Where an awarded photo shares an
   album with a selected one, the award wins the album's one slide. The
   comparison above only decides the selected photos that follow the awards.
-  **Above ten awarded photos** (counted by album, since one slide per album)
-  the slideshow cannot hold them all: then feature the best ten, or the most
-  recent ten (Dermot, the same day). The most recent ten is the default; the
-  best ten is a comparison like the Selected one, worth making when he asks
+  **Above seven awarded photos** (counted by album, since one slide per
+  album) the featured slots cannot hold them all: then feature the best
+  seven, or the most recent seven. The most recent seven is the default; the
+  best seven is a comparison like the Selected one, worth making when he asks
   or when an older winner plainly outclasses a newer one. Either way the
-  featured set is then all awards and no selected photo shows. **The cap
-  stays at 10** (agreed the same day, when growing it to 12 or 14 was
-  raised): a longer rotation would not bring back the selected and recent
-  photos that ten awards displace, and at 6 seconds a slide ten is already
-  a minute. If that day comes, the fix to weigh is a reserved recency slot,
-  not a bigger slideshow.
+  featured set is then all awards and no selected photo shows, while the
+  three recent slots still do.
+- **How the numbers were settled, all the same day.** He first said the
+  best or most recent *ten* awards. Growing the slideshow to 12 or 14 was
+  then raised and declined: a longer rotation would not bring back the
+  selected and recent photos that ten awards displace, and at 6 seconds a
+  slide ten is already a minute. He then settled it as **up to 7 best
+  awarded or featured, and 3 slots for recent photos**, which keeps the
+  slideshow at 10 and guarantees new work a place.
 
 The validator fails a `featured:` on a page with neither `selected: true` nor
 `award:` (it tests the fields, not membership of `/selected/`, because the
 winners leave that page at the fourth award), and warns when two featured
 photos share an album, since the second never shows. It also fails an
 awarded photo that is not featured (unless another awarded photo already
-holds its album; above ten awarded albums it fails only fewer than ten
+holds its album; above seven awarded albums it fails only fewer than seven
 featured) and an awarded slide whose position is not a number below
 every non-awarded slide's. Applying the rule the day it was made took the
 flag off *Nine Mustangs over Bray* and *Grey Seals Hauled Out*, two of
@@ -920,7 +926,7 @@ it.
   only the two meaningful shapes are accepted), or a `featured:` on a page
   with neither `selected: true` nor `award:` (since 6 December 2026), or an
   awarded photo that is not featured or does not lead the featured slides
-  (the same day; above ten awarded albums, fewer than ten featured), or a **UTF-8 byte order
+  (the same day; above seven awarded albums, fewer than seven featured), or a **UTF-8 byte order
   mark** before the opening `---` (since 22 September 2026). That last one is
   the only check here written for a reader other than this build: gray-matter
   strips a BOM, so a marked file renders perfectly and the mark is invisible
@@ -930,8 +936,8 @@ it.
   `subjects:` where 179 do — which is how they were found. It only *warns* on a
   Landscape/Documentary/Creative photo with no `setting:` — that absence
   is a judgement not yet made, and staying off `/natural-or-built/` is the
-  deliberate behaviour — on more than 10 `featured:` photos, where the
-  documented cap drops the back of the sequence — on two featured photos in
+  deliberate behaviour — on more than 7 `featured:` photos, where the
+  documented featured cap drops the back of the sequence — on two featured photos in
   one album, where the second never shows — and on a subject carried by
   fewer than four photos, the floor under a `/subjects/` page. The category and
   competition vocabularies live at the top of the script; a new category is
