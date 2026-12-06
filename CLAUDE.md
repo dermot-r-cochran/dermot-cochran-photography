@@ -131,9 +131,11 @@ chains two reviews:
   comparison above only decides the selected photos that follow the awards.
   **Above seven awarded photos** (counted by album, since one slide per
   album) the featured slots cannot hold them all: then feature the best
-  seven, or the most recent seven. The most recent seven is the default; the
-  best seven is a comparison like the Selected one, worth making when he asks
-  or when an older winner plainly outclasses a newer one. Either way the
+  seven, **or the most recent seven if in doubt** (Dermot, the same day:
+  *"best 7 or use most recent if in doubt"*). The best seven is the default
+  and is a comparison like the Selected one, distinctive over conventional;
+  where the comparison does not clearly separate the candidates for the last
+  places, recency decides them. Either way the
   featured set is then all awards and no selected photo shows, while the
   three recent slots still do.
 - **How the numbers were settled, all the same day.** He first said the
