@@ -105,6 +105,33 @@ that sequence wins), and the cap is still 10, so featuring more than 10 drops
 the ones at the back of the sequence. Unflagged behaviour is unchanged — with
 no `featured:` anywhere, the slideshow is pure recency.
 
+**Which photos are featured is a rule since 6 December 2026** (Dermot's
+words: *"The featured would be the best subset of the selected and awarded
+photos, reviewed each time a new photo is added to selected or awarded. The
+selected would be updated each time a new photo is added to the site."*).
+So the featured slides are the best of the photos carrying `selected: true`
+or `award:`, and nothing else; the slots they leave go to recency. The rule
+chains two reviews:
+
+- **Every new photograph** is put against the champion of each subject page
+  it joins (the `selected:` paragraph below). That was already the rule; this
+  makes it a step of every publish, not something done when remembered.
+- **Every new `selected: true` or `award:`** is put against the featured set:
+  does it belong among the best, and if so which slide does it take or
+  displace. "Best" means the same as it does for Selected — distinctive over
+  conventional. The size of the set is not fixed; it is however many earn it,
+  up to the cap of 10.
+
+The validator fails a `featured:` on a page with neither `selected: true` nor
+`award:` (it tests the fields, not membership of `/selected/`, because the
+winners leave that page at the fourth award), and warns when two featured
+photos share an album, since the second never shows. Applying the rule the
+day it was made took the flag off *Nine Mustangs over Bray* and *Grey Seals
+Hauled Out*, two of Dermot's August picks that are on neither list; the
+three numbered champions stay. *Cheetah on the Mound*, the one awarded photo,
+shares the Maasai Mara album with *Three Suns over the Mara*, so featuring it
+would mean dropping slide 1.
+
 **`award:` (optional) records a competition result** on the photo page, as the first row of the metadata list — one string, the placing then the competition, e.g. `"First place, Digital Novice Mono — Dublin Camera Club Summer Competition 2026"` (added 8 September 2026 for *Cheetah on the Mound*, the first). Name the section exactly as the club does: DCC runs Digital and Print sections separately, so *Digital Novice Mono* is a different section from the Prints one, and *Novice Mono* on its own names neither (Dermot's correction, 9 September 2026). It is a fact, not a taste call, so add it the day the result is announced; the SUBMISSION LOG in `F:\Competition Masters\README.txt` gets the same result line. **A page that carries `award:` shows the exact version that won** (Dermot's rule, 11 September 2026): the same crop, tone and mono/colour as the file entered, downsized to site size. Add the award line and check the site image against the entered file in the same change; if they differ, swap the image to the entered version, or leave the award line off the page and log it in the masters README only. *Cheetah on the Mound* is the worked example: the monochrome that placed replaced the colour frame, and the note says the colour frame stays in the folder. **Two versions that win different competitions each get their own page** (Dermot's rule, same day): if a colour cut and a mono cut, or two crops, are entered separately and each places, that is a clear exception to the no-duplicates rule, because each page has to show the exact version that won. Each page carries its own `award:` and its own image; the notes cross-reference the other. Placing is not the only route to a second page: a colour and a mono from one raw are not duplicates in any case (see *What is not a duplicate* under Source material), so an unplaced second version may still go up on its own merits. **A competition winner is always added to the site and is on the Selected page** (Dermot's rule, same day, "for completeness, despite my disdain for external validation"): a placing is a fact about the work, so the winning version goes up even if it would not otherwise have been chosen for the site, with its award line, which puts it on `/selected/` by that fact. This never puts anything below his standards on the site, because nothing below them is ever entered: **a competition entry must meet Dermot's own taste standards and every other rule here, the people rule and the sensitive-topic rules included** (his words, 11 September 2026: submitting otherwise "would be a serious error"). Venue-fitting shapes the cut; it never lowers the bar on what is cut. So a winner going up for completeness is a photo that would have cleared the site's bars anyway. **At four or more awarded photos, the winners leave `/selected/` for a section of their own** (Dermot's direction, 11 September 2026). Until then the Selected page carries them, as above; the trigger is the count of pages carrying `award:` (one today, *Cheetah on the Mound*), and four is the same threshold a subject needs before it earns a page. When the fourth lands, the same change builds the awards section, stops `selected/index.md` admitting a photo by `award:` alone, and updates this file and the `selected:` paragraph below; an awarded photo that Dermot has also flagged `selected: true` stays on Selected by that flag. **The Selected page keeps its name** (Dermot's ruling, same day, "leave it as selected"): after the split it holds only his own picks, which is exactly what the word describes, so only the intro sentence admitting competition placings comes out; no rename, and the `/selected/` URL stays. The validator warns at the threshold so the count is not missed.
 
 **`panels:` (optional) stacks a panel picture on a phone** (added 11 October
@@ -218,7 +245,9 @@ without any of them being put against the champion of their kind.
 no `selected: true` to appear and adding the award is enough — until the fourth awarded photo, when the winners move to their own section (see the `award:` paragraph above). Context: the site's publication bar is
 deliberately permissive (anything as interesting as the site's floor goes up
 unless too similar), so this page is where the ceiling stays visible. It is
-unrelated to `featured:`, which only reserves a homepage slide.
+also the pool for `featured:`: since 6 December 2026 the homepage's featured
+slides are chosen only from the selected and awarded photos (see the
+`featured:` paragraph above).
 
 **Country is derived, not written.** There is no `country:` field. `.eleventy.js`
 takes the last comma-separated segment of `location`, so "Enkewa, Maasai Mara,
@@ -868,7 +897,8 @@ it.
   that is neither `true` nor a positive integer — or a numeric featured
   position claimed twice (since 27 August 2026; a quoted `"1"` silently
   becomes an unranked slide and `0`/`false` silently behave as unflagged, so
-  only the two meaningful shapes are accepted), or a **UTF-8 byte order
+  only the two meaningful shapes are accepted), or a `featured:` on a page
+  with neither `selected: true` nor `award:` (since 6 December 2026), or a **UTF-8 byte order
   mark** before the opening `---` (since 22 September 2026). That last one is
   the only check here written for a reader other than this build: gray-matter
   strips a BOM, so a marked file renders perfectly and the mark is invisible
@@ -879,7 +909,8 @@ it.
   Landscape/Documentary/Creative photo with no `setting:` — that absence
   is a judgement not yet made, and staying off `/natural-or-built/` is the
   deliberate behaviour — on more than 10 `featured:` photos, where the
-  documented cap drops the back of the sequence — and on a subject carried by
+  documented cap drops the back of the sequence — on two featured photos in
+  one album, where the second never shows — and on a subject carried by
   fewer than four photos, the floor under a `/subjects/` page. The category and
   competition vocabularies live at the top of the script; a new category is
   added there in the same change that introduces it. The full testing
