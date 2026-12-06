@@ -62,7 +62,9 @@ Fails on:
 - an awarded photo that is not featured (unless another awarded photo holds
   its album), or whose featured position is not a number below every
   non-awarded slide's (6 December 2026) — awarded images take priority, by
-  Dermot's rule
+  Dermot's rule. Above ten awarded albums the slideshow cannot hold them
+  all, so the check becomes "ten are featured" (the best ten or the most
+  recent ten, his rule the same day)
 - a `featured:` on a page with neither `selected: true` nor `award:`
   (6 December 2026) — featured slides are the best subset of the selected
   and awarded photos, by Dermot's rule

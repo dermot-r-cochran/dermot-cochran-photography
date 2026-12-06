@@ -409,13 +409,21 @@ if (featuredCount > 10) {
 // slide comes before every other one: a numbered position lower than any
 // non-awarded slide's. `featured: true` slides always follow the numbered
 // ones, so an awarded photo on `true` is behind any numbered selected slide.
+// The slideshow holds 10 slides, so above ten awarded albums only ten can be
+// featured: then the best ten, or the most recent ten (Dermot, the same
+// day), and the check is only that ten of them are.
 const awardedAlbumsFeatured = new Set(
   awardedPhotos.filter((p) => p.featured).map((p) => p.album)
 );
-for (const p of awardedPhotos) {
-  if (!p.featured && !awardedAlbumsFeatured.has(p.album)) {
-    fail(p.file, `an awarded photo must be featured - awarded images take priority on the homepage slideshow (Dermot, 6 December 2026); give it a numbered featured: position ahead of the selected slides`);
+const awardedAlbums = new Set(awardedPhotos.map((p) => p.album));
+if (awardedAlbums.size <= 10) {
+  for (const p of awardedPhotos) {
+    if (!p.featured && !awardedAlbumsFeatured.has(p.album)) {
+      fail(p.file, `an awarded photo must be featured - awarded images take priority on the homepage slideshow (Dermot, 6 December 2026); give it a numbered featured: position ahead of the selected slides`);
+    }
   }
+} else if (awardedAlbumsFeatured.size < 10) {
+  fail("(featured)", `awarded photos span ${awardedAlbums.size} albums but only ${awardedAlbumsFeatured.size} are featured - with more than ten, feature the best ten or the most recent ten (Dermot, 6 December 2026)`);
 }
 const rank = (e) => (typeof e.featured === "number" ? e.featured : Infinity);
 const otherRanks = featuredEntries.filter((e) => !e.awarded).map(rank);
