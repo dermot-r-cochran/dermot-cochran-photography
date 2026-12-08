@@ -6,6 +6,7 @@ location: "Amboseli, Kenya"
 year: 2025
 album: "Amboseli, October 2025"
 image: "elephant-at-sunset.jpg"
+unlisted: true
 alt: "A bull elephant in near-total silhouette facing the camera with its ears spread wide, the pale curve of a tusk just catching the light beneath, standing on a low dark horizon against a sky where the sun burns diffusely through banked cloud and the gold fades away to grey at the right"
 order: 128
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
