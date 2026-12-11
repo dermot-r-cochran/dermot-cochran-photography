@@ -10,6 +10,7 @@ alt: "Tightly packed clusters of small round fungi, in monochrome, bright white 
 order: 254
 competitions: [DCC, WNPA, IPF-Nature]
 subjects: [Fungi, Woodland, Monochrome]
+unlisted: true
 source: "109MSYWD/_DSC7791.JPG"
 ---
 
