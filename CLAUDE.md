@@ -1241,6 +1241,9 @@ ones unlisted for quality, and what failed:
 | *Clematis Seedheads* | 8 Dec 2026 | Dermot's call, the same four. Soft, with the seedheads crowded to the left edge against a muddy background. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side |
 | *Yellow-billed Stork* | 8 Dec 2026 | Dermot's call, the same four. Soft across the bird at ISO 12800, the raised wing a smear; the *Vulture Landing* fault. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side |
 | *Great Black-backed Gull* (Ireland's Eye) | 11 Dec 2026 | Dermot's call, the one out for *Upturned* at the soft ceiling. Smeared and noisy across the whole bird at site size, with no crisp feather edge, in a conventional side-on portrait; the *Jeanie Johnston* softness. *Great Black-backed Gull with Chick*, its mono and *Great Black-backed Gull Chicks* keep the kind. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side and at full size |
+| *Backlit Tree Fern, in Mono* | 11 Dec 2026 | Dermot's call, three days after it went up: *"They were not successful as mono conversions."* Fails the mono gate, not clearly better in mono than in colour. The colour page stays |
+| *Doe at the Rut, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page, his December Winter League entry, stays |
+| *Yellow Clusters on a Fallen Branch, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page stays |
 
 The other unlisted pages are **not** negative examples of quality. They were
 one photograph published twice (a second crop, a second attempt, a second

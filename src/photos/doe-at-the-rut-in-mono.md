@@ -10,6 +10,7 @@ alt: "A young fallow doe stands side-on in short grass, in monochrome, head turn
 order: 253
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Deer, Monochrome]
+unlisted: true
 source: "115DEERP/DSC_0275.JPG"
 ---
 
