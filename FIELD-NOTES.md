@@ -229,6 +229,24 @@ apart, each piece only has to survive its own fall.
 - **After any drop:** check each lens for focus and aperture faults, and the
   body's mount for play or a bent flange, before the next outing.
 
+**In public, and whenever the bag goes down** (added 12 December 2026, the
+same day, at Dermot's request). Three ideas, kept short on purpose: a long
+safety checklist loses the wood for the trees, and nearly every item on one
+is an instance of these.
+
+1. **The bag is either shut or within reach of your hand.** Zipped before it
+   goes down, opened only lying flat, touching you, one item out at a time.
+2. **Nothing is ever left unattended.** Bag, camera or tripod, whatever the
+   risk is: theft, wind, tide or someone's foot.
+3. **Look up before you look through.** The viewfinder hides the kerb, the
+   edge and the incoming tide.
+
+Two notes that stand apart from them. **People:** taking photographs in
+public places in Ireland is generally lawful; if someone objects, lower the
+camera and move on, and the site's own rule is stricter (`CLAUDE.md`,
+*People in photographs*). **Cards:** the filled cards ride on the person,
+not in the bag, so the day's frames survive losing it.
+
 ## Fallow deer at the park distance — Phoenix Park, the Fifteen Acres
 
 Written 19 September 2026 after the Saturday Shutters morning in mist, with
