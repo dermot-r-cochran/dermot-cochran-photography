@@ -229,6 +229,36 @@ apart, each piece only has to survive its own fall.
 - **After any drop:** check each lens for focus and aperture faults, and the
   body's mount for play or a bent flange, before the next outing.
 
+**In public, and whenever the bag goes down** (added 12 December 2026, the
+same day, at Dermot's request):
+
+- **Zip it shut before setting it down, every time.** Most drops come from
+  lifting a half-open bag; open it only lying flat, lid up, never stood on
+  its end.
+- **Where it goes:** away from edges, steps, cliff tops, the tide line,
+  puddles and paths. On wet or muddy ground the kneeling mat or a bin bag
+  goes under it.
+- **Keep it touching you:** a strap round a leg, an ankle or a chair leg, or
+  a foot against it. A bag one step away is easy to lift.
+- **One item out at a time,** and back in before the next. Nothing lies
+  loose on the ground or a wall.
+- **In crowds, the bag in view and on the front,** never on the back of a
+  café chair. A plain bag and an unbranded strap draw less notice.
+- **Strap round the wrist** at a boat rail, a hide window or a bridge
+  parapet, against a snatch and against the water.
+- **A camera on a tripod is never left,** even briefly; a hand near it in
+  crowds and wind, and the bag on the centre-column hook to steady it.
+- **Look before raising the viewfinder,** since it hides kerbs, traffic,
+  cliff edges and the incoming tide (the Bull Island causeway, the coast),
+  and never step backwards while looking through it. Keep tripod legs and
+  straps out of a busy path.
+- **People:** taking photographs in public places in Ireland is generally
+  lawful; if someone objects, lower the camera and move on. The site's own
+  rule is stricter (`CLAUDE.md`, *People in photographs*).
+- **If the bag is lost:** the filled cards ride on the person, not in the
+  bag, so the day's frames survive it. Serial numbers, a photograph of the
+  kit and the insurance details are kept on the desktop, not here.
+
 ## Fallow deer at the park distance — Phoenix Park, the Fifteen Acres
 
 Written 19 September 2026 after the Saturday Shutters morning in mist, with
