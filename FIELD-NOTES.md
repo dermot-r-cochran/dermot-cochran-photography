@@ -210,6 +210,25 @@ recall page before trusting it.
   same cell with a little more capacity; either fits. Nothing here crosses
   over to the D7200 or the D3100.
 
+## Packing for travel — lenses off the body, every one capped
+
+Decided 12 December 2026 (Dermot: in future, unmount and cap each lens
+before it goes into a travel bag, since the bayonet mount is the weak link
+in a dropped bag). A lens left on a body is a lever on the mount when the
+bag lands, and the longer and heavier the lens the larger the force; packed
+apart, each piece only has to survive its own fall.
+
+- **Caps on everything:** front and rear on each lens, a body cap on each
+  body. The rear cap guards the lens mount and its contacts as well.
+- **Padded dividers that hold each piece snugly.** A capped lens loose in
+  the bag can still strike the body.
+- **The cost is the first lens change of the day.** Mount out of the wind,
+  body facing down, and expect to check for sensor dust sooner on dusty
+  trips. Once out shooting, carrying the camera with a lens on (strap or
+  holster) is unchanged; the rule is for the bag in transit.
+- **After any drop:** check each lens for focus and aperture faults, and the
+  body's mount for play or a bent flange, before the next outing.
+
 ## Fallow deer at the park distance — Phoenix Park, the Fifteen Acres
 
 Written 19 September 2026 after the Saturday Shutters morning in mist, with
