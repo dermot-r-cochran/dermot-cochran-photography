@@ -144,6 +144,14 @@ img {
   margin-bottom: var(--spacing-lg);
 }
 
+/* Archive pages: where the page sits, above its title (#383). */
+.breadcrumb {
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-xs);
+}
+
 /* Text pages (About, License, Contact): the reset zeroes every margin, so
    paragraphs, lists and section headings need their own spacing back */
 /* The photo grids are lists too, but not prose: left out here, they keep the
@@ -318,6 +326,13 @@ img {
   gap: var(--spacing-md);
   list-style: none;
   margin-top: var(--spacing-lg);
+}
+/* An album of two or three photographs: tiles keep a moderate size and sit
+   centred, instead of filling the first columns and leaving the right of the
+   page empty (#383). */
+.gallery-grid--few {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 360px));
+  justify-content: center;
 }
 .gallery-grid__item a {
   display: block;

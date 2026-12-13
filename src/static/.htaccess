@@ -65,6 +65,14 @@ Options -Indexes
   RewriteRule ^photos/(gull-in-high-key|three-stops-over)/?$ - [G,L]
 </IfModule>
 
+# Two image files renamed from their camera names (#383, 13 December 2026):
+# a permanent redirect, so a shared link or an indexed image still resolves.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^images/photos/dsc_1000\.jpg$ /images/photos/ladybird-on-thistle.jpg [R=301,L]
+  RewriteRule ^images/photos/dsc_1030\.jpg$ /images/photos/hoverfly-on-thistle-flower.jpg [R=301,L]
+</IfModule>
+
 # Prevent content-type sniffing
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"

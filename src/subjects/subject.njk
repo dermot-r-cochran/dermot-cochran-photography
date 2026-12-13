@@ -14,8 +14,8 @@ eleventyComputed:
   title: "{{ group.key | safe }}"
   description: "Photos tagged {{ group.key | safe }}."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/subjects/">Subjects</a> <span aria-hidden="true">›</span> <span aria-current="page">{{ group.key }}</span></nav>
 <h1 class="page-title">{{ group.key }}</h1>
-<p class="page-intro"><a href="/subjects/">All subjects</a></p>
 {% set seeAlso = group.key | subjectSeeAlso %}
 {% if seeAlso.length %}
 <p class="page-intro">More {{ group.key | lower }}:

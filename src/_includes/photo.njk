@@ -75,17 +75,25 @@ eleventyComputed:
       <dd>{% if collections.photoNaturalOrBuilt | hasGroup(place) %}<a href="/natural-or-built/{{ place | slugify }}/">{{ place }}</a>{% else %}{{ place }}{% endif %}</dd>
     </div>
     {% endif %}
+    {# Location and country on one line (#383): the place links to its
+       location page and the country, its last segment, to the country page.
+       A one-segment location is its own country; open water (AT_SEA_LOCATIONS)
+       has a country that is not in the string, so it follows in brackets. #}
+    {% set country = location | countryOf %}
+    {% set parts = location.split(", ") %}
+    {% set lastPart = parts[parts.length - 1] %}
     <div class="photo-meta__row">
       <dt>Location</dt>
-      <dd>{% if collections.photoLocations | hasGroup(location) %}<a href="/location/{{ location | slugify }}/">{{ location }}</a>{% else %}{{ location }}{% endif %}</dd>
+      <dd>
+        {%- if parts.length > 1 and country == lastPart -%}
+          {%- set place = parts.slice(0, -1).join(", ") -%}
+          {%- if collections.photoLocations | hasGroup(location) %}<a href="/location/{{ location | slugify }}/">{{ place }}</a>{% else %}{{ place }}{% endif %}, {% if collections.photoCountries | hasGroup(country) %}<a href="/country/{{ country | slugify }}/">{{ country }}</a>{% else %}{{ country }}{% endif -%}
+        {%- else -%}
+          {%- if collections.photoLocations | hasGroup(location) %}<a href="/location/{{ location | slugify }}/">{{ location }}</a>{% else %}{{ location }}{% endif -%}
+          {%- if country and country != location %} ({% if collections.photoCountries | hasGroup(country) %}<a href="/country/{{ country | slugify }}/">{{ country }}</a>{% else %}{{ country }}{% endif %}){% endif -%}
+        {%- endif -%}
+      </dd>
     </div>
-    {% set country = location | countryOf %}
-    {% if country %}
-    <div class="photo-meta__row">
-      <dt>Country</dt>
-      <dd>{% if collections.photoCountries | hasGroup(country) %}<a href="/country/{{ country | slugify }}/">{{ country }}</a>{% else %}{{ country }}{% endif %}</dd>
-    </div>
-    {% endif %}
     <div class="photo-meta__row">
       <dt>Year</dt>
       <dd>{% if collections.photoYears | hasGroup(year) %}<a href="/year/{{ year }}/">{{ year }}</a>{% else %}{{ year }}{% endif %}</dd>

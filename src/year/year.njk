@@ -14,8 +14,8 @@ eleventyComputed:
   title: "{{ group.key | safe }}"
   description: "Photos taken in {{ group.key | safe }}."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/year/">Years</a> <span aria-hidden="true">›</span> <span aria-current="page">{{ group.key }}</span></nav>
 <h1 class="page-title">{{ group.key }}</h1>
-<p class="page-intro"><a href="/year/">All years</a></p>
 <ul class="gallery-grid">
 {% for photo in group.items %}
   {% include "gallery-item.njk" %}
