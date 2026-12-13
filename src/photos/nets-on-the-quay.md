@@ -12,6 +12,7 @@ setting: "Built"
 competitions: [DCC]
 subjects: [Waterfronts and Harbours]
 source: "139LIGHT/DSC_3334.JPG"
+taken: "2026-12-05T12:06:36"
 description: "Red, teal and blue trawl nets heaped on the quay at Howth harbour."
 ---
 

@@ -6,6 +6,8 @@ location: "Amboseli, Kenya"
 year: 2025
 album: "Amboseli, October 2025"
 image: "the-path.jpg"
+source: "124KENYA/DSC_9310.NEF"
+taken: "2025-10-17T07:24:59"
 alt: "A trodden path curving away through a wide expanse of pale green marsh grass toward a distant lake and a dark line of trees, under a hazy blue sky"
 order: 216
 setting: "Natural"

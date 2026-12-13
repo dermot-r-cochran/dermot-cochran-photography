@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "leopard-in-morning-light.jpg"
+source: "102KENYA/DSC_0271.NEF"
+taken: "2025-10-19T07:20:10"
 alt: "A leopard resting in dew-covered grass, its face lit by low golden sunrise light"
 order: 16
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

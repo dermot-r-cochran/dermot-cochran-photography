@@ -11,6 +11,7 @@ order: 230
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Deer]
 source: "115DEERP/DSC_0275.JPG"
+taken: "2026-10-31T12:10:21"
 ---
 
 The last Saturday of October, when the bucks have stopped eating and do

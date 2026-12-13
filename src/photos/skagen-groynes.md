@@ -6,6 +6,8 @@ location: "Skagen, Denmark"
 year: 2026
 album: "Skagen, May 2026"
 image: "skagen-groynes.jpg"
+source: "109MAY25/DSC_0675.NEF"
+taken: "2026-05-21T07:28:38"
 alt: "A curving pale sand beach seen from above, meeting shallow green-blue water, with a line of dark rock groynes projecting into the sea and dune vegetation along the near edge"
 order: 86
 selected: true

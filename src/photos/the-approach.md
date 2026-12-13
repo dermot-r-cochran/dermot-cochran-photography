@@ -11,6 +11,7 @@ order: 233
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Lions]
 source: "128ENKWA/DSC_6194.JPG"
+taken: "2025-10-22T10:44:01"
 ---
 
 By mid-morning most lions are lying down. This one was still walking, and kept

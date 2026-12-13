@@ -11,6 +11,7 @@ order: 249
 competitions: [DCC, WNPA]
 subjects: [Gulls, Autumn, Young Animals]
 source: "100LIGHT/DSC_3121.JPG"
+taken: "2026-11-28T16:20:44"
 ---
 
 A gull in its first winter, feathered in the browns of the drift it chose.

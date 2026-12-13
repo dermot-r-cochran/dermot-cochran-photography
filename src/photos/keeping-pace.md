@@ -12,6 +12,7 @@ setting: "Natural"
 competitions: [DCC]
 subjects: [Antelope]
 source: "123KENYA/DSC_8952.JPG, DSC_8953.JPG, DSC_8954.JPG"
+taken: "2025-10-16T14:30:45"
 panels:
   count: 3
   gutter: 10

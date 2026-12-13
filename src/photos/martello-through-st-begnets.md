@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "Dalkey Island, June 2026"
 image: "martello-through-st-begnets.jpg"
+source: "129DALKY/DSC_9839.NEF"
+taken: "2026-06-13T13:33:34"
 alt: "A rough granite window opening in a roofless church wall, framing a Martello tower standing on rising green ground beyond"
 order: 149
 competitions: [DCC]

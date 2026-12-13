@@ -6,6 +6,8 @@ location: "Tenerife, Spain"
 year: 2026
 album: "Tenerife, January 2026"
 image: "volcanic-strata.jpg"
+source: "126TNRFE/DSC_7917.NEF"
+taken: "2026-01-29T17:07:02"
 alt: "Diagonal bands of black, brown and cream volcanic ash layers exposed in a roadside cutting on Mount Teide"
 order: 38
 selected: true

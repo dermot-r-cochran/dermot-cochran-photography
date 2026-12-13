@@ -215,6 +215,15 @@ for (const file of files) {
   // one that must never be argued around.
   if (data.award !== undefined) awardCount += 1;
 
+  // `taken:` orders an album by shooting time (lib/derivations.js). It must be
+  // a quoted string: an unquoted YAML timestamp parses to a Date in UTC, and a
+  // malformed one would sort the album by accident rather than by the camera.
+  if (data.taken !== undefined) {
+    if (typeof data.taken !== "string" || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/.test(data.taken)) {
+      fail(file, `taken ${JSON.stringify(data.taken)} must be a quoted "YYYY-MM-DDTHH:MM:SS" camera time`);
+    }
+  }
+
   if (data.unlisted !== undefined) {
     if (data.unlisted !== true) {
       fail(file, `unlisted ${JSON.stringify(data.unlisted)} must be exactly true - remove the key for a listed photo`);

@@ -10,6 +10,7 @@ alt: "A great white pelican running across the lake to take off, its wings raise
 order: 242
 setting: "Altered"
 source: "124KENYA/DSC_9845.JPG"
+taken: "2025-10-18T09:16:24"
 competitions: [DCC]
 subjects: [Waterbirds]
 ---

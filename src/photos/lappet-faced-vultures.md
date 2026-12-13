@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "lappet-faced-vultures.jpg"
+source: "102KENYA/DSC_0742.NEF"
+taken: "2025-10-19T08:40:58"
 alt: "Lappet-faced and white-backed vultures squabbling over a carcass, one with a wing fully spread"
 order: 28
 selected: true

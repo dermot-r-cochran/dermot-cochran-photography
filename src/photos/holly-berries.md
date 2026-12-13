@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2025
 album: "Farmleigh, Dublin"
 image: "holly-berries.jpg"
+source: "105FARML/DSC_6781.NEF"
+taken: "2025-11-01T13:48:24"
 alt: "A cluster of five scarlet holly berries on a woody stem, among glossy dark green smooth-edged leaves"
 order: 151
 competitions: [DCC, WNPA]

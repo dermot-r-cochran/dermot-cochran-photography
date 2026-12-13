@@ -13,6 +13,7 @@ const {
   listedPhotos,
   naturalOrBuilt,
   selectHomepagePhotos,
+  sharePhoto,
   slugify,
   subjectsWithParents,
   SUBJECT_SEE_ALSO,
@@ -117,6 +118,38 @@ test("groupPhotosBy buckets by slug and sorts by key", () => {
   );
   assert.deepEqual(groups.map((g) => [g.key, g.items.length]), [["A Album", 1], ["B Album", 2]]);
   assert.equal(groups[1].slug, "b-album");
+});
+
+test("groupPhotosBy runs an album in shooting order when every photo has a time", () => {
+  const dusk = photo({ album: "Mara", taken: "2025-10-20T18:40:00", order: 1 });
+  const dawn = photo({ album: "Mara", taken: "2025-10-20T06:10:00", order: 2 });
+  const [mara] = groupPhotosBy([dusk, dawn], "album");
+  assert.deepEqual(mara.items, [dawn, dusk]);
+});
+
+test("groupPhotosBy falls back to site order when an album photo has no time", () => {
+  const a = photo({ album: "Mara", taken: "2025-10-20T18:40:00", order: 1 });
+  const b = photo({ album: "Mara", order: 2 });
+  const c = photo({ album: "Mara", taken: "2025-10-20T06:10:00", order: 3 });
+  const [mara] = groupPhotosBy([c, b, a], "album");
+  assert.deepEqual(mara.items, [a, b, c]);
+});
+
+test("groupPhotosBy leads other archives with awarded, then Selected, newest first", () => {
+  const old = photo({ year: 2025, order: 1 });
+  const fresh = photo({ year: 2025, order: 9 });
+  const picked = photo({ year: 2025, selected: true, order: 2 });
+  const won = photo({ year: 2025, award: "First place", order: 3 });
+  const [y] = groupPhotosBy([old, fresh, picked, won], "year");
+  assert.deepEqual(y.items, [won, picked, fresh, old]);
+});
+
+test("sharePhoto offers an album's awarded or Selected frame, not its first tile", () => {
+  const dawn = photo({ album: "Mara", taken: "2025-10-20T06:10:00", order: 1 });
+  const picked = photo({ album: "Mara", taken: "2025-10-20T18:40:00", selected: true, order: 2 });
+  const [mara] = groupPhotosBy([picked, dawn], "album");
+  assert.equal(mara.items[0], dawn);
+  assert.equal(sharePhoto(mara.items), picked);
 });
 
 test("groupPhotosBy drops photos whose key is empty", () => {

@@ -6,6 +6,8 @@ location: "Lake Naivasha, Kenya"
 year: 2025
 album: "Lake Naivasha, October 2025"
 image: "fish-eagle-with-a-catch.jpg"
+source: "124KENYA/DSC_9612.NEF"
+taken: "2025-10-18T08:25:08"
 alt: "An African fish eagle lifting away from the surface of the lake with a fish gripped in its talons, wings fully spread, water streaming from its feet and a burst of frozen droplets arcing back across the calm green water behind it"
 order: 120
 competitions: [DCC]

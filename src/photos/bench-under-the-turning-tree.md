@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2025
 album: "Farmleigh, Dublin"
 image: "bench-under-the-turning-tree.jpg"
+source: "105FARML/DSC_6774.NEF"
+taken: "2025-11-01T13:44:30"
 alt: "An empty wooden bench on mown grass beneath a spreading tree half stripped of its leaves, with fallen leaves scattered across the grass around it"
 order: 150
 setting: Altered

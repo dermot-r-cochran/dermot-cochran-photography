@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2024
 album: "Farmleigh, Dublin"
 image: "delphinium-spires.jpg"
+source: "105FARML/_DSC5683.NEF"
+taken: "2024-06-22T10:19:39"
 alt: "Tall delphinium spires in deep blue and violet standing above a herbaceous border, many florets showing pale centres, with sunlit green foliage and pink and white roses behind them against an old garden wall"
 order: 145
 selected: true

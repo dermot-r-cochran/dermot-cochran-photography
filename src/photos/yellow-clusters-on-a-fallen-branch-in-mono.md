@@ -12,6 +12,7 @@ competitions: [DCC, WNPA, IPF-Nature]
 subjects: [Fungi, Woodland, Monochrome]
 unlisted: true
 source: "109MSYWD/_DSC7791.JPG"
+taken: "2024-10-19T11:30:23"
 ---
 
 The colour frame has its own page. The caps are pale yellow there; here they
