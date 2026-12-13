@@ -33,9 +33,12 @@ templateEngineOverride: njk
   </div>
   <button type="button" class="home-slideshow__prev" aria-label="Previous photo">‹</button>
   <button type="button" class="home-slideshow__next" aria-label="Next photo">›</button>
-  <div class="home-slideshow__dots" role="tablist" aria-label="Choose slide">
-    {% for photo in slideshowPhotos %}
-    <button type="button" class="home-slideshow__dot{% if loop.first %} is-active{% endif %}" role="tab" aria-selected="{% if loop.first %}true{% else %}false{% endif %}" aria-label="Go to slide {{ loop.index }}: {{ photo.data.title }}"></button>
-    {% endfor %}
+  <div class="home-slideshow__controls">
+    <button type="button" class="home-slideshow__pause" hidden>Pause</button>
+    <div class="home-slideshow__dots" role="tablist" aria-label="Choose slide">
+      {% for photo in slideshowPhotos %}
+      <button type="button" class="home-slideshow__dot{% if loop.first %} is-active{% endif %}" role="tab" aria-selected="{% if loop.first %}true{% else %}false{% endif %}" aria-label="Go to slide {{ loop.index }}: {{ photo.data.title }}"></button>
+      {% endfor %}
+    </div>
   </div>
 </section>

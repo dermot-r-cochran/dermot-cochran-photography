@@ -6,11 +6,15 @@
   var dots = Array.prototype.slice.call(root.querySelectorAll(".home-slideshow__dot"));
   var prevBtn = root.querySelector(".home-slideshow__prev");
   var nextBtn = root.querySelector(".home-slideshow__next");
+  var pauseBtn = root.querySelector(".home-slideshow__pause");
   if (slides.length < 2) return;
 
   var INTERVAL_MS = 6000;
   var index = 0;
   var timer = null;
+  // Set by the Pause button and kept until Play: hovering or focusing away
+  // no longer restarts the advance once the visitor has stopped it.
+  var userPaused = false;
   var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Hidden slides ship with data-src instead of src so the homepage only
@@ -53,7 +57,7 @@
   }
 
   function start() {
-    if (prefersReducedMotion || timer) return;
+    if (prefersReducedMotion || userPaused || timer) return;
     timer = window.setInterval(next, INTERVAL_MS);
   }
 
@@ -81,6 +85,19 @@
       start();
     });
   });
+
+  // WCAG 2.2.2: anything that moves on its own for more than five seconds
+  // needs a way to pause it. With reduced motion nothing advances, so the
+  // button stays hidden.
+  if (pauseBtn && !prefersReducedMotion) {
+    pauseBtn.hidden = false;
+    pauseBtn.addEventListener("click", function () {
+      userPaused = !userPaused;
+      pauseBtn.textContent = userPaused ? "Play" : "Pause";
+      if (userPaused) stop();
+      else start();
+    });
+  }
 
   root.addEventListener("mouseenter", stop);
   root.addEventListener("mouseleave", start);

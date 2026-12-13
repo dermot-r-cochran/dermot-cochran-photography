@@ -224,6 +224,16 @@ for (const file of files) {
     }
   }
 
+  // `tile_position:` moves a grid tile's 3:2 crop off centre (#383, ruling 2).
+  // It goes straight into a style attribute, so only CSS position keywords
+  // and percentages pass: anything else would be a silent no-op at best.
+  if (data.tile_position !== undefined) {
+    const word = "(?:\\d{1,3}%|left|center|right|top|bottom)";
+    if (typeof data.tile_position !== "string" || !new RegExp(`^${word}(?: ${word})?$`).test(data.tile_position)) {
+      fail(file, `tile_position ${JSON.stringify(data.tile_position)} must be one or two CSS positions, e.g. "50% 60%"`);
+    }
+  }
+
   if (data.unlisted !== undefined) {
     if (data.unlisted !== true) {
       fail(file, `unlisted ${JSON.stringify(data.unlisted)} must be exactly true - remove the key for a listed photo`);
