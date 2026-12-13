@@ -78,6 +78,7 @@ day confirms or corrects it, rather than starting a new note.
    ```
 
 2. Place the image at `src/images/photos/<slug>.jpg`.
+3. Run `npm run thumbs` and commit the new file in `src/images/thumbs/`.
 
 That's all — category/location/year/album archive pages are generated
 automatically from front matter. No template changes needed, even for a
@@ -861,6 +862,17 @@ competitions — the headroom serves the wider entries, not DCC.
 
 - Landscape orientation: 1600 px long edge (1600×1067 for 3:2)
 - Portrait orientation: 1200×1600
+- **Every image has a grid thumbnail** (issue #383, 13 December 2026): a
+  640 px-wide copy of the same name in `src/images/thumbs/`, made by
+  `npm run thumbs` and committed. Every grid tile loads it and offers the
+  1600 px file through `srcset`, so the Gallery no longer downloads every
+  full-size photograph. They are committed rather than built so the overnight
+  cPanel deploy needs no image library; `sharp` is an optional dependency for
+  the script alone. The validator fails a missing thumbnail, a thumbnail with
+  no image, and one whose shape no longer matches its image. **Rerun
+  `npm run thumbs` whenever an image file changes**, including a recrop or a
+  tone change at the same size, which the shape check cannot see
+  (`npm run thumbs -- --all` remakes them all).
 - JPEG, sRGB, roughly 250–550 KB. Minimalist frames (silhouettes, plain skies)
   land well under that at quality 88 — that's fine, don't inflate quality.
 - Photos are heavily HDR/vivid-processed in camera (Nikon) — preserve the

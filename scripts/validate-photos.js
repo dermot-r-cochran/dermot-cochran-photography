@@ -396,6 +396,33 @@ for (const img of fs.readdirSync(IMAGES_DIR).sort()) {
   }
 }
 
+// Grid thumbnails (issue #383): every site image has a 640 px copy of the
+// same name in src/images/thumbs/, made by `npm run thumbs`, and every grid
+// tile loads it. A missing one is a broken tile; a thumbnail with no image is
+// dead weight. A thumbnail whose shape no longer matches its image was made
+// from an earlier crop: rerun the script whenever an image file changes.
+{
+  const { jpegSize } = require("../lib/panels.js");
+  const THUMBS_DIR = path.join(ROOT, "src", "images", "thumbs");
+  const thumbs = fs.existsSync(THUMBS_DIR) ? new Set(fs.readdirSync(THUMBS_DIR)) : new Set();
+  for (const img of fs.readdirSync(IMAGES_DIR).sort()) {
+    if (!thumbs.has(img)) {
+      fail(`src/images/photos/${img}`, "has no grid thumbnail in src/images/thumbs/ - run `npm run thumbs`");
+      continue;
+    }
+    const full = jpegSize(fs.readFileSync(path.join(IMAGES_DIR, img)));
+    const small = jpegSize(fs.readFileSync(path.join(THUMBS_DIR, img)));
+    if (full && small && Math.abs(full.width / full.height - small.width / small.height) > 0.01) {
+      fail(`src/images/thumbs/${img}`, `is ${small.width}x${small.height}, not the shape of its ${full.width}x${full.height} image - it was made from an earlier crop; run \`npm run thumbs -- --all\``);
+    }
+  }
+  for (const t of [...thumbs].sort()) {
+    if (!fs.existsSync(path.join(IMAGES_DIR, t))) {
+      fail(`src/images/thumbs/${t}`, "has no image in src/images/photos/ - remove it, or run `npm run thumbs`, which removes it");
+    }
+  }
+}
+
 // Featured slides are capped at FEATURED_CAP (7) so three slots always go to
 // recent work (Dermot, 6 December 2026); featuring more silently drops the
 // back of the sequence. CLAUDE.md documents the drop as intended behaviour,

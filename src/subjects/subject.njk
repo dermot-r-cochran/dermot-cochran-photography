@@ -11,8 +11,8 @@ pagination:
 permalink: "/subjects/{{ group.slug }}/"
 layout: base.njk
 eleventyComputed:
-  title: "{{ group.key }}"
-  description: "Photos tagged {{ group.key }}."
+  title: "{{ group.key | safe }}"
+  description: "Photos tagged {{ group.key | safe }}."
 ---
 <h1 class="page-title">{{ group.key }}</h1>
 <p class="page-intro"><a href="/subjects/">All subjects</a></p>
@@ -23,11 +23,6 @@ eleventyComputed:
 {% endif %}
 <ul class="gallery-grid">
 {% for photo in group.items %}
-  <li class="gallery-grid__item">
-    <a href="{{ photo.url }}">
-      <img src="/images/photos/{{ photo.data.image }}" alt="{{ photo.data.alt }}" loading="lazy" />
-      <span class="gallery-grid__caption">{{ photo.data.title }}</span>
-    </a>
-  </li>
+  {% include "gallery-item.njk" %}
 {% endfor %}
 </ul>

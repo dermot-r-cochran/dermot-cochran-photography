@@ -18,12 +18,7 @@ comments: true
 <ul class="gallery-grid">
 {% for photo in collections.photos %}
 {% if photo.data.selected or photo.data.award %}
-  <li class="gallery-grid__item">
-    <a href="{{ photo.url }}">
-      <img src="/images/photos/{{ photo.data.image }}" alt="{{ photo.data.alt }}" loading="lazy" />
-      <span class="gallery-grid__caption">{{ photo.data.title }}</span>
-    </a>
-  </li>
+  {% include "gallery-item.njk" %}
 {% endif %}
 {% endfor %}
 </ul>
