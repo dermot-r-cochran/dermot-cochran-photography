@@ -2,7 +2,6 @@
 layout: base.njk
 title: "Gallery"
 description: "Photography gallery — nature, wildlife, landscape, macro, and occasional architecture shots by Dermot R. Cochran."
-comments: true
 ---
 <h1 class="page-title">Gallery</h1>
 <p class="page-intro">

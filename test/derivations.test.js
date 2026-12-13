@@ -7,6 +7,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 
 const {
+  albumDescription,
   countryOf,
   groupPhotosBy,
   isListed,
@@ -150,6 +151,21 @@ test("sharePhoto offers an album's awarded or Selected frame, not its first tile
   const [mara] = groupPhotosBy([picked, dawn], "album");
   assert.equal(mara.items[0], dawn);
   assert.equal(sharePhoto(mara.items), picked);
+});
+
+test("albumDescription gives the count and a shared country", () => {
+  const a = photo({ album: "Amboseli, October 2025", location: "Amboseli, Kenya" });
+  const b = photo({ album: "Amboseli, October 2025", location: "Amboseli, Kenya" });
+  const [g] = groupPhotosBy([a, b], "album");
+  assert.equal(albumDescription(g), "Amboseli, October 2025: 2 photographs by Dermot R. Cochran, taken in Kenya.");
+  const c = photo({ album: "Scandinavia", location: "Oslo, Norway" });
+  const d = photo({ album: "Scandinavia", location: "Malmö, Sweden" });
+  const [s] = groupPhotosBy([c, d], "album");
+  assert.equal(albumDescription(s), "Scandinavia: 2 photographs by Dermot R. Cochran.");
+  const [sea] = groupPhotosBy([photo({ album: "Scandinavia, May 2025", location: "Baltic Sea" })], "album");
+  assert.equal(albumDescription(sea), "Scandinavia, May 2025: 1 photograph by Dermot R. Cochran, taken at sea.");
+  const [one] = groupPhotosBy([photo({ album: "UCD, July 2023", location: "UCD, Dublin, Ireland" })], "album");
+  assert.equal(albumDescription(one), "UCD, July 2023: 1 photograph by Dermot R. Cochran, taken in Ireland.");
 });
 
 test("groupPhotosBy drops photos whose key is empty", () => {

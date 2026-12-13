@@ -1,13 +1,12 @@
 ---
 layout: base.njk
 title: "Selected"
-description: "A short walk through the photographs Dermot R. Cochran stands behind hardest."
-comments: true
+description: "The photographs Dermot R. Cochran stands behind hardest: the strongest of each subject, and every competition placing."
 ---
 <h1 class="page-title">Selected</h1>
 <p class="page-intro">
-  The pick of the site, in one short walk. Any photograph that has placed in a
-  competition is here as well.
+  The pick of the site: the strongest photograph of each subject. Any photograph
+  that has placed in a competition is here as well.
 </p>
 
 {# A photo is on this page for either of two reasons: Dermot chose it
