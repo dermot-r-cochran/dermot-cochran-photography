@@ -109,6 +109,16 @@ rules are Dermot's (13 December 2026) and live in `groupPhotosBy` in
 which falls back to file dates and differed between machines. Add `taken:`
 with `source:` on every new page.
 
+**`tile_position:` (optional) moves a grid tile's crop** (13 December 2026,
+Dermot's ruling 2 on #383). Every grid tile is a fixed 3:2 crop of the
+image, centred; no masonry. A frame that loses its point in the middle of
+that crop carries a CSS position, quoted, e.g. `tile_position: "50% 60%"`
+(the second figure moves the window down a tall frame). It changes the tile
+only, never the photo page. *The Column* and *Table for One* carry it. A
+panel picture (`panels:`) is shown whole in its tile instead, letterboxed,
+because any 3:2 crop of a strip cuts off its outer panels. The validator
+accepts only one or two CSS positions.
+
 **`featured:` (optional) reserves a homepage slide.** The slideshow is
 normally the newest photo from each of the 10 most recently added-to albums —
 a recency sampler, not a best-of. A featured photo takes a slot ahead of that
