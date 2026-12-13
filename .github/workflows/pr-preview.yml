@@ -32,7 +32,9 @@ jobs:
 
       - name: Build site
         if: github.event.action != 'closed'
-        run: npm run build
+        # Built under the preview's own sub-path so its root-relative links
+        # resolve there (#386); the production build keeps the prefix "/".
+        run: npm run build -- --pathprefix=/dermot-cochran-photography/pr-preview/pr-${{ github.event.number }}/
 
       - name: Deploy or clean up preview
         # Pinned to a commit, not the movable v1 tag: this third-party action
