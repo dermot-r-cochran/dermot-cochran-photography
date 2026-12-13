@@ -56,5 +56,5 @@ description: "About Dermot R. Cochran, a Dublin photographer and member of Dubli
 <p>
   Photographs on this site, apart from the portrait above, and the writing about them,
   are licensed under CC BY-NC-ND 4.0; the
-  site's own code is MIT-licensed. The <a href="/license/">License page</a> has the full terms.
+  site's own code is MIT-licensed. The <a href="/license/">Licence page</a> has the full terms.
 </p>

@@ -23,9 +23,9 @@ eleventyComputed:
   # an empty string is falsy in Nunjucks (base.njk, sitemap.njk).
   noindex: "{% if group.items.length <= 2 %}yes{% endif %}"
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/albums/">Albums</a> <span aria-hidden="true">›</span> <span aria-current="page">{{ group.key }}</span></nav>
 <h1 class="page-title">{{ group.key }}</h1>
-<p class="page-intro"><a href="/albums/">All albums</a></p>
-<ul class="gallery-grid">
+<ul class="gallery-grid{% if group.items.length <= 3 %} gallery-grid--few{% endif %}">
 {% for photo in group.items %}
   {% include "gallery-item.njk" %}
 {% endfor %}

@@ -1,9 +1,9 @@
 ---
 layout: base.njk
-title: "License"
+title: "Licence"
 description: "Licensing for the photographs and the site code."
 ---
-<h1 class="page-title">License</h1>
+<h1 class="page-title">Licence</h1>
 <p class="page-intro">
   Copyright &copy; {{ build.copyrightYears }} Dermot R. Cochran, except the portrait on the
   About page, which is &copy;&nbsp;Declan Clarke. The photographs, with the writing about them, and
