@@ -9,6 +9,7 @@ const assert = require("node:assert/strict");
 const {
   albumDescription,
   countryOf,
+  galleryByYear,
   groupPhotosBy,
   isListed,
   listedPhotos,
@@ -151,6 +152,17 @@ test("sharePhoto offers an album's awarded or Selected frame, not its first tile
   const [mara] = groupPhotosBy([picked, dawn], "album");
   assert.equal(mara.items[0], dawn);
   assert.equal(sharePhoto(mara.items), picked);
+});
+
+test("galleryByYear runs newest year first, newest on the site first within it", () => {
+  const a = photo({ year: 2025, order: 1 });
+  const b = photo({ year: 2026, order: 2 });
+  const c = photo({ year: 2025, order: 3 });
+  const d = photo({ year: 2026, order: 4 });
+  const sections = galleryByYear([a, b, c, d]);
+  assert.deepEqual(sections.map((s) => s.year), [2026, 2025]);
+  assert.deepEqual(sections[0].items, [d, b]);
+  assert.deepEqual(sections[1].items, [c, a]);
 });
 
 test("albumDescription gives the count and a shared country", () => {
