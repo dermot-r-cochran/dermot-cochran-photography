@@ -8,6 +8,7 @@ const assert = require("node:assert/strict");
 
 const {
   albumDescription,
+  albumSections,
   countryOf,
   galleryByYear,
   groupPhotosBy,
@@ -163,6 +164,29 @@ test("galleryByYear runs newest year first, newest on the site first within it",
   assert.deepEqual(sections.map((s) => s.year), [2026, 2025]);
   assert.deepEqual(sections[0].items, [d, b]);
   assert.deepEqual(sections[1].items, [c, a]);
+});
+
+test("albumSections groups a month abroad as a trip, newest year first", () => {
+  const p = (album, location, extra = {}) => photo({ album, location, ...extra });
+  const photos = [
+    p("Amboseli, October 2025", "Amboseli, Kenya"),
+    p("Maasai Mara, October 2025", "Maasai Mara, Kenya", { selected: true }),
+    p("Maasai Mara, October 2025", "Maasai Mara, Kenya"),
+    p("Fernhill, November 2025", "Dublin, Ireland"),
+    p("London, August 2026", "London, England"),
+    p("Howth, December 2026", "Howth, Dublin, Ireland"),
+    p("Farmleigh, Dublin", "Dublin, Ireland")
+  ];
+  const sections = albumSections(groupPhotosBy(photos, "album"));
+  assert.deepEqual(sections.map((s) => s.title), ["2026", "2025", "Across visits"]);
+  assert.deepEqual(sections[0].trips, []);
+  assert.deepEqual(sections[0].albums.map((a) => a.album.key), ["Howth, December 2026", "London, August 2026"]);
+  assert.equal(sections[1].trips.length, 1);
+  assert.equal(sections[1].trips[0].title, "Kenya, October 2025");
+  assert.deepEqual(sections[1].trips[0].albums.map((a) => a.album.key), ["Amboseli, October 2025", "Maasai Mara, October 2025"]);
+  assert.equal(sections[1].trips[0].albums[1].cover, photos[1]);
+  assert.deepEqual(sections[1].albums.map((a) => a.album.key), ["Fernhill, November 2025"]);
+  assert.deepEqual(sections[2].albums.map((a) => a.album.key), ["Farmleigh, Dublin"]);
 });
 
 test("albumDescription gives the count and a shared country", () => {

@@ -5,6 +5,7 @@
 // This file is the wiring: passthroughs, filters, and collections.
 const {
   albumDescription,
+  albumSections,
   countryOf,
   galleryByYear,
   groupPhotosBy,
@@ -135,6 +136,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("countryOf", countryOf);
   eleventyConfig.addFilter("sharePhoto", sharePhoto);
   eleventyConfig.addFilter("albumDescription", albumDescription);
+  eleventyConfig.addFilter("albumSections", albumSections);
   eleventyConfig.addFilter("galleryByYear", galleryByYear);
   eleventyConfig.addFilter("wildOrCultivated", wildOrCultivated);
   eleventyConfig.addFilter("naturalOrBuilt", naturalOrBuilt);
