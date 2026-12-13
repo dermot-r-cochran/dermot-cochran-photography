@@ -6,6 +6,7 @@
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
+    "thumbs": "node scripts/make-thumbs.js",
     "check-links": "node scripts/check-links.js",
     "test": "node --test test/*.test.js && node scripts/validate-photos.js && eleventy --dryrun"
   },
@@ -24,5 +25,8 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.5",
     "gray-matter": "^4.0.3"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.34.5"
   }
 }

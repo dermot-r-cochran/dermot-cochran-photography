@@ -32,6 +32,9 @@
 
 html {
   font-size: 18px;
+  /* Keep the scrollbar's space whether or not a page scrolls, so the centred
+     layout does not shift sideways between short and long pages (#383). */
+  scrollbar-gutter: stable;
   scroll-behavior: smooth;
 }
 
@@ -143,13 +146,15 @@ img {
 
 /* Text pages (About, License, Contact): the reset zeroes every margin, so
    paragraphs, lists and section headings need their own spacing back */
+/* The photo grids are lists too, but not prose: left out here, they keep the
+   page's left edge instead of indenting 2rem beneath the heading (#383). */
 .main-content > p,
-.main-content > ul,
+.main-content > ul:not(.gallery-grid),
 .main-content > ol {
   margin-bottom: var(--spacing-md);
 }
 
-.main-content > ul,
+.main-content > ul:not(.gallery-grid),
 .main-content > ol {
   padding-left: var(--spacing-lg);
 }
@@ -314,14 +319,24 @@ img {
   list-style: none;
   margin-top: var(--spacing-lg);
 }
-.gallery-grid__item {
-  position: relative;
+.gallery-grid__item a {
+  display: block;
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+/* The frame holds the 3:2 crop; the title sits beneath it rather than over
+   the photograph (#383). Over the image it covered the bottom of every frame,
+   and under a Windows contrast theme, where browsers drop the gradient and
+   back the text with a solid plate, it became a label stuck on the picture. */
+.gallery-grid__frame {
+  display: block;
   overflow: hidden;
   border-radius: var(--radius);
   background: var(--color-surface);
   aspect-ratio: 3 / 2;
 }
-.gallery-grid__item img {
+.gallery-grid__frame img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -332,12 +347,14 @@ img {
   transform: scale(1.04);
 }
 .gallery-grid__caption {
-  position: absolute;
-  inset: auto 0 0 0;
-  padding: var(--spacing-sm) var(--spacing-md);
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+  display: block;
+  padding-top: var(--spacing-xs);
   font-family: var(--font-ui);
   font-size: 0.85rem;
+  line-height: 1.35;
+}
+.gallery-grid__item a:hover .gallery-grid__caption,
+.gallery-grid__item a:focus .gallery-grid__caption {
   color: var(--color-text);
 }
 

@@ -1,0 +1,19 @@
+{#- One tile of a photo grid, shared by every grid page (issue #383). Expects
+    `photo` from the enclosing loop.
+
+    The tile loads the 640 px thumbnail from images/thumbs/ (made by
+    `npm run thumbs`) and offers the 1600 px site image through srcset, so a
+    browser that needs more, such as a high-density phone showing one tile a
+    row, still gets a sharp picture. The title sits under the image rather
+    than over it, so the photograph is shown clean. -#}
+<li class="gallery-grid__item">
+  <a href="{{ photo.url }}">
+    <span class="gallery-grid__frame">
+      <img src="/images/thumbs/{{ photo.data.image }}"
+           srcset="/images/thumbs/{{ photo.data.image }} 640w, /images/photos/{{ photo.data.image }} 1600w"
+           sizes="(max-width: 600px) 100vw, 320px"
+           alt="{{ photo.data.alt }}" loading="lazy" decoding="async" />
+    </span>
+    <span class="gallery-grid__caption">{{ photo.data.title }}</span>
+  </a>
+</li>

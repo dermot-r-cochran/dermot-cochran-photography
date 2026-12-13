@@ -46,6 +46,11 @@
   {%- if image and alt %}
     {%- set shareImage = image %}
     {%- set shareImageAlt = alt %}
+  {%- elif group and group.items and group.items.length and group.items[0].data.image %}
+    {#- An album or other archive page shares its own first photograph, not
+        the homepage's (#383): a shared album link showed the cheetah. -#}
+    {%- set shareImage = group.items[0].data.image %}
+    {%- set shareImageAlt = group.items[0].data.alt %}
   {%- elif collections.homepagePhotos and collections.homepagePhotos.length %}
     {%- set shareImage = collections.homepagePhotos[0].data.image %}
     {%- set shareImageAlt = collections.homepagePhotos[0].data.alt %}

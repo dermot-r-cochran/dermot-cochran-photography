@@ -12,8 +12,8 @@ permalink: "/albums/{{ group.slug }}/"
 layout: base.njk
 comments: true
 eleventyComputed:
-  title: "{{ group.key }}"
-  description: "The {{ group.key }} album."
+  title: "{{ group.key | safe }}"
+  description: "The {{ group.key | safe }} album."
   # An album of one or two photographs stays on the site and in the Albums
   # list, but asks search engines not to index it and leaves the sitemap.
   # Google read such a page as empty and flagged five of them "Soft 404"
@@ -27,11 +27,6 @@ eleventyComputed:
 <p class="page-intro"><a href="/albums/">All albums</a></p>
 <ul class="gallery-grid">
 {% for photo in group.items %}
-  <li class="gallery-grid__item">
-    <a href="{{ photo.url }}">
-      <img src="/images/photos/{{ photo.data.image }}" alt="{{ photo.data.alt }}" loading="lazy" />
-      <span class="gallery-grid__caption">{{ photo.data.title }}</span>
-    </a>
-  </li>
+  {% include "gallery-item.njk" %}
 {% endfor %}
 </ul>
