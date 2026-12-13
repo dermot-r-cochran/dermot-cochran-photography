@@ -4,6 +4,7 @@
 // without booting Eleventy; each function carries its own rationale there.
 // This file is the wiring: passthroughs, filters, and collections.
 const {
+  albumDescription,
   countryOf,
   groupPhotosBy,
   sharePhoto,
@@ -132,6 +133,7 @@ module.exports = function(eleventyConfig) {
   // without repeating the derivation.
   eleventyConfig.addFilter("countryOf", countryOf);
   eleventyConfig.addFilter("sharePhoto", sharePhoto);
+  eleventyConfig.addFilter("albumDescription", albumDescription);
   eleventyConfig.addFilter("wildOrCultivated", wildOrCultivated);
   eleventyConfig.addFilter("naturalOrBuilt", naturalOrBuilt);
   // One schema.org ImageObject per photo page, for image search; see lib/structured-data.js.

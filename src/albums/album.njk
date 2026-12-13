@@ -10,10 +10,9 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/albums/{{ group.slug }}/"
 layout: base.njk
-comments: true
 eleventyComputed:
   title: "{{ group.key | safe }}"
-  description: "The {{ group.key | safe }} album."
+  description: "{{ group | albumDescription | safe }}"
   # An album of one or two photographs stays on the site and in the Albums
   # list, but asks search engines not to index it and leaves the sitemap.
   # Google read such a page as empty and flagged five of them "Soft 404"
