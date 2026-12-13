@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "About"
-description: "About Dermot R. Cochran, photographer."
+description: "About Dermot R. Cochran, a Dublin photographer and member of Dublin Camera Club, and how this site is made."
 ---
 <h1 class="page-title">About</h1>
 <figure class="about-portrait">
@@ -10,27 +10,32 @@ description: "About Dermot R. Cochran, photographer."
   <figcaption>Photograph &copy;&nbsp;Declan Clarke, Dublin Camera Club.</figcaption>
 </figure>
 <p class="page-intro">
-  Dermot R. Cochran is a senior software engineer working in applied AI,
-  based in Dublin, Ireland, with a keen interest in wildlife, nature, landscape and
-  architecture photography.
+  Dermot R. Cochran photographs wildlife, nature and landscape, mostly in and around Dublin
+  and its coast, and on trips further afield: Kenya, Tenerife, Scandinavia.
   He is a member of Dublin Camera Club.
 </p>
 <p>
-  Outside photography and engineering, he writes <em>Fian Ilchruinne</em>, a multi-viewpoint
-  hard-science-fiction series, at
+  He looks for the part of a scene that does not explain itself: a watcher with the view cut
+  away, or a reservoir drawn down to its geometry. Where a note sits under a photograph, it
+  adds what the frame leaves out.
+</p>
+<p>
+  His monochrome <a href="/photos/cheetah-on-the-mound/"><em>Cheetah on the Mound</em></a>
+  took first place in Digital Novice Mono at the club's Summer Competition 2026.
+</p>
+<p>
+  By day he is a senior software engineer working in applied AI. He also writes
+  <em>Fian Ilchruinne</em>, a multi-viewpoint hard-science-fiction series, at
   <a href="https://fianilchruinne.com">fianilchruinne.com</a>.
 </p>
 <p>
-  He has also written two small browser games about wildlife photography, drawn from the
-  outings on this site:
+  Two small browser games come from the outings on this site:
   <a href="https://dermot-r-cochran.github.io/photo-safari-tutorial-game/">Photo Safari</a>, a
-  tutorial that puts the field's choices to you and develops the frame you would have got, and
+  tutorial that puts the field's choices to you, and
   <a href="https://dermot-r-cochran.github.io/photo-safari-range/">Photo Safari Range</a>, an
-  arcade in which the shutter speed has to follow the subject, and each frame is scored on
-  that rule.
-  Each shows his own photograph from that outing beside your frame, as a comparison and never
-  as the answer. They are written by a novice photographer for other novices: every lesson in them was
-  learned by getting it wrong first.
+  arcade in which the shutter has to follow the subject.
+  Both were made by a novice for other novices, and both show his own frame beside yours as a
+  comparison, never as the answer.
 </p>
 
 <h2>How this site is built</h2>

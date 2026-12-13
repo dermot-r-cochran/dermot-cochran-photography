@@ -7,7 +7,7 @@ templateEngineOverride: njk
 <section class="home-hero">
   <h1 class="home-hero__title">Dermot Cochran Photography</h1>
   <p class="home-hero__subtitle">
-    A collection of nature, landscape, and wildlife photography.
+    Wildlife, landscape and the edges of water.
   </p>
   <a class="home-hero__cta" href="/selected/">Start with Selected</a>
 </section>
