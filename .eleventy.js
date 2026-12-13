@@ -20,6 +20,7 @@ const fs = require("fs");
 const path = require("path");
 const { jpegSize, readPanelSpec, panelSlices } = require("./lib/panels.js");
 const { photoImageObject, jsonLd } = require("./lib/structured-data.js");
+const { HtmlBasePlugin } = require("@11ty/eleventy");
 
 // Every collection is built from the listed photos only. An `unlisted: true`
 // page still renders at its own URL (Eleventy writes every src/photos/*.md),
@@ -27,6 +28,13 @@ const { photoImageObject, jsonLd } = require("./lib/structured-data.js");
 const listed = (collectionApi) => listedPhotos(collectionApi.getFilteredByGlob("src/photos/*.md"));
 
 module.exports = function(eleventyConfig) {
+  // Rewrites root-relative href, src and srcset in the built HTML under the
+  // path prefix (#386). Production builds with the default prefix "/", so it
+  // changes nothing there; only the PR preview passes --pathprefix, because
+  // a preview is served from a sub-path of the Pages host and every "/css/..."
+  // or "/images/..." would otherwise point at the host's root.
+  eleventyConfig.addPlugin(HtmlBasePlugin);
+
   eleventyConfig.addPassthroughCopy({ "src/css": "css" });
   eleventyConfig.addPassthroughCopy({ "src/js": "js" });
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
