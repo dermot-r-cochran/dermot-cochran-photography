@@ -7,6 +7,7 @@ year: 2023
 album: "St Stephen's Green, July 2023"
 image: "gull-under-the-canopy.jpg"
 source: "100D3100/DSC_0291.JPG"
+taken: "2023-07-22T10:04:36"
 alt: "An adult herring gull sitting on a dark rock beneath a canopy of plane-tree branches and green leaves, its pale head turned to the right"
 order: 226
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

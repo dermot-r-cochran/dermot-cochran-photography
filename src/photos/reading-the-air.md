@@ -11,6 +11,7 @@ order: 231
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Deer]
 source: "115DEERP/DSC_0306.JPG"
+taken: "2026-10-31T12:18:10"
 ---
 
 In the rut a buck learns what he needs to know from the air around a doe,

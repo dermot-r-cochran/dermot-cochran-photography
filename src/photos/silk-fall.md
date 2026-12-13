@@ -11,6 +11,7 @@ order: 243
 competitions: [DCC, WNPA]
 setting: "Natural"
 source: "138D7200/D72_0122.NEF"
+taken: "2026-11-14T12:24:51"
 ---
 
 The highest waterfall in Ireland, and this is only the last few metres of it,

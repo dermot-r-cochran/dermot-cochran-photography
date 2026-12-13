@@ -11,6 +11,7 @@ order: 252
 competitions: [DCC]
 subjects: [Monochrome]
 source: "106KILNY/DSC_0468.JPG"
+taken: "2026-06-20T12:48:27"
 ---
 
 The colour frame has its own page, with the note on why it was built. Here

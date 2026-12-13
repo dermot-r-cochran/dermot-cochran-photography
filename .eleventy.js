@@ -6,6 +6,7 @@
 const {
   countryOf,
   groupPhotosBy,
+  sharePhoto,
   listedPhotos,
   naturalOrBuilt,
   selectHomepagePhotos,
@@ -122,6 +123,7 @@ module.exports = function(eleventyConfig) {
   // Let a photo page link to its own country / wild-or-cultivated bucket
   // without repeating the derivation.
   eleventyConfig.addFilter("countryOf", countryOf);
+  eleventyConfig.addFilter("sharePhoto", sharePhoto);
   eleventyConfig.addFilter("wildOrCultivated", wildOrCultivated);
   eleventyConfig.addFilter("naturalOrBuilt", naturalOrBuilt);
   // One schema.org ImageObject per photo page, for image search; see lib/structured-data.js.

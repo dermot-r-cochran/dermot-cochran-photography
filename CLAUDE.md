@@ -95,6 +95,20 @@ records which source the published file came from. It is not rendered and
 the validator does not require it; pages published before this date carry it
 only as they are backfilled from the thumbnail index.
 
+**`taken:` (optional) is the camera's time for the source frame**, quoted, as
+`"2025-10-20T06:42:13"` (added 13 December 2026). It orders an album: an album
+is one outing, so its page runs in shooting order, the day as it happened.
+Read it from the frame named in `source:` (EXIF DateTimeOriginal, camera
+time, not corrected). Unless every listed photo in an album has one, that
+album falls back to `order`, so one missing time cannot shuffle it. **Every
+other archive page** (subject, category, location, country, year and the two
+derived facets) leads with the strongest recorded frames: awarded first, then
+`selected: true`, then the rest, newest on the site first within each. Both
+rules are Dermot's (13 December 2026) and live in `groupPhotosBy` in
+`lib/derivations.js`; before them the order was Eleventy's input order,
+which falls back to file dates and differed between machines. Add `taken:`
+with `source:` on every new page.
+
 **`featured:` (optional) reserves a homepage slide.** The slideshow is
 normally the newest photo from each of the 10 most recently added-to albums —
 a recency sampler, not a best-of. A featured photo takes a slot ahead of that

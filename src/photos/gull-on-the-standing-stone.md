@@ -11,6 +11,7 @@ order: 248
 competitions: [DCC, WNPA]
 subjects: [Gulls]
 source: "100LIGHT/DSC_3129.NEF"
+taken: "2026-11-28T16:21:51"
 ---
 
 The gate behind opens onto Grafton Street's Christmas crowds. The second

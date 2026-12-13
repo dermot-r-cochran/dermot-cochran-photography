@@ -11,6 +11,7 @@ order: 255
 competitions: [DCC, WNPA, IPF-Nature]
 subjects: [Fungi, Woodland, Autumn]
 source: "109MSYWD/_DSC7744.JPG"
+taken: "2024-10-19T10:52:47"
 ---
 
 The white beads are latex. If it is the milkcap it looks like, it bleeds them

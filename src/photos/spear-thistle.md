@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "Thistles & Ladybirds"
 image: "spear-thistle.jpg"
+source: "132IRLEY/DSC_0994.NEF"
+taken: "2026-07-04T11:42:27"
 alt: "A spear thistle in full flower, a dense purple crown of florets tipped with white pollen rising from a green spine-covered base, against soft green background"
 order: 157
 competitions: [DCC, WNPA, IPF-Nature]

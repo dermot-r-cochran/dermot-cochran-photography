@@ -10,6 +10,7 @@ alt: "Rows of concrete shelves on a glass building, each planted with grasses an
 order: 225
 competitions: [DCC]
 source: "138D7200/D72_0022.NEF"
+taken: "2026-10-10T11:27:23"
 ---
 
 Seen from the old college, across the ivy on a range two and a half centuries

@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "cape-buffalo-in-mono.jpg"
+source: "105ENKWA/DSC_3662.NEF"
+taken: "2025-10-21T07:44:11"
 alt: "A Cape buffalo bull staring straight at the camera from long grass, in monochrome, the sweep of its horns and the black bulk of the herd behind"
 order: 196
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

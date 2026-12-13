@@ -11,6 +11,7 @@ order: 240
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Lions]
 source: "128ENKWA/DSC_6561.JPG"
+taken: "2025-10-22T17:46:45"
 ---
 
 Three males, and one of them on duty. Two seconds later he was looking straight

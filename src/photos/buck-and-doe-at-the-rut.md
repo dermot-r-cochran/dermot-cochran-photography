@@ -12,6 +12,7 @@ setting: "Natural"
 competitions: [DCC]
 subjects: [Deer]
 source: "115DEERP/DSC_0306.JPG, DSC_0275.JPG"
+taken: "2026-10-31T12:18:10"
 panels:
   count: 2
   gutter: 10

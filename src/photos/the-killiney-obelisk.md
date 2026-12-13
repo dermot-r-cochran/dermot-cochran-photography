@@ -9,6 +9,7 @@ image: "the-killiney-obelisk.jpg"
 alt: "A tall whitewashed stone obelisk on a square base with an arched doorway and a railed platform, standing on a grassy hilltop against a deep blue sky with scattered white clouds"
 order: 238
 source: "106KILNY/DSC_0468.JPG"
+taken: "2026-06-20T12:48:27"
 competitions: [DCC]
 ---
 

@@ -11,6 +11,7 @@ order: 246
 setting: Built
 competitions: [DCC]
 source: "100LIGHT/DSC_3157.JPG"
+taken: "2026-11-28T17:06:30"
 ---
 
 The sky gives about twenty minutes of this blue, and the lights come on

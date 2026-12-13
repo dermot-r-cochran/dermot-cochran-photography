@@ -11,6 +11,7 @@ order: 234
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Lions]
 source: "128ENKWA/DSC_5790.NEF"
+taken: "2025-10-22T06:59:41"
 ---
 
 An eland is the largest antelope in Africa, more meat than one lioness could

@@ -6,6 +6,8 @@ location: "Bohernabreena, Dublin, Ireland"
 year: 2026
 album: "Bohernabreena Reservoir, August 2026"
 image: "high-water-marks.jpg"
+source: "111BOHER/DSC_2971.NEF"
+taken: "2026-08-15T13:26:58"
 alt: "A long dam wall sweeping across the frame with a slender stone pier at the left and a taller stone tower at the right, and beneath them broad horizontal bands of exposed bed curving away into the distance above dark, still water"
 order: 134
 setting: "Built"

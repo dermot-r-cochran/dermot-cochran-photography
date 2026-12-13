@@ -11,6 +11,7 @@ order: 235
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Lions]
 source: "128ENKWA/DSC_6563.JPG"
+taken: "2025-10-22T17:46:47"
 unlisted: true
 ---
 

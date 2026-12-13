@@ -6,6 +6,8 @@ location: "Nairobi National Park, Kenya"
 year: 2025
 album: "Nairobi National Park, October 2025"
 image: "egret-passing.jpg"
+source: "123KENYA/DSC_4983.NEF"
+taken: "2025-10-14T04:37:59"
 alt: "A white cattle egret in flight, wings swept back, crossing a field of burnt brown grass that streaks sideways with motion, a band of green reeds blurred beneath it"
 order: 184
 competitions: []

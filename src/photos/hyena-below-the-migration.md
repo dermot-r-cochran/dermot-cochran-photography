@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "hyena-below-the-migration.jpg"
+source: "127KENYA/DSC_2296.NEF"
+taken: "2025-10-20T09:53:47"
 alt: "A spotted hyena sunk to the shoulders in a muddy pool, head and wet ginger back above the surface, with wildebeest standing along the skyline beyond"
 order: 62
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

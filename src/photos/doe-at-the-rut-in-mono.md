@@ -12,6 +12,7 @@ competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Deer, Monochrome]
 unlisted: true
 source: "115DEERP/DSC_0275.JPG"
+taken: "2026-10-31T12:10:21"
 ---
 
 The colour frame has its own page. Without the green and the chestnut, the

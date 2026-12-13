@@ -6,6 +6,8 @@ location: "Wexford, Ireland"
 year: 2026
 album: "Johnstown Castle, August 2026"
 image: "drying-wings.jpg"
+source: "112WEXFD/DSC_0053.JPG"
+taken: "2026-08-26T16:38:26"
 alt: "A great cormorant standing on a mossy fallen branch in a lake with both wings held fully open, head raised, the brown primaries lit from behind and the water behind it broken into bright out-of-focus sparkle"
 order: 221
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

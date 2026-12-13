@@ -11,6 +11,7 @@ order: 247
 setting: Built
 competitions: [DCC]
 source: "100LIGHT/DSC_3242.JPG"
+taken: "2026-11-28T17:41:17"
 ---
 
 A street over from the chandeliers the palette turns cold. Full dark by

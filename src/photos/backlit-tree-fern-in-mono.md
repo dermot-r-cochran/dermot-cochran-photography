@@ -12,6 +12,7 @@ competitions: [DCC]
 subjects: [Trees, Woodland, Monochrome]
 unlisted: true
 source: "113KILMC/DSC_0114.JPG"
+taken: "2026-08-28T14:52:16"
 ---
 
 The colour frame has its own page. Without the green, the fronds are only

@@ -6,6 +6,8 @@ location: "Bohernabreena, Dublin, Ireland"
 year: 2026
 album: "Bohernabreena Reservoir, August 2026"
 image: "low-water-in-glenasmole.jpg"
+source: "111BOHER/DSC_2943.NEF"
+taken: "2026-08-15T13:13:03"
 alt: "A reservoir drawn far below its normal level in a mountain valley, a broad spit of raked grey mud sweeping in from the lower left to a point at the water's edge, pale still water beyond it, and the heather-mottled slopes of the Dublin Mountains rising behind a fringe of dark conifers"
 order: 130
 setting: "Altered"
