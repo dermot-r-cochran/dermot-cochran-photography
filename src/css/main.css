@@ -416,6 +416,24 @@ img {
   display: none;
 }
 
+/* --- Albums index: year sections, trips (#383, ruling 5) --- */
+.album-section + .album-section {
+  margin-top: var(--spacing-xl);
+}
+.album-section__heading {
+  font-family: var(--font-ui);
+  font-size: 1.4rem;
+}
+.album-section__trip {
+  margin-top: var(--spacing-lg);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+.album-section__trip + .gallery-grid {
+  margin-top: var(--spacing-sm);
+}
+
 /* --- Gallery grid --- */
 .gallery-grid {
   display: grid;

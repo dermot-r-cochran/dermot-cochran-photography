@@ -7,8 +7,35 @@ description: "Browse photos by album."
 <p class="page-intro">
   An album is one outing, named for the place and the month. A place visited often, or a subject followed across visits, keeps a single album under its own name instead. An album of one or two photographs is an outing that yielded one or two worth keeping.
 </p>
-<ul class="archive-list">
-{% for group in collections.photoAlbums %}
-  <li><a href="/albums/{{ group.slug }}/">{{ group.key }}</a> <span class="archive-list__count">({{ group.items.length }})</span></li>
-{% endfor %}
+{#- Year by year, a trip abroad together, each album with a cover (Dermot's
+    ruling 5 on #383; albumSections in lib/derivations.js). -#}
+{% macro albumCard(entry) %}
+<li class="gallery-grid__item">
+  <a href="/albums/{{ entry.album.slug }}/">
+    <span class="gallery-grid__frame">
+      <img src="/images/thumbs/{{ entry.cover.data.image }}"
+           srcset="/images/thumbs/{{ entry.cover.data.image }} 640w, /images/photos/{{ entry.cover.data.image }} 1600w"
+           sizes="(max-width: 600px) calc(100vw - 4rem), 320px"
+           alt="" loading="lazy" decoding="async"{% if entry.cover.data.tile_position %} style="object-position: {{ entry.cover.data.tile_position }}"{% endif %} />
+    </span>
+    <span class="gallery-grid__caption">{{ entry.album.key }} <span class="archive-list__count">({{ entry.album.items.length }})</span></span>
+  </a>
+</li>
+{% endmacro %}
+{% for section in collections.photoAlbums | albumSections %}
+<section class="album-section" aria-labelledby="albums-{{ section.title | slugify }}">
+<h2 class="album-section__heading" id="albums-{{ section.title | slugify }}">{{ section.title }}</h2>
+{% for trip in section.trips %}
+<h3 class="album-section__trip">{{ trip.title }}</h3>
+<ul class="gallery-grid">
+{% for entry in trip.albums %}{{ albumCard(entry) }}{% endfor %}
 </ul>
+{% endfor %}
+{% if section.albums.length %}
+{% if section.trips.length %}<h3 class="album-section__trip">Other outings</h3>{% endif %}
+<ul class="gallery-grid">
+{% for entry in section.albums %}{{ albumCard(entry) }}{% endfor %}
+</ul>
+{% endif %}
+</section>
+{% endfor %}
