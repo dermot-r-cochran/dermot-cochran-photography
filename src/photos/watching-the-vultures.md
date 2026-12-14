@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "watching-the-vultures.jpg"
+source: "102KENYA/DSC_0897.JPG"
+taken: "2025-10-19T08:45:11"
 alt: "A safari truck parked on a ridge while a scrum of vultures feeds at a carcass in the foreground"
 order: 25
 selected: true

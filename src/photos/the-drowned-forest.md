@@ -6,6 +6,8 @@ location: "Lake Naivasha, Kenya"
 year: 2025
 album: "Lake Naivasha, October 2025"
 image: "the-drowned-forest.jpg"
+source: "124KENYA/DSC_9634.JPG"
+taken: "2025-10-18T08:32:43"
 alt: "Three bare drowned trees standing in still lake water with their reflections, the Rift Valley escarpment rising behind them under cloud"
 order: 79
 selected: true

@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "cheetah-on-the-mound.jpg"
+source: "128ENKWA/DSC_6058.JPG"
+taken: "2025-10-22T08:27:47"
 alt: "A cheetah standing on a termite mound scanning the plain, in monochrome, its spotted profile clear against a pale sky"
 order: 67
 selected: true
