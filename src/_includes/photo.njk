@@ -15,7 +15,9 @@ eleventyComputed:
      screen and the stack on a narrow one, never both. The hidden one is
      display:none, so a screen reader meets the alt text once. Geometry and
      rationale: lib/panels.js. #}
-  <img class="photo-detail__image{% if panels %} photo-detail__image--strip{% endif %}" src="/images/photos/{{ image }}" alt="{{ alt }}" />
+  {# A 2400 px copy, where one exists, for high-density screens (#383). #}
+  {% set srcset = image | photoSrcset %}
+  <img class="photo-detail__image{% if panels %} photo-detail__image--strip{% endif %}" src="/images/photos/{{ image }}"{% if srcset %} srcset="{{ srcset }}" sizes="(max-width: 1100px) calc(100vw - 4rem), 1036px"{% endif %} alt="{{ alt }}" />
   {% if panels %}
   <div class="photo-detail__panels" role="img" aria-label="{{ alt }}">
     {% for s in image | panelSlices(panels) %}

@@ -156,6 +156,21 @@ module.exports = function(eleventyConfig) {
     return panelSlices(size, spec);
   });
 
+  // The photo page's srcset (issue #383): the 1600 px site image, and the
+  // 2400 px copy in src/images/large/ where one exists. Large copies are
+  // made from the masters or camera frames on F:, not from the site image,
+  // so only some photos have one; the rest get the site image alone.
+  eleventyConfig.addFilter("photoSrcset", (image) => {
+    const read = (dir) => {
+      const file = path.join(__dirname, "src", "images", dir, image);
+      return fs.existsSync(file) ? jpegSize(fs.readFileSync(file)) : null;
+    };
+    const site = read("photos");
+    const large = read("large");
+    if (!site || !large) return "";
+    return `/images/photos/${image} ${site.width}w, /images/large/${image} ${large.width}w`;
+  });
+
   return {
     dir: {
       input: "src",
