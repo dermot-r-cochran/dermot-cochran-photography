@@ -354,13 +354,17 @@ Wildlife was 65 photos with nothing between it and a 29-photo album. So:
   field is called `subjects` rather than `keywords` because that is what it
   holds; "keywords" would suggest free text, which it is not.
 - **A subject earns its page at four photos.** The validator counts and
-  *warns* below that floor rather than failing, because a subject slipping
+  *warns* below its floor (`SUBJECT_FLOOR`, two since 21 September 2026: see
+  below) rather than failing, because a subject slipping
   under it is a decision — retire the word, or tag the photos that should
   carry it — and a gate would just teach the eye to skip the warning. A new
   subject joins the vocabulary in the same change that first tags a photo with
   it, and earns its place at two (Dermot, 21 September 2026: *two or three can
   be a group*, which covers creating a subject and not only comparing against
-  one). The preferred band is four to fifteen; `SUBJECT_CEILING` warns over
+  one). That ruling superseded the four-photo floor in the validator as well
+  (commit 3b9fb606): `SUBJECT_FLOOR` is two, so the warning fires only on a
+  subject under two, and four is the bottom of the preferred band, not a
+  warning. The preferred band is four to fifteen; `SUBJECT_CEILING` warns over
   twenty, where a subject has stopped being a kind to browse.
 - **Nesting is declared once and rolled up, never double-tagged** (21 September
   2026). `SUBJECT_PARENTS` in `lib/derivations.js` holds the hierarchy — Gulls
@@ -991,7 +995,8 @@ it.
   deliberate behaviour — on more than 7 `featured:` photos, where the
   documented featured cap drops the back of the sequence — on two featured photos in
   one album, where the second never shows — and on a subject carried by
-  fewer than four photos, the floor under a `/subjects/` page. The category and
+  fewer than two photos (`SUBJECT_FLOOR`; four until 21 September 2026), the
+  floor under a `/subjects/` page. The category and
   competition vocabularies live at the top of the script; a new category is
   added there in the same change that introduces it. The full testing
   picture — what fails vs warns and why, and how to extend the validator —
@@ -1340,8 +1345,11 @@ means. **That shield was lifted on 25 October 2026** (Dermot, verbatim:
 now goes through the thinning pass and the minimum on the same tests as any
 other, and the flag comes off if it is unlisted. Only an `award:` page is exempt,
 because an award winner is never unlisted. Check for `selected:` before proposing
-an unlisting and say so in the PR when it is there. *The Coalition* stays listed
-on his earlier word, but a later pass may review it like any other photo. Note
+an unlisting and say so in the PR when it is there. *The Coalition* stayed listed
+on his earlier word until 3 November 2026, when Dermot judged it too similar to
+*The Watch* (the same coalition, 13 minutes earlier, with more light) and it was
+unlisted (commit edcff74a); *The Watch* was unlisted in turn for *The Yawn* on
+4 November. Note
 the shape of the bee one:
 the plain version of that rose was already unlisted in the roses pass, and the
 bee frame survived only because it sat on a different page — **a thinning pass
