@@ -27,6 +27,7 @@ module.exports = function () {
     copyrightYears: currentYear > startYear ? `${startYear}–${currentYear}` : `${startYear}`,
     cssVersion: assetVersion("css/main.css"),
     slideshowVersion: assetVersion("js/slideshow.js"),
+    siteJsVersion: assetVersion("js/site.js"),
     // What this build is shipping, stamped into <meta name="site-version">
     // and /version.txt so the live domain can be checked from outside with
     // one request - the only test that covers the whole chain (merge, cron

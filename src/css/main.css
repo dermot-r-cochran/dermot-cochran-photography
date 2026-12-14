@@ -416,6 +416,41 @@ img {
   display: none;
 }
 
+/* --- Photo page: previous, back, next (#383, Navigation) --- */
+.photo-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: var(--spacing-md);
+  align-items: baseline;
+  margin: var(--spacing-sm) 0 var(--spacing-md);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+.photo-nav__prev { justify-self: start; white-space: nowrap; }
+.photo-nav__back { justify-self: center; text-align: center; }
+.photo-nav__next { justify-self: end; white-space: nowrap; }
+/* On a phone an album's name is too long for the middle: Back takes a row
+   of its own under Previous and Next. */
+@media (max-width: 600px) {
+  .photo-nav {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "prev next" "back back";
+    row-gap: var(--spacing-sm);
+  }
+  .photo-nav__prev { grid-area: prev; }
+  .photo-nav__next { grid-area: next; }
+  .photo-nav__back { grid-area: back; }
+}
+/* An end of the set keeps its column, so Back stays centred. */
+.photo-nav a[hidden] {
+  display: inline;
+  visibility: hidden;
+}
+/* The tile Back returns to sits clear of the top edge. */
+.gallery-grid__item {
+  scroll-margin-top: var(--spacing-lg);
+}
+
 /* --- Albums index: year sections, trips (#383, ruling 5) --- */
 .album-section + .album-section {
   margin-top: var(--spacing-xl);

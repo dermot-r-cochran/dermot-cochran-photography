@@ -23,6 +23,17 @@ eleventyComputed:
     {% endfor %}
   </div>
   {% endif %}
+  {# Previous, next and back (issue #383, Navigation). The HTML carries the
+     Gallery order; js/site.js swaps in the set the visitor came from, such
+     as Selected or an album, and ← → step through it. An unlisted page is
+     in no list, so it carries only the way back. #}
+  {% set near = collections.photos | galleryNeighbours(page.url) %}
+  {% set backHref = "/gallery/#p-" + page.fileSlug if near else "/gallery/" %}
+  <nav class="photo-nav" aria-label="Photographs">
+    <a class="photo-nav__prev" rel="prev"{% if near and near.prev %} href="{{ near.prev.url }}"{% else %} hidden{% endif %}>← Previous</a>
+    <a class="photo-nav__back" href="{{ backHref }}">← Back to Gallery</a>
+    <a class="photo-nav__next" rel="next"{% if near and near.next %} href="{{ near.next.url }}"{% else %} hidden{% endif %}>Next →</a>
+  </nav>
   <h1 class="page-title">{{ title }}</h1>
 
   {# Optional note. Renders only when the .md file has body text, so photos
@@ -109,7 +120,7 @@ eleventyComputed:
     © {{ copyrightYear }} Dermot R. Cochran — licensed under
     <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.
   </p>
-  <p><a href="/gallery/">← Back to Gallery</a></p>
+  <p><a class="photo-nav__back" href="{{ backHref }}">← Back to Gallery</a></p>
 </article>
 {# What a search engine reads about the photograph: creator, licence, place
    and derived keywords (lib/structured-data.js). Image search shows the credit
