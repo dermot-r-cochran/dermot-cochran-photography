@@ -26,17 +26,19 @@
   // still inside it: arriving from the set's own page or from one of its
   // photos. Anything else, such as a link from the home slideshow or from
   // another site, keeps the Gallery order.
+  // Paths are compared resolved (link.pathname), not as written, so the
+  // same code works on a PR preview built under a sub-path.
   var KEY = "photoSet";
-  var PHOTO = /^\/photos\/[^\/]+\/$/;
+  var PHOTO = /\/photos\/[^\/]+\/$/;
 
   function remember(event) {
     var link = event.target.closest && event.target.closest(".gallery-grid__item a");
-    if (!link || !PHOTO.test(link.getAttribute("href") || "")) return;
+    if (!link || !PHOTO.test(link.pathname)) return;
     var items = [];
     var links = document.querySelectorAll(".gallery-grid__item a");
     for (var i = 0; i < links.length; i++) {
-      var href = links[i].getAttribute("href") || "";
-      if (PHOTO.test(href) && items.indexOf(href) === -1) items.push(href);
+      var path = links[i].pathname;
+      if (PHOTO.test(path) && items.indexOf(path) === -1) items.push(path);
     }
     var heading = document.querySelector(".page-title");
     var set = { url: location.pathname, title: heading ? heading.textContent.trim() : document.title, items: items };
@@ -68,7 +70,8 @@
     };
     place(".photo-nav__prev", set.items[i - 1]);
     place(".photo-nav__next", set.items[i + 1]);
-    var slug = here.split("/")[2];
+    var parts = here.split("/");
+    var slug = parts[parts.length - 2];
     var backs = document.querySelectorAll(".photo-nav__back");
     for (var b = 0; b < backs.length; b++) {
       backs[b].setAttribute("href", set.url + "#p-" + slug);
