@@ -897,6 +897,20 @@ competitions — the headroom serves the wider entries, not DCC.
   `npm run thumbs` whenever an image file changes**, including a recrop or a
   tone change at the same size, which the shape check cannot see
   (`npm run thumbs -- --all` remakes them all).
+- **Some photos have a 2400 px copy** in `src/images/large/`, same name
+  (issue #383, ruling 7, 14 December 2026: the Selected and awarded photos).
+  The photo page offers it through `srcset`, so a high-density screen gets a
+  sharp picture; nothing else uses it. It is made from the competition master
+  or the camera frame on `F:`, never by enlarging the site image, and only
+  where the source shows exactly the site's crop and tone: the region the site
+  image shows is found by feature alignment, cut from the source, resized to
+  2400 px at the site image's proportions and written with no metadata (camera
+  JPGs carry GPS). It is accepted only if, shrunk back to site size, it differs
+  from the site image by about 4 levels or less on average, and by eye where
+  close. No script remakes them, so **a recrop or re-tone of a site image
+  must remake or remove its large copy**; the validator fails a large copy
+  whose shape no longer matches, one with no image, and one no larger than
+  its image. An awarded photo gets one only from the exact entered file.
 - JPEG, sRGB, roughly 250–550 KB. Minimalist frames (silhouettes, plain skies)
   land well under that at quality 88 — that's fine, don't inflate quality.
 - Photos are heavily HDR/vivid-processed in camera (Nikon) — preserve the

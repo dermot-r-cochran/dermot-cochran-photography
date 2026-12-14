@@ -442,6 +442,34 @@ for (const img of fs.readdirSync(IMAGES_DIR).sort()) {
   }
 }
 
+// Large copies (issue #383): a 2400 px version of a site image, in
+// src/images/large/ under the same name, offered on the photo page through
+// srcset. They are made from the masters or camera frames on F:, so there is
+// no script to remake them; the check is that each still belongs to an image
+// and has its shape, since a recrop of the site image would otherwise leave a
+// high-density screen showing the old crop. A large copy must also be larger.
+{
+  const { jpegSize } = require("../lib/panels.js");
+  const LARGE_DIR = path.join(ROOT, "src", "images", "large");
+  const large = fs.existsSync(LARGE_DIR) ? fs.readdirSync(LARGE_DIR).sort() : [];
+  for (const img of large) {
+    const sitePath = path.join(IMAGES_DIR, img);
+    if (!fs.existsSync(sitePath)) {
+      fail(`src/images/large/${img}`, "has no image in src/images/photos/ - remove it");
+      continue;
+    }
+    const site = jpegSize(fs.readFileSync(sitePath));
+    const big = jpegSize(fs.readFileSync(path.join(LARGE_DIR, img)));
+    if (!site || !big) {
+      fail(`src/images/large/${img}`, "cannot read its size or its image's");
+    } else if (Math.abs(site.width / site.height - big.width / big.height) > 0.005) {
+      fail(`src/images/large/${img}`, `is ${big.width}x${big.height}, not the shape of its ${site.width}x${site.height} image - the site image was recropped; remake or remove the large copy`);
+    } else if (big.width <= site.width) {
+      fail(`src/images/large/${img}`, `is ${big.width} px wide, no larger than its ${site.width} px image - remove it`);
+    }
+  }
+}
+
 // Featured slides are capped at FEATURED_CAP (7) so three slots always go to
 // recent work (Dermot, 6 December 2026); featuring more silently drops the
 // back of the sequence. CLAUDE.md documents the drop as intended behaviour,
