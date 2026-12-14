@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "Dalkey Island, June 2026"
 image: "great-black-backed-gull-with-chick-in-mono.jpg"
+source: "130DALKY/DSC_0067.JPG"
+taken: "2026-06-13T14:05:16"
 alt: "An adult great black-backed gull standing on a granite boulder with a single downy grey-speckled chick at its feet, in monochrome, the ground cover behind turned to grey"
 order: 195
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

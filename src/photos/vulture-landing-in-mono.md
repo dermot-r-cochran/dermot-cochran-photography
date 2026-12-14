@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "vulture-landing-in-mono.jpg"
+source: "127KENYA/DSC_2145.NEF"
+taken: "2025-10-20T09:33:57"
 alt: "A vulture with both wings still raised, settling onto the crown of a thorn bush, in monochrome, the bird black against a plain pale sky"
 order: 194
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

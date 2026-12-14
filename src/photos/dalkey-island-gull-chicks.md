@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "Dalkey Island, June 2026"
 image: "dalkey-island-gull-chicks.jpg"
+source: "130DALKY/DSC_0295.JPG"
+taken: "2026-06-13T14:41:37"
 alt: "Three downy grey-speckled gull chicks standing on a pale lichened granite ledge, dark blue-green sea filling the background behind them"
 order: 148
 selected: true

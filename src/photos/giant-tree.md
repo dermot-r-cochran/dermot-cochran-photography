@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "Marlay Park, April 2026"
 image: "giant-tree.jpg"
+source: "111MARLY/DSC_9458.NEF"
+taken: "2026-04-18T13:03:29"
 alt: "Looking straight up the deeply fissured trunk of a very large conifer to the whorl of branches at its crown, with blue sky and the lighter canopies of surrounding trees beyond"
 order: 160
 competitions: [DCC, WNPA]
