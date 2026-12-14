@@ -6,6 +6,8 @@ location: "Amboseli, Kenya"
 year: 2025
 album: "Amboseli, October 2025"
 image: "african-jacana.jpg"
+source: "123KENYA/DSC_9039.NEF"
+taken: "2025-10-16T15:36:23"
 alt: "An African jacana standing among short wet marsh grass, its deep chestnut body turned side-on, white face and throat below a black crown, pale blue bill, and its long thin legs disappearing into the weed below"
 order: 127
 competitions: [DCC]

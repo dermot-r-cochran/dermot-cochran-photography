@@ -6,6 +6,8 @@ location: "Nairobi National Park, Kenya"
 year: 2025
 album: "Nairobi National Park, October 2025"
 image: "one-awake.jpg"
+source: "124KENYA/DSC_6581.JPG"
+taken: "2025-10-14T11:16:38"
 alt: "Two wood sandpipers standing in shallow water at a muddy shore, the left bird upright and alert with its speckled brown back and pale underside clear, the right bird resting with its bill tucked into its wing feathers, each with a soft ochre reflection beneath it"
 order: 208
 setting: "Natural"

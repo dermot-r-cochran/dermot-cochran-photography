@@ -6,6 +6,8 @@ location: "Wexford, Ireland"
 year: 2026
 album: "Great Saltee, August 2026"
 image: "the-nursery-floor.jpg"
+source: "133WEXFD/DSC_1765.NEF"
+taken: "2026-08-24T13:56:05"
 alt: "The floor of a gannet colony crowded with white adults with buff heads, two dark speckled juveniles among them, one in the centre and one at the right, feathers and guano scattered on the bare ground"
 order: 220
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]

@@ -6,6 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "The Liffey, March 2026"
 image: "jeanie-johnston.jpg"
+source: "104STGRN/DSC_8681.NEF"
+taken: "2026-03-07T14:08:37"
 alt: "A three-masted wooden sailing ship moored at a city quay, her rigging and yards standing against a blue sky full of broken cloud, with the river to the left and modern buildings behind"
 order: 158
 unlisted: true

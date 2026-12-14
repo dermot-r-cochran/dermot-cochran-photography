@@ -6,6 +6,8 @@ location: "Lake Naivasha, Kenya"
 year: 2025
 album: "Lake Naivasha, October 2025"
 image: "african-fish-eagle.jpg"
+source: "124KENYA/DSC_9678.JPG"
+taken: "2025-10-18T08:45:17"
 alt: "An African fish eagle in level flight seen head-on, wings fully outstretched, its white head and chest bright against a clear sky"
 order: 78
 unlisted: true
