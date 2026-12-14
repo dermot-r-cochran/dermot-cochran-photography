@@ -11,6 +11,7 @@ const {
   albumSections,
   countryOf,
   galleryByYear,
+  galleryNeighbours,
   groupPhotosBy,
   isListed,
   listedPhotos,
@@ -164,6 +165,18 @@ test("galleryByYear runs newest year first, newest on the site first within it",
   assert.deepEqual(sections.map((s) => s.year), [2026, 2025]);
   assert.deepEqual(sections[0].items, [d, b]);
   assert.deepEqual(sections[1].items, [c, a]);
+});
+
+test("galleryNeighbours follows Gallery order and has none for an unlisted page", () => {
+  const at = (url, year, order) => ({ url, data: { year, order } });
+  const a = at("/photos/a/", 2025, 1);
+  const b = at("/photos/b/", 2026, 2);
+  const c = at("/photos/c/", 2025, 3);
+  const photos = [a, b, c];
+  assert.deepEqual(galleryNeighbours(photos, "/photos/b/"), { prev: null, next: c });
+  assert.deepEqual(galleryNeighbours(photos, "/photos/c/"), { prev: b, next: a });
+  assert.deepEqual(galleryNeighbours(photos, "/photos/a/"), { prev: c, next: null });
+  assert.equal(galleryNeighbours(photos, "/photos/unlisted/"), null);
 });
 
 test("albumSections groups a month abroad as a trip, newest year first", () => {

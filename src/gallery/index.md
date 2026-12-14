@@ -36,14 +36,3 @@ description: "Photography gallery — nature, wildlife, landscape, macro, and oc
 {% endfor %}
 
 <a class="back-to-top" href="#main-content">Back to top</a>
-<script>
-  // Shown once the reader is a screen down; without the script it is always
-  // shown, which is the safe failure.
-  (function () {
-    var link = document.querySelector(".back-to-top");
-    if (!link) return;
-    function update() { link.classList.toggle("is-hidden", window.scrollY < window.innerHeight); }
-    window.addEventListener("scroll", update, { passive: true });
-    update();
-  })();
-</script>

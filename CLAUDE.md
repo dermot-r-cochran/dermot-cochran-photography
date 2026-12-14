@@ -1011,6 +1011,14 @@ it.
   change one of these and land the same edit in `star-rangers` in the same
   piece of work.
 
+- **No inline scripts: they never run live** (14 December 2026). The
+  site's Content-Security-Policy (`src/static/.htaccess`) allows scripts
+  from `'self'` only, so a `<script>` written into a page works in a local
+  build and is blocked on dermotcochran.com. Behaviour goes in a file under
+  `src/js/`: `site.js` is loaded on every page (the Gallery's Back to top,
+  and the photo pages' previous, next and Back, which follow the set the
+  visitor came from), `slideshow.js` on the home page.
+
 - **Image search reads two things the page never shows** (since 7 November
   2026, Dermot's *"Yes, photography first"*). Each listed photo's sitemap
   entry names its image (`src/sitemap.njk`, Google's image-sitemap

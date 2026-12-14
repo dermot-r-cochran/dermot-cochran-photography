@@ -11,7 +11,7 @@
     `tile_position:` moves that crop off centre for a frame that loses its
     point in the middle; a panel picture (`panels:`) is shown whole instead,
     since any 3:2 crop of a strip cuts off its outer panels. -#}
-<li class="gallery-grid__item">
+<li class="gallery-grid__item" id="p-{{ photo.fileSlug }}">
   <a href="{{ photo.url }}">
     <span class="gallery-grid__frame{% if photo.data.panels %} gallery-grid__frame--whole{% endif %}">
       <img src="/images/thumbs/{{ photo.data.image }}"
