@@ -38,8 +38,8 @@ Fails on:
   the top of the script, or repeats one — a subject is an overlapping tag, so
   an unknown word wouldn't misfile a photo the way a bad category does, but
   it would build a `/subjects/` page holding one photo under a name nobody
-  else will spell the same way. A subject carried by fewer than four photos
-  only **warns**: the floor is a judgement (retire the word, or tag the photos
+  else will spell the same way. A subject carried by fewer than two photos
+  (`SUBJECT_FLOOR`; four until 21 September 2026) only **warns**: the floor is a judgement (retire the word, or tag the photos
   that should carry it), and CLAUDE.md's "Subjects" says why it is not a gate
 - an `image:` that doesn't exist, is shared by two photos (the no-duplicates
   rule: publish the combination or the best single frame, never both), or is
