@@ -1,6 +1,6 @@
 ---
 layout: photo.njk
-title: "Bull Elephant"
+title: "Elephant, Ears Out"
 category: "Wildlife"
 location: "Amboseli, Kenya"
 year: 2025
@@ -15,6 +15,6 @@ competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Elephants]
 ---
 
-The wet shine on the elephants beside him is swamp water. Amboseli's elephants
+The wet shine on the elephants beside this one is swamp water. Amboseli's elephants
 spend the heat of the day in the marsh and come out dark with it; the dust
 comes later.
