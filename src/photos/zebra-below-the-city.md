@@ -10,7 +10,7 @@ source: "123KENYA/DSC_5000.JPG"
 taken: "2025-10-14T04:42:15"
 alt: "Zebra grazing on open grassland with the office towers of Nairobi rising through haze on the skyline behind"
 order: 70
-selected: true
+unlisted: true
 competitions: [DCC, WNPA]
 subjects: [Skylines]
 ---
