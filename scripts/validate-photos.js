@@ -614,7 +614,7 @@ for (const p of unlistedInRegistry(parsedPages, registryPaths)) {
   fail(p, "carries `unlisted: true` but its page has drawn a reader's comment - a photo a reader has commented on is never unlisted (Dermot, 10 November 2026)");
 }
 
-// The soft ceiling (CLAUDE.md, "Source material": about 200 listed photographs,
+// The soft ceiling (CLAUDE.md, "Source material": about 220 listed photographs,
 // one in, one out). Counted: listed pages without `award:` and not in the
 // registry. A warning, never a failure - it is a prompt to pair an addition
 // with an unlisting, not an error.

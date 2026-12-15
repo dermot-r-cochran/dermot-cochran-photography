@@ -1066,10 +1066,11 @@ frames visually — Laplacian sharpness scores track grass texture, not focus.
 reaffirmed 11 September 2026). The masters guideline above is about
 competition curation, not the portfolio.
 
-**But it has a soft ceiling of about 200 listed photographs, held by one in,
+**But it has a soft ceiling of about 220 listed photographs, held by one in,
 one out** (Dermot's choice, 25 October 2026, of three options put to him,
-when 203 were listed). It is not a cap: nothing stops a good photograph going
-up. Below about 200 listed, nothing changes. At or above it, a new photograph
+when 203 were listed; set at 200 then, and raised to 220 by him on
+15 December 2026, because good photographs were being unlisted only for room). It is not a cap: nothing stops a good photograph going
+up. Below about 220 listed, nothing changes. At or above it, a new photograph
 goes up with an unlisting in the same change: the weakest frame in its own
 group by the swap rule below, or, where its group is too small to hold a
 weaker one, the weakest frame on the site. The PR names the frame that made
@@ -1107,9 +1108,10 @@ was quality; where the site already shows the same picture in another
 version or a near frame, the master stays eligible and nothing is owed to
 the site.
 
-**So the competition candidates are normally a subset of the counted 200**
+**So the competition candidates are normally a subset of the counted photographs**
 (Dermot, 25 October 2026, verbatim: *"The competition candidates would
-normally be a subset of the 200 not yet award winners on my site"*). The
+normally be a subset of the 200 not yet award winners on my site"*, said when
+the ceiling was 200). The
 pool is drawn from listed photographs that do not yet carry `award:`, which
 are the same pages the soft ceiling counts. Award winners sit outside both
 the pool and the count. *Normally* covers the one exception already set out
@@ -1305,24 +1307,17 @@ ones unlisted for quality, and what failed:
 photo not because of quality issues"*, then on the rest: *"not all are negative
 examples"*, they are *"good enough but not in the top 200"*). These cleared the
 bar and lost a place at the soft ceiling to something better. Do not cite them
-as faults, and their masters stay in the competition pool. Until that day they
-sat in the table above with a fault each:
+as faults, and their masters stay in the competition pool. The first
+eleven (*Beech Leaves in Autumn*, *Topi in the Long Grass*, *Sunrise Behind an
+Acacia*, *Hoverfly on Thistle Flower*, *A Single Mushroom*, *Above the Clouds*,
+*Balloon over the Mara*, *Elephant at Sunset*, *Clematis Seedheads*,
+*Yellow-billed Stork* and the Ireland's Eye *Great Black-backed Gull*) went
+back on the site the same day, when he raised the ceiling to 220 (*"Yes add
+them back"*, subject to the group limits, which all eleven fit; Trees is now
+at its ceiling of 20).
 
-| Page | Unlisted | Made room for |
-|---|---|---|
-| *Beech Leaves in Autumn* | 26 Nov 2026 | *Buck and Doe at the Rut* |
-| *Topi in the Long Grass* | 28 Nov 2026 | *Chandeliers over Grafton Street* |
-| *Sunrise Behind an Acacia* | 28 Nov 2026 | *Curtain Lights, After Dark* |
-| *Hoverfly on Thistle Flower* | 29 Nov 2026 | *Gull on the Standing Stone* |
-| *A Single Mushroom* | 29 Nov 2026 | *Bedded in the Leaves* |
-| *Above the Clouds* | 5 Dec 2026 | *Nets on the Quay* |
-| *Balloon over the Mara* | 8 Dec 2026 | the four monos of 8 December |
-| *Elephant at Sunset* | 8 Dec 2026 | the same four |
-| *Clematis Seedheads* | 8 Dec 2026 | the same four |
-| *Yellow-billed Stork* | 8 Dec 2026 | the same four |
-| *Great Black-backed Gull* (Ireland's Eye) | 11 Dec 2026 | *Upturned* |
-
-A ceiling swap adds its row here. It goes in the table above only when a fault
+A later ceiling swap starts a list here: the page, the date, and what it made
+room for. It goes in the table above only when a fault
 would have taken the page down anyway, and the PR says which it is.
 
 The other unlisted pages are not negative examples either. They were
@@ -1335,9 +1330,8 @@ of one carcass beside *Lappet-faced Vultures* and *Watching the Vultures*),
 framing as *The Yawn*, two seconds later, and the yawn is the moment) and
 *Flamingos Feeding* (the same feeding pair in the same light as *Almost Symmetry*, which
 stays for the swallow and because it cuts no bird at the edge). What they
-teach is the no-duplicates rule, not where the bar is. Keep both tables current:
-a quality unlisting adds a row to the first one in the same change, with the
-fault named.
+teach is the no-duplicates rule, not where the bar is. Keep the table current:
+a quality unlisting adds a row in the same change, with the fault named.
 
 **Find these by counting, not by hunch** (22 September 2026). Asked which pages
 were worth the same look as the gulls, I guessed from album names and guessed

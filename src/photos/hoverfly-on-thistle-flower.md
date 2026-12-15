@@ -12,5 +12,4 @@ alt: "A hoverfly with a banded orange-and-black abdomen resting on a purple this
 order: 3
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Insects, Flowers]
-unlisted: true
 ---

@@ -136,7 +136,7 @@ not list who reacted, so a reaction-only reader can be missed. `validate-photos.
   a path that does not exist, a duplicate, a `since` that is not a real
   YYYY-MM-DD date, a `ref` that is not a github.com URL;
 - **fails** a registered page carrying `unlisted: true`;
-- **warns** at 200 or more listed pages without `award:` and not registered,
+- **warns** at 220 or more listed pages without `award:` and not registered,
   the soft ceiling's count. A warning, because pairing an addition with an
   unlisting is a judgement.
 
