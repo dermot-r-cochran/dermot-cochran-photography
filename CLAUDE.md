@@ -114,8 +114,9 @@ album can run in shooting order (Dermot, 15 December 2026: "All as
 recommended", on a ballot that recommended this option). Panels follow the
 same rule: they are not composites (see *Composites say what they are*), but
 *Keeping Pace* and *Evening Class* already carried their first frame's time
-before the ruling. `source:` lists the frames, the first one first, and the
-time is that file's own EXIF. Where no record and no match to the picture
+before the ruling. *First* is read as the earliest by the camera's clock.
+`source:` lists the frames, the first one first, and the time is that file's
+own EXIF. Where no record and no match to the picture
 identifies the first frame, leave `taken:` off; never estimate it. A single
 exposure is not a composite, however it was treated (*Sørenga Inverted*,
 *Gold Water*, *The Column*): it needs its own frame's time, like any other
