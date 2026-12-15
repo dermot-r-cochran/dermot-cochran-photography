@@ -6,6 +6,8 @@ location: "Maasai Mara, Kenya"
 year: 2025
 album: "Maasai Mara, October 2025"
 image: "three-suns-over-the-mara.jpg"
+source: "103KENYA/DSC_3303.JPG, DSC_3324.JPG, DSC_3343.JPG, DSC_3353.JPG"
+taken: "2025-10-20T18:15:32"
 alt: "A creative multiple-exposure composite: three suns descending toward hills at sunset while a lioness watches from the grass"
 order: 34
 selected: true
