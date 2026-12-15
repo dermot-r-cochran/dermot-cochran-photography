@@ -1114,13 +1114,15 @@ pool is drawn from listed photographs that do not yet carry `award:`, which
 are the same pages the soft ceiling counts. Award winners sit outside both
 the pool and the count. *Normally* covers the one exception already set out
 above: a master kept off the site, or unlisted, because the site shows the
-same picture in another version or a near frame. Two things follow. The
-ceiling also bounds the pool, so one in, one out on the site is one in, one
-out among the candidates. And every quality unlisting, whether from a swap,
+same picture in another version or a near frame. Since 15 December 2026 it
+also covers a frame unlisted only to make room (below), so the ceiling no
+longer bounds the pool exactly. Every quality unlisting, whether from a swap,
 a thinning pass or the minimum, takes the frame out of the pool in the same
 change. Where that frame has a master, the masters README on `F:` records it
 as not for entry, and since a cloud session cannot write there, that step is
 a `needs-desktop` issue naming the frames.
+**A frame unlisted only to make room stays in the pool** (15 December 2026): it
+was good enough, and its master stays eligible.
 **A commented photo stays in the pool** (Dermot, 10 November 2026, verbatim:
 *"Stays in the pool"*). It leaves the ceiling's count but not the candidates,
 because a reader's comment says nothing either way about whether a frame suits
@@ -1259,7 +1261,7 @@ the same change, and a subject that falls under six listed photographs simply
 stops needing one. Since 25 October 2026 a flag he set himself is no shield
 either (see *The Coalition* below), and an award winner is never unlisted at all.
 
-**The unlisted pages are the negative examples of the bar** (Dermot, same day,
+**The pages unlisted for quality are the negative examples of the bar** (Dermot, same day,
 verbatim: *"The un listed now act as negative examples of images below the
 current bar for the site"*). So before publishing a borderline frame, set it
 beside these and ask whether it is better in the respect that sank them. The
@@ -1293,23 +1295,37 @@ ones unlisted for quality, and what failed:
 | *Coral Rose Among the Leaves* | 10 Nov 2026 | Dermot's call, after a 100% check of every listed flower page. Focus fell on the glossy leaves behind, pin sharp, while the rose's centre is soft: the *Chestnut Blossom Branch* fault. A sharp background behind a soft subject reads as a miss, not a choice |
 | *Bumblebee on Golden Rose* | 10 Nov 2026 | Dermot's call, the same check. The bumblebee the title names is soft at 100%, while the stamens beside it are sharper; with an insect in the title, a soft insect is the miss. *Bee Foraging in a Sunlit Rose* keeps a bee in a rose on the site |
 | *Jeanie Johnston* | 23 Nov 2026 | Dermot's call, on a second look. Soft and smeared at 100%: no crisp rigging line, the deck mushy with noise reduction and haloed, from a heavy near-square crop. The hull's shadow side is blocked to black and the bow is cut by the bottom edge. Its first reading as a "cluttered snapshot" was the wrong fault; the softness is the one that sinks it |
-| *Beech Leaves in Autumn* | 26 Nov 2026 | Dermot's call, the one out for *Buck and Doe at the Rut* at the soft ceiling. The big russet leaf the eye goes to is soft, while the sharpest thing in the frame is a small leaf edge low on the left: the *Chestnut Blossom Branch* fault. The white sky behind is burnt out, which makes the softness plainer. Chosen from the sixteen lowest on a whole-site sharpness score, looked at side by side and at 100% |
-| *Topi in the Long Grass* | 28 Nov 2026 | Dermot's call, the one out for *Chandeliers over Grafton Street* at the soft ceiling. A dark, soft animal low in a wide flat field of grass, head half lost against the ground; *Topi at Sunrise* and *Passing Through* carry the kind with light and an edge. From the same whole-site sharpness ranking as *Beech Leaves in Autumn*, looked at side by side |
-| *Sunrise Behind an Acacia* | 28 Nov 2026 | Dermot's call, the one out for *Curtain Lights, After Dark* at the soft ceiling. The postcard fault that sank *The Muglins*: sun, silhouette and acacia centred with nothing the frame withholds, and soft besides; *Acacia in the Dawn Haze* and *Three Suns over the Mara* keep that sky on the site |
-| *Hoverfly on Thistle Flower* | 29 Nov 2026 | Dermot's call, the out for *Gull on the Standing Stone* at the soft ceiling. Nothing in the frame is sharp: the hoverfly the title names is soft, wing venation and eye smeared, and the thistle under it no better — the *Bumblebee on Golden Rose* fault without even the sharp stamens beside it. *Ladybird on Thistle* and *Spear Thistle* keep the thistles on the site. From the whole-site sharpness ranking, looked at side by side and at 100% |
-| *A Single Mushroom* | 29 Nov 2026 | Dermot's call, the out for *Bedded in the Leaves* at the soft ceiling. The top-down framing makes the cap's crown the subject, and the crown is a smooth near-blown blur, the striations firming only at the rim: the *Fern Croziers* thin-depth fault. *Brackets at the Root* and the Massy's Wood fungi carry the kind. From the same ranking, looked at side by side and at 100% |
-| *Above the Clouds* | 5 Dec 2026 | Dermot's call, the one out for *Nets on the Quay* at the soft ceiling. Hazy and low in contrast: the islands on the horizon are soft shapes, and the cloud sea is an even grey-white field with no edge to hold the eye. It has the postcard fault that sank *The Muglins*, a view with nothing withheld. Chosen from the six lowest on a whole-site sharpness score, looked at side by side |
-| *Balloon over the Mara* | 8 Dec 2026 | Dermot's call, one of four out for the four monos of 8 Dec (*Backlit Tree Fern*, *The Killiney Obelisk*, *Doe at the Rut*, *Yellow Clusters on a Fallen Branch*, each *in Mono*) at the soft ceiling. A speck of balloon and two small topi in flat haze, nothing to hold the eye: the *Above the Clouds* fault. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side |
-| *Elephant at Sunset* | 8 Dec 2026 | Dermot's call, the same four. A blown sun over a black shape with no edge that names the animal: the postcard fault of *Sunrise Behind an Acacia*. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side |
-| *Clematis Seedheads* | 8 Dec 2026 | Dermot's call, the same four. Soft, with the seedheads crowded to the left edge against a muddy background. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side |
-| *Yellow-billed Stork* | 8 Dec 2026 | Dermot's call, the same four. Soft across the bird at ISO 12800, the raised wing a smear; the *Vulture Landing* fault. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side |
-| *Great Black-backed Gull* (Ireland's Eye) | 11 Dec 2026 | Dermot's call, the one out for *Upturned* at the soft ceiling. Smeared and noisy across the whole bird at site size, with no crisp feather edge, in a conventional side-on portrait; the *Jeanie Johnston* softness. *Great Black-backed Gull with Chick*, its mono and *Great Black-backed Gull Chicks* keep the kind. Chosen from the twelve softest listed frames on a whole-site sharpness score (Creative, Selected, awarded and commented pages left out), looked at side by side and at full size |
 | *Backlit Tree Fern, in Mono* | 11 Dec 2026 | Dermot's call, three days after it went up: *"They were not successful as mono conversions."* Fails the mono gate, not clearly better in mono than in colour. The colour page stays |
 | *Doe at the Rut, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page, his December Winter League entry, stays |
 | *Yellow Clusters on a Fallen Branch, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page stays |
 | *Zebra Below the City* | 15 Dec 2026 | Dermot's call: *"Zebra focus is too soft"*. The zebra is smeared at 100%, shot at 1/60 s and 400 mm, and half hidden by out-of-focus grass. *City Limits*, the same idea nine minutes later with a zebra looking at the lens, replaces it and takes the Skylines championship |
 
-The other unlisted pages are **not** negative examples of quality. They were
+**A page unlisted to make room is not a negative example** (Dermot, 15 December
+2026, first on *Topi in the Long Grass*: *"unlisted to make room for a better
+photo not because of quality issues"*, then on the rest: *"not all are negative
+examples"*, they are *"good enough but not in the top 200"*). These cleared the
+bar and lost a place at the soft ceiling to something better. Do not cite them
+as faults, and their masters stay in the competition pool. Until that day they
+sat in the table above with a fault each:
+
+| Page | Unlisted | Made room for |
+|---|---|---|
+| *Beech Leaves in Autumn* | 26 Nov 2026 | *Buck and Doe at the Rut* |
+| *Topi in the Long Grass* | 28 Nov 2026 | *Chandeliers over Grafton Street* |
+| *Sunrise Behind an Acacia* | 28 Nov 2026 | *Curtain Lights, After Dark* |
+| *Hoverfly on Thistle Flower* | 29 Nov 2026 | *Gull on the Standing Stone* |
+| *A Single Mushroom* | 29 Nov 2026 | *Bedded in the Leaves* |
+| *Above the Clouds* | 5 Dec 2026 | *Nets on the Quay* |
+| *Balloon over the Mara* | 8 Dec 2026 | the four monos of 8 December |
+| *Elephant at Sunset* | 8 Dec 2026 | the same four |
+| *Clematis Seedheads* | 8 Dec 2026 | the same four |
+| *Yellow-billed Stork* | 8 Dec 2026 | the same four |
+| *Great Black-backed Gull* (Ireland's Eye) | 11 Dec 2026 | *Upturned* |
+
+A ceiling swap adds its row here. It goes in the table above only when a fault
+would have taken the page down anyway, and the PR says which it is.
+
+The other unlisted pages are not negative examples either. They were
 one photograph published twice (a second crop, a second attempt, a second
 frame of one burst): *Amber Rose in Dappled Light*, *Golden Rose in Full
 Bloom*, *Bee Approaching an Amber Rose*, *Herring Gull Portrait*, *The National
@@ -1319,8 +1335,9 @@ of one carcass beside *Lappet-faced Vultures* and *Watching the Vultures*),
 framing as *The Yawn*, two seconds later, and the yawn is the moment) and
 *Flamingos Feeding* (the same feeding pair in the same light as *Almost Symmetry*, which
 stays for the swallow and because it cuts no bird at the edge). What they
-teach is the no-duplicates rule, not where the bar is. Keep the table current:
-a quality unlisting adds a row in the same change, with the fault named.
+teach is the no-duplicates rule, not where the bar is. Keep both tables current:
+a quality unlisting adds a row to the first one in the same change, with the
+fault named.
 
 **Find these by counting, not by hunch** (22 September 2026). Asked which pages
 were worth the same look as the gulls, I guessed from album names and guessed
