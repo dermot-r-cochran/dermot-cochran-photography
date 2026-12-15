@@ -109,6 +109,18 @@ rules are Dermot's (13 December 2026) and live in `groupPhotosBy` in
 which falls back to file dates and differed between machines. Add `taken:`
 with `source:` on every new page.
 
+**A composite takes its first frame's camera time** as `taken:`, so its
+album can run in shooting order (Dermot, 15 December 2026: "All as
+recommended", on a ballot that recommended this option). Panels follow the
+same rule: they are not composites (see *Composites say what they are*), but
+*Keeping Pace* and *Evening Class* already carried their first frame's time
+before the ruling. `source:` lists the frames, the first one first, and the
+time is that file's own EXIF. Where no record and no match to the picture
+identifies the first frame, leave `taken:` off; never estimate it. A single
+exposure is not a composite, however it was treated (*Sørenga Inverted*,
+*Gold Water*, *The Column*): it needs its own frame's time, like any other
+photograph.
+
 **`tile_position:` (optional) moves a grid tile's crop** (13 December 2026,
 Dermot's ruling 2 on #383). Every grid tile is a fixed 3:2 crop of the
 image, centred; no masonry. A frame that loses its point in the middle of
