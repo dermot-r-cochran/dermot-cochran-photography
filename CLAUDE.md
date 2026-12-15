@@ -1069,8 +1069,15 @@ competition curation, not the portfolio.
 **But it has a soft ceiling of about 220 listed photographs, held by one in,
 one out** (Dermot's choice, 25 October 2026, of three options put to him,
 when 203 were listed; set at 200 then, and raised to 220 by him on
-15 December 2026, because good photographs were being unlisted only for room). It is not a cap: nothing stops a good photograph going
-up. Below about 220 listed, nothing changes. At or above it, a new photograph
+15 December 2026, because good photographs were being unlisted only for
+room). **The number is reviewed once a month and raised slightly when it is
+needed** (Dermot, the same day: *"review the upper limit of number of site
+photos once each month and increase slightly as needed"*). Needed means five
+or fewer places left, or a good photograph unlisted only to make room since
+the last review; a raise is 10, at most once a month, and the third in a row
+goes to him first. The desktop runs the review on the 3rd. The guide of 20 on
+a subject page is a separate limit and is not part of it. The ceiling is not a
+cap: nothing stops a good photograph going up. Below about 220 listed, nothing changes. At or above it, a new photograph
 goes up with an unlisting in the same change: the weakest frame in its own
 group by the swap rule below, or, where its group is too small to hold a
 weaker one, the weakest frame on the site. The PR names the frame that made
