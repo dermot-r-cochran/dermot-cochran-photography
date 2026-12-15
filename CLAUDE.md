@@ -424,7 +424,7 @@ Wildlife was 65 photos with nothing between it and a 29-photo album. So:
   page by page**: it is read from `wildOrCultivated` in `lib/derivations.js`, so
   the subject and the facet cannot drift apart. Twelve listed photographs carry
   it; three stay on `Flowers` directly — *Spear Thistle*, *Hoverfly on Thistle
-  Flower* and *Wild Angelica* — which makes `Flowers` the residual term for wild
+  Flower* (unlisted 15 December 2026) and *Wild Angelica* — which makes `Flowers` the residual term for wild
   ones, the same shape `Birds` took after its split. **There is deliberately no
   `Wild Flowers` subject yet.** Three would clear the floor, but symmetry is not
   a reason to make a page, and the Birds precedent leaves the residual on the
@@ -1308,6 +1308,7 @@ ones unlisted for quality, and what failed:
 | *Doe at the Rut, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page, his December Winter League entry, stays |
 | *Yellow Clusters on a Fallen Branch, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page stays |
 | *Zebra Below the City* | 15 Dec 2026 | Dermot's call: *"Zebra focus is too soft"*. The zebra is smeared at 100%, shot at 1/60 s and 400 mm, and half hidden by out-of-focus grass. *City Limits*, the same idea nine minutes later with a zebra looking at the lens, replaces it and takes the Skylines championship |
+| *Hoverfly on Thistle Flower* | 15 Dec 2026 | Dermot's call, from a 100% crop: *"Yes, hoverfly off"*. The focus fell on the flower tips at the lower right, so the fly the title names is soft in the eye and the body. Relisted earlier the same day with the photographs unlisted only for room, then looked at closely |
 
 **A page unlisted to make room is not a negative example** (Dermot, 15 December
 2026, first on *Topi in the Long Grass*: *"unlisted to make room for a better
@@ -1321,7 +1322,8 @@ Acacia*, *Hoverfly on Thistle Flower*, *A Single Mushroom*, *Above the Clouds*,
 *Yellow-billed Stork* and the Ireland's Eye *Great Black-backed Gull*) went
 back on the site the same day, when he raised the ceiling to 220 (*"Yes add
 them back"*, subject to the group limits, which all eleven fit; Trees is now
-at its ceiling of 20).
+at its ceiling of 20). *Hoverfly on Thistle Flower* came off again that day, this
+time for its focus, and is in the table above.
 
 A later ceiling swap starts a list here: the page, the date, and what it made
 room for. It goes in the table above only when a fault
