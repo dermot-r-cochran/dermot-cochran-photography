@@ -12,5 +12,4 @@ alt: "An adult great black-backed gull standing in profile on a rock shelf patch
 order: 109
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Gulls]
-unlisted: true
 ---
