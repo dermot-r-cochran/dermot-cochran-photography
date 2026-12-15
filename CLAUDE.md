@@ -264,7 +264,7 @@ without any of them being put against the champion of their kind.
   chose the distinctive over the technically strong conventional one every
   single time, the behaviour or story frame over the clean portrait, and the
   quiet-but-odd over the postcard. Applied here that is why Trees went to *The
-  Drowned Forest*, Skylines to *Zebra Below the City* over the tower, Woodland
+  Drowned Forest*, Skylines to *Zebra Below the City* (since 15 December 2026 *City Limits*) over the tower, Woodland
   to the *Two and a Half Seconds* blur, and Waterbirds to the *Three Strides*
   triptych ahead of three frames he had picked himself.
 - **The at-large tier stays his alone** (his ruling the same day). Twenty
@@ -1307,6 +1307,7 @@ ones unlisted for quality, and what failed:
 | *Backlit Tree Fern, in Mono* | 11 Dec 2026 | Dermot's call, three days after it went up: *"They were not successful as mono conversions."* Fails the mono gate, not clearly better in mono than in colour. The colour page stays |
 | *Doe at the Rut, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page, his December Winter League entry, stays |
 | *Yellow Clusters on a Fallen Branch, in Mono* | 11 Dec 2026 | Dermot's call, the same words. Fails the mono gate; the colour page stays |
+| *Zebra Below the City* | 15 Dec 2026 | Dermot's call: *"Zebra focus is too soft"*. The zebra is smeared at 100%, shot at 1/60 s and 400 mm, and half hidden by out-of-focus grass. *City Limits*, the same idea nine minutes later with a zebra looking at the lens, replaces it and takes the Skylines championship |
 
 The other unlisted pages are **not** negative examples of quality. They were
 one photograph published twice (a second crop, a second attempt, a second
