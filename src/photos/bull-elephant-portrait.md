@@ -6,9 +6,9 @@ location: "Amboseli, Kenya"
 year: 2025
 album: "Amboseli, October 2025"
 image: "bull-elephant-portrait.jpg"
-source: "121KENYA/DSC_7215.NEF"
-taken: "2025-10-15T11:09:43"
-alt: "A close portrait of a bull elephant facing the camera, showing long tusks and deeply wrinkled skin"
+source: "121KENYA/DSC_7216.JPG"
+taken: "2025-10-15T11:09:45"
+alt: "A close portrait of an elephant facing the camera with both ears spread wide, showing slender tusks and cracked, mud-caked skin"
 order: 17
 selected: true
 competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
