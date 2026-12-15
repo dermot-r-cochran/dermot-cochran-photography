@@ -6,6 +6,8 @@ location: "Bohernabreena, Dublin, Ireland"
 year: 2026
 album: "Bohernabreena Reservoir, August 2026"
 image: "the-column.jpg"
+source: "111BOHER/DSC_2932.NEF"
+taken: "2026-08-15T13:05:48"
 alt: "A tall squared column of dressed stone rising out of dark still water and cut off by the top of the frame, its lower courses stained black, its reflection running down into the water beneath it, and behind it broad parallel bands of exposed grey bed sweeping away in a long curve"
 order: 138
 tile_position: "50% 60%"
