@@ -580,8 +580,9 @@ Macro, Documentary, Creative.
   conventional close-up work starts near 1:4.
   This boundary went unwritten until now, which is why
   `amber-rose-in-dappled-light` (Macro) and `clematis-seedheads` (Nature) sit
-  in different categories at the same magnification. Re-filing the clematis is
-  a separate decision and has **not** been made.
+  in different categories at the same magnification. **Ruled 16 December 2026**
+  (his *"All as recommended"*): *Clematis Seedheads* stays in Nature. The
+  ruling does not cover the rose, which stays where it is until he says.
   Note the category is the *only* choice here: Wild vs Cultivated is derived
   from the `IPF-Nature` tag and cannot be set directly.
 - **Creative follows the competition definitions** (Dermot, 27 November
