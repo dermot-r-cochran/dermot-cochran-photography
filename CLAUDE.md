@@ -235,6 +235,28 @@ would be a promise the page could not keep (an awarded photo is always on
 the site by Dermot's rule). Use it where a removal would once have been
 used; the image file stays referenced, so the no-orphan check is unaffected.
 
+**`moment:` (optional) links the pages from one moment** (added 18 December
+2026, Dermot's request: an "also from this moment" link). A single frame and
+the stack or panel made from its burst may both have pages when they are
+different pictures (see *A burst of related near-duplicates is material*);
+without a link, a visitor on one never learns the other exists. Pages that
+belong together carry the same `moment:` key, a lowercase slug, by
+convention the combination's own page slug (`moment: "three-ways-to-dry"`
+on *Three Ways to Dry* and *Drying Wings*). Each page then shows an *Also
+from this moment* row at the end of its details, linking the others by
+title. Unlisted pages are never linked, since a link from a listed page
+would make them discoverable again; an unlisted page may keep its key, so
+the link returns if it is relisted. The validator fails a key that is not a
+slug, and a key that only one listed page carries (it would link to
+nothing). **Which pages qualify:** a page whose source frame is one of the
+combination's own frames. Frames a few seconds either side are the same
+scene but not the same moment, and stay unlinked unless Dermot says
+otherwise. First tagged: *Buck and Doe at the Rut* with *Doe at the Rut*
+and *Reading the Air*; *Three Ways to Dry* with *Drying Wings*; *One
+Giraffe Three Times* with *Looking Up*; *One Mustang Eight Times* with
+*Nine Mustangs over Bray* (two stacks of one pass, sharing five frames).
+Logic: `momentSiblings` in `lib/derivations.js`.
+
 **`selected:` (optional) puts a photo in the `/selected/` gallery** — the
 curated tier above the main gallery, added 29 August 2026. `selected: true` is
 the only value; there is no ordering, and the page renders in the same order

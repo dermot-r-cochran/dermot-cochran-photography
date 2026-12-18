@@ -9,6 +9,7 @@ image: "buck-and-doe-at-the-rut.jpg"
 alt: "Two photographs side by side in a pale frame: on the left a young fallow buck with narrow antlers lifts his head and curls his lip towards a doe in a close group of deer, a larger buck's palmate antlers behind; on the right a spotted fallow doe stands side-on in bright grass and looks straight at the camera, the herd blurred behind her"
 order: 245
 setting: "Natural"
+moment: "buck-and-doe-at-the-rut"
 competitions: [DCC]
 subjects: [Deer]
 source: "115DEERP/DSC_0306.JPG, DSC_0275.JPG"

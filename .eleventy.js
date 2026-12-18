@@ -9,6 +9,7 @@ const {
   countryOf,
   galleryByYear,
   galleryNeighbours,
+  momentSiblings,
   groupPhotosBy,
   sharePhoto,
   listedPhotos,
@@ -140,6 +141,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("albumSections", albumSections);
   eleventyConfig.addFilter("galleryByYear", galleryByYear);
   eleventyConfig.addFilter("galleryNeighbours", galleryNeighbours);
+  eleventyConfig.addFilter("momentSiblings", momentSiblings);
   eleventyConfig.addFilter("wildOrCultivated", wildOrCultivated);
   eleventyConfig.addFilter("naturalOrBuilt", naturalOrBuilt);
   // One schema.org ImageObject per photo page, for image search; see lib/structured-data.js.

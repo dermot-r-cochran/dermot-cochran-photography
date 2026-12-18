@@ -11,6 +11,7 @@ taken: "2026-08-01T17:19:28"
 alt: "A single P-51 Mustang shown nine times in one frame, descending in a diagonal cascade across a pale overcast sky, its invasion stripes and tail markings legible on the nearer passes"
 order: 105
 setting: "Natural"
+moment: "one-mustang-eight-times"
 competitions: [DCC]
 subjects: [Cloud, Aircraft]
 ---

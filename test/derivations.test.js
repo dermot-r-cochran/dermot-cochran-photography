@@ -15,6 +15,7 @@ const {
   groupPhotosBy,
   isListed,
   listedPhotos,
+  momentSiblings,
   naturalOrBuilt,
   selectHomepagePhotos,
   sharePhoto,
@@ -177,6 +178,18 @@ test("galleryNeighbours follows Gallery order and has none for an unlisted page"
   assert.deepEqual(galleryNeighbours(photos, "/photos/c/"), { prev: b, next: a });
   assert.deepEqual(galleryNeighbours(photos, "/photos/a/"), { prev: c, next: null });
   assert.equal(galleryNeighbours(photos, "/photos/unlisted/"), null);
+});
+
+test("momentSiblings links the other listed pages of a moment, never unlisted ones", () => {
+  const at = (url, data) => ({ url, data });
+  const panel = at("/photos/panel/", { moment: "panel", order: 3 });
+  const frame = at("/photos/frame/", { moment: "panel", order: 1 });
+  const hidden = at("/photos/hidden/", { moment: "panel", order: 2, unlisted: true });
+  const other = at("/photos/other/", { moment: "elsewhere", order: 4 });
+  const photos = [panel, frame, hidden, other];
+  assert.deepEqual(momentSiblings(photos, "panel", "/photos/panel/"), [frame]);
+  assert.deepEqual(momentSiblings(photos, "panel", "/photos/frame/"), [panel]);
+  assert.deepEqual(momentSiblings(photos, undefined, "/photos/other/"), []);
 });
 
 test("albumSections groups a month abroad as a trip, newest year first", () => {

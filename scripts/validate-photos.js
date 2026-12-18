@@ -155,6 +155,7 @@ const featuredEntries = []; // { file, featured, awarded }
 const awardedPhotos = []; // { file, album, featured }
 let awardCount = 0;
 const parsedPages = []; // {path, data} for every page that parsed, for the ceiling count
+const momentPages = new Map(); // moment key -> listed files carrying it
 
 for (const file of files) {
   let data;
@@ -249,6 +250,19 @@ for (const file of files) {
     }
   }
   const unlisted = data.unlisted === true;
+
+  // `moment:` links a single frame and the stack or panel made from its burst
+  // ("Also from this moment", Dermot, 18 December 2026). A lowercase slug, by
+  // convention the combination's own page slug. The pairing is checked after
+  // the loop: a key on only one listed page would render no link at all.
+  if (data.moment !== undefined) {
+    if (typeof data.moment !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(data.moment)) {
+      fail(file, `moment ${JSON.stringify(data.moment)} must be a lowercase slug, e.g. "three-ways-to-dry"`);
+    } else if (!unlisted) {
+      if (!momentPages.has(data.moment)) momentPages.set(data.moment, []);
+      momentPages.get(data.moment).push(file);
+    }
+  }
 
   // `featured:` drives the homepage slideshow, whose selection treats any
   // truthy value as a featured slide but only a NUMBER as a fixed position -
@@ -376,7 +390,7 @@ for (const file of files) {
       fail(file, `image "${data.image}" not found in src/images/photos/`);
     }
     if (imagesSeen.has(data.image)) {
-      fail(file, `image "${data.image}" is already used by ${imagesSeen.get(data.image)} - the no-duplicates rule: publish the combination or the best single frame, not both`);
+      fail(file, `image "${data.image}" is already used by ${imagesSeen.get(data.image)} - one image file, one page (the no-duplicates rule); a stack or panel beside its single frame is a different image file`);
     } else {
       imagesSeen.set(data.image, file);
     }
@@ -403,6 +417,14 @@ for (const file of files) {
         }
       }
     }
+  }
+}
+
+// A moment is two or more listed pages; one alone links to nothing, which
+// means its partner was unlisted or the key was mistyped on one side.
+for (const [moment, list] of momentPages) {
+  if (list.length < 2) {
+    fail(list[0], `moment "${moment}" is on no other listed page - "Also from this moment" would link to nothing; fix the key on its partner or remove it here`);
   }
 }
 

@@ -117,6 +117,16 @@ eleventyComputed:
       <dd>{% if collections.photoAlbums | hasGroup(album) %}<a href="/albums/{{ album | slugify }}/">{{ album }}</a>{% else %}{{ album }}{% endif %}</dd>
     </div>
     {% endif %}
+    {# The other pages from the same moment: a single frame and the stack or
+       panel made from its burst (Dermot, 18 December 2026). Pages share a
+       `moment:` key; unlisted pages are never linked (lib/derivations.js). #}
+    {% set alsoFrom = collections.photos | momentSiblings(moment, page.url) %}
+    {% if alsoFrom.length %}
+    <div class="photo-meta__row">
+      <dt>Also from this moment</dt>
+      <dd>{% for p in alsoFrom %}<a href="{{ p.url }}">{{ p.data.title }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+    </div>
+    {% endif %}
   </dl>
   <p class="photo-license">
     © {{ copyrightYear }} Dermot R. Cochran — licensed under
