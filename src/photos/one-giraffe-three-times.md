@@ -11,6 +11,7 @@ taken: "2025-10-14T06:42:43"
 alt: "A single Masai giraffe shown three times from one body above tall green grass: head down grazing at the grass line, neck stretched out sideways, and upright looking at the camera, with a zebra grazing in the foreground and a hazy grey sky behind"
 order: 181
 setting: "Natural"
+moment: "one-giraffe-three-times"
 competitions: [DCC]
 ---
 
