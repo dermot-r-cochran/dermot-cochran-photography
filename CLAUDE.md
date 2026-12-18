@@ -1396,8 +1396,18 @@ August 2026). Where several frames of a burst combine in interesting ways,
 stacking composites and small GIFs are allowed and *encouraged* — the burst
 stacks (*Nine Mustangs over Bray*, *Three Suns over the Mara*) are the
 worked examples of the stacking half. The no-duplicates rule still governs
-the individual frames: publish the combination or the best single frame,
-not the burst spread across several pages.
+the individual frames: never the burst spread across several pages.
+
+**The combination and the best single frame may both go up when they are
+different pictures** (Dermot, 18 December 2026: *"Both is allowed when they
+are different pictures"*). A stack or panel in Creative can sit beside the
+burst's best frame on its own page in its own genre, because the
+no-duplicates rule is about the same picture twice, not about one frame
+being reused inside a different picture. The test is whether the
+combination shows something the single frame cannot: travel across the
+scene, a sequence, a change between frames. A panel that only repeats the
+single frame's moment is still a duplicate. Each picture clears the bar on
+its own.
 
 **Near-duplicates: the three grounds for a second page** (Dermot's ruling,
 11 September 2026). Two versions of one raw may each have a page on any one
