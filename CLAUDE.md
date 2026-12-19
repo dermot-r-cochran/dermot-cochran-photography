@@ -1591,6 +1591,15 @@ consumes it.
   found. A retag, a rewritten alt or an unlisting here changes what a rebuild
   produces, and its lessons quote figures from the committed csv, so a
   rebuild there is a deliberate act with its own check, not a side effect.
+- **`dermot-r-cochran/dermot-cochran-films`**: short films at
+  films.dermotcochran.com, made from Dermot's photographs with motion generated
+  by Grok and music by MyTunes. Added 19 December 2026 and recorded on issue
+  #421. It is kept apart so that this site's rule, that a photograph's main
+  subject is never generated, stays untouched: nothing it makes comes here.
+  Since 19 December 2026 only photographs published here, at site size, go to
+  Grok for it, and its film pages link the photo pages here. So a retitled or
+  unlisted photograph can break a link there. It copies no files from this
+  repository.
 
 Two consequences for work here. The games copy files rather than link pages,
 so nothing they do can break on a change in this repository, and nothing here
