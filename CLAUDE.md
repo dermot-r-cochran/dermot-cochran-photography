@@ -1596,9 +1596,11 @@ consumes it.
   by Grok and music by MyTunes. Added 19 December 2026 and recorded on issue
   #421. It is kept apart so that this site's rule, that a photograph's main
   subject is never generated, stays untouched: nothing it makes comes here.
-  Since 19 December 2026 only photographs published here, at site size, go to
-  Grok for it, and its film pages link the photo pages here. So a retitled or
-  unlisted photograph can break a link there. It copies no files from this
+  The frames it sends to Grok are Dermot's own originals that meet his criteria
+  of 20 December 2026, always at site size. Being published here is no longer
+  required; this site's bar serves as the quality bar. Its film pages link the
+  photo pages here where a frame has one, so a retitled or unlisted photograph
+  can break a link there. It copies no files from this
   repository.
 
 Two consequences for work here. The games copy files rather than link pages,
