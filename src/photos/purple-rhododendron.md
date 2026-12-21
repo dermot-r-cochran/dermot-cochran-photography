@@ -2,9 +2,9 @@
 layout: photo.njk
 title: "The Purple Rhododendron"
 category: "Nature"
-location: "Dublin, Ireland"
+location: "Wicklow, Ireland"
 year: 2026
-album: "Marlay Park, April 2026"
+album: "Kilmacurragh, April 2026"
 image: "purple-rhododendron.jpg"
 source: "128MARLY/DSC_9555.NEF"
 taken: "2026-04-25T12:59:48"

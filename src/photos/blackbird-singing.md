@@ -2,9 +2,9 @@
 layout: photo.njk
 title: "Blackbird Singing"
 category: "Wildlife"
-location: "Dublin, Ireland"
+location: "Wicklow, Ireland"
 year: 2026
-album: "Marlay Park, April 2026"
+album: "Kilmacurragh, April 2026"
 image: "blackbird-singing.jpg"
 source: "128MARLY/DSC_9584.NEF"
 taken: "2026-04-25T13:27:50"
