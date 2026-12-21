@@ -2,9 +2,9 @@
 layout: photo.njk
 title: "Fern Croziers"
 category: "Nature"
-location: "Dublin, Ireland"
+location: "Wicklow, Ireland"
 year: 2026
-album: "Marlay Park, April 2026"
+album: "Kilmacurragh, April 2026"
 image: "fern-croziers.jpg"
 source: "128MARLY/DSC_9564.NEF"
 taken: "2026-04-25T13:02:59"

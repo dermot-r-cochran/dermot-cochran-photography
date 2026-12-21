@@ -2,9 +2,9 @@
 layout: photo.njk
 title: "The Rhododendron Arch"
 category: "Nature"
-location: "Dublin, Ireland"
+location: "Wicklow, Ireland"
 year: 2026
-album: "Marlay Park, April 2026"
+album: "Kilmacurragh, April 2026"
 image: "rhododendron-arch.jpg"
 source: "128MARLY/DSC_9538.JPG"
 taken: "2026-04-25T12:41:45"
