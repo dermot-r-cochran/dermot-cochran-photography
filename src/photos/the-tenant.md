@@ -14,6 +14,6 @@ competitions: [DCC, WNPA, IPF-Nature, IPF-Wildlife]
 subjects: [Buffalo, Birds]
 ---
 
-A yellow-billed oxpecker eats the ticks on a buffalo. It also pecks at the
-wounds, for the blood. [Cape Buffalo](/photos/cape-buffalo/) was taken
-twenty-five seconds later, in the same herd.
+A yellow-billed oxpecker eats the ticks on a buffalo.
+[Cape Buffalo](/photos/cape-buffalo/) was taken twenty-five seconds later, in the
+same herd.
