@@ -578,6 +578,19 @@ locks in light where the D3100's hunts — part of how the pigeon moment was
 lost. The D3100 + 50 mm stays the light walk-around default; the swap earns
 its place when the outing is after dark from the start.
 
+## Close-ups and animals with the phone
+
+24 December 2026, *The First to Ripen* (ivy berries), one outing.
+
+- **Food mode for close-ups.** Dermot had seen it recommended for macro shots,
+  and it gave a pin-sharp front and a soft background at 1/50 s, ISO 80, with
+  no zoom.
+- **Step back until it focuses.** Two frames of the same cluster, taken from
+  nearer, missed focus. The keeper is the one from further off.
+- **Leave the zoom at 2x or less.** A squirrel at nearly 6x digital zoom came
+  out with fur like paint: past about 2x the phone enlarges and adds no detail.
+  Step closer, or crop afterwards.
+
 ## Saturday Shutters venues ruled out
 
 Places a Saturday Shutters outing should not be planned for, with the
