@@ -591,6 +591,23 @@ its place when the outing is after dark from the start.
   out with fur like paint: past about 2x the phone enlarges and adds no detail.
   Step closer, or crop afterwards.
 
+## The full moon
+
+24 December 2026, *Christmas Eve Moon* (`115DEERP/DSC_0345`), the Z50 II with
+the 150-500, passing cloud. One outing.
+
+- **Auto exposes for the black sky.** All twelve frames were at 1/125 s with
+  the ISO floating. At 150 mm it went to ISO 8000 to 14400 and the moon was a
+  white disc. At 500 mm the moon filled more of the frame and one shot came
+  down to ISO 450: the only one worth developing.
+- **The NEF held what the JPEG lost.** At 500 mm, 1/125 s, f/6.7, ISO 450,
+  over a third of the disc was clipped in the JPEG and none of it in the raw
+  file. The more overexposed frames were not tested.
+- **To try next time, not yet tested:** M, Auto ISO off, ISO 200, about
+  1/250 s at f/8, or 1/320 s wide open at f/6.7. Check that the grey plains
+  show on the back of the camera. Focus on the moon's edge.
+- **For moon and cloud together**, take one frame exposed for each.
+
 ## Saturday Shutters venues ruled out
 
 Places a Saturday Shutters outing should not be planned for, with the
