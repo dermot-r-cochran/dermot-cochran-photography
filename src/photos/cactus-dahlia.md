@@ -6,8 +6,8 @@ location: "Dublin, Ireland"
 year: 2026
 album: "Farmleigh, Dublin"
 image: "cactus-dahlia.jpg"
-source: "131FARML/DSC_0961.NEF"
-taken: "2026-06-27T10:42:29"
+source: "131FARML/DSC_0960.JPG"
+taken: "2026-06-27T10:42:25"
 alt: "A vivid magenta dahlia with narrow rolled petals radiating from a tight magenta centre, against soft green foliage"
 order: 156
 competitions: [DCC, WNPA]
