@@ -63,6 +63,11 @@ test("wildOrCultivated: the front-matter field states the main subject's case an
   assert.equal(wildOrCultivated({ category: "Nature", competitions: ["DCC"], wild_or_cultivated: "wild" }), "Cultivated");
 });
 
+test("wildOrCultivated: a Nature page with no plant in it can opt out", () => {
+  // Christmas Eve Moon, 26 December 2026: tagged IPF-Nature, but not a plant
+  assert.equal(wildOrCultivated({ category: "Nature", competitions: ["DCC", "IPF-Nature"], wild_or_cultivated: "Not applicable" }), null);
+});
+
 test("wildOrCultivated: plants are decided by the IPF-Nature tag", () => {
   assert.equal(wildOrCultivated({ category: "Nature", competitions: ["DCC", "IPF-Nature"] }), "Wild");
   assert.equal(wildOrCultivated({ category: "Nature", competitions: ["DCC"] }), "Cultivated");
