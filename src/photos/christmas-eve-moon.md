@@ -11,6 +11,7 @@ taken: "2026-12-25T00:52:03"
 alt: "A full moon alone in a black sky with a faint glow around it, its dark plains and pale ray-splashed craters clear, and the rims of small craters standing out along the right-hand edge"
 order: 265
 competitions: [DCC, WNPA, IPF-Nature]
+wild_or_cultivated: "Not applicable"
 ---
 
 This was a few minutes before midnight, after a quarter of an hour of passing

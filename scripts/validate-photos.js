@@ -359,10 +359,11 @@ for (const file of files) {
   // `wild_or_cultivated:` states the main subject's own case where the
   // IPF-Nature tag cannot be carried for a reason that is not cultivation
   // (Dermot, 8 October 2026, Brackets at the Root: a wild fungus beside a
-  // gravel path). Two values, and only where the facet applies.
+  // gravel path). "Not applicable" is for a page with no plant or fungus in it,
+  // such as the moon (26 December 2026). Only where the facet applies.
   if (data.wild_or_cultivated !== undefined) {
-    if (data.wild_or_cultivated !== "Wild" && data.wild_or_cultivated !== "Cultivated") {
-      fail(file, `wild_or_cultivated ${JSON.stringify(data.wild_or_cultivated)} must be Wild or Cultivated`);
+    if (!["Wild", "Cultivated", "Not applicable"].includes(data.wild_or_cultivated)) {
+      fail(file, `wild_or_cultivated ${JSON.stringify(data.wild_or_cultivated)} must be Wild, Cultivated or Not applicable`);
     } else if (data.category !== "Nature" && data.category !== "Macro") {
       fail(file, `wild_or_cultivated: is only read on a Nature or Macro page (this one is ${data.category})`);
     }
