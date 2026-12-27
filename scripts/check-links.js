@@ -13,7 +13,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { checkLinks, checkListing } = require("../lib/links.js");
+const { checkLinks, checkListing, isNoindex } = require("../lib/links.js");
 
 const siteDir = path.resolve(process.argv[2] || path.join(__dirname, "..", "_site"));
 const siteOrigin = new URL(require("../src/_data/site.js")().url).origin;
@@ -39,6 +39,18 @@ const pages = [...files]
 const sitemap = files.has("sitemap.xml")
   ? fs.readFileSync(path.join(siteDir, "sitemap.xml"), "utf8")
   : null;
+
+// The search index (Pagefind, npm's `postbuild`): /search/ looks fine without
+// it and finds nothing, so its absence fails here. Only listed photos go in.
+if (!files.has("pagefind/pagefind.js")) {
+  console.error("FAIL  pagefind/pagefind.js: no search index in the built site - did `npm run build` finish?");
+  process.exit(1);
+}
+const leaked = pages.filter((p) => isNoindex(p.html) && /<article[^>]*data-pagefind-body/.test(p.html));
+if (leaked.length) {
+  for (const p of leaked) console.error(`FAIL  ${p.file}: an unlisted page is in the search index`);
+  process.exit(1);
+}
 
 const site = { pages, has: (f) => files.has(f), siteOrigin, sitemap };
 const problems = checkLinks(site);

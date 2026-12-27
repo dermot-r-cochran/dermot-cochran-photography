@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "build": "eleventy",
+    "postbuild": "pagefind --site _site",
     "start": "eleventy --serve",
     "thumbs": "node scripts/make-thumbs.js",
     "check-links": "node scripts/check-links.js",
@@ -24,7 +25,8 @@
   "homepage": "https://github.com/dermot-r-cochran/dermot-cochran-photography#readme",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.5",
-    "gray-matter": "^4.0.3"
+    "gray-matter": "^4.0.3",
+    "pagefind": "~1.5.2"
   },
   "optionalDependencies": {
     "sharp": "^0.35.6"

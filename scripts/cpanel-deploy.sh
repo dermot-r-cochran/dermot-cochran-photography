@@ -86,6 +86,11 @@ main() {
   "$REPOSITORY_ROOT/node_modules/.bin/eleventy" \
     || { echo "FAIL: eleventy build" >&2; exit 1; }
 
+  # The deploy calls eleventy directly, so npm's `postbuild` does not run; the
+  # search page has nothing to search without this.
+  "$REPOSITORY_ROOT/node_modules/.bin/pagefind" --site "$REPOSITORY_ROOT/_site" \
+    || { echo "FAIL: pagefind search index" >&2; exit 1; }
+
   echo "--- 3/5: verify _site/ exists ---"
   test -d "$REPOSITORY_ROOT/_site" \
     || { echo "FAIL: _site/ was not produced by eleventy" >&2; exit 1; }
