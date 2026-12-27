@@ -5,14 +5,13 @@ description: "Licensing for the photographs and the site code."
 ---
 <h1 class="page-title">Licence</h1>
 <p class="page-intro">
-  Copyright &copy; {{ build.copyrightYears }} Dermot R. Cochran, except the portrait on the
-  About page, which is &copy;&nbsp;Declan Clarke. The photographs, with the writing about them, and
+  Copyright &copy; {{ build.copyrightYears }} Dermot R. Cochran. The photographs, with the writing about them, and
   the site code are licensed separately.
 </p>
 
 <h2>Photographs and the writing about them</h2>
 <p>
-  Every photograph on this site except the About portrait, and
+  Every photograph on this site, and
   the writing about them (each photograph's title, alt text and note, and the About page), is
   licensed under
   <strong>Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International</strong>
@@ -33,8 +32,7 @@ description: "Licensing for the photographs and the site code."
 <p>
   The facts on a photograph's page, such as its year, place and category, are not covered,
   since facts cannot be licensed. Third-party images, audio and video follow their own
-  existing licence and copyright. There is one: the portrait on the About page is by Declan
-  Clarke and remains his copyright, so it is not covered by the licence above. Every other
+  existing licence and copyright. At present there are none: every
   photograph on the site is the author's own work.
 </p>
 
