@@ -29,6 +29,10 @@ description: "About Dermot R. Cochran, a Dublin photographer and member of Dubli
   <a href="https://fianilchruinne.com">fianilchruinne.com</a>.
 </p>
 <p>
+  He also makes short films from his photographs, with AI-generated motion and music, at
+  <a href="https://films.dermotcochran.com">films.dermotcochran.com</a>.
+</p>
+<p>
   Two small browser games come from the outings on this site:
   <a href="https://dermot-r-cochran.github.io/photo-safari-tutorial-game/">Photo Safari</a>, a
   tutorial that puts the field's choices to you, and
