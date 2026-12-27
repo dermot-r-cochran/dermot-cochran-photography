@@ -256,14 +256,24 @@ img {
   border-radius: var(--radius);
   background: var(--color-surface);
 }
+/* The slides are stacked, so a slide that is only transparent still takes the
+   click: the last one sat on top and every slide opened its page. Inactive
+   slides are therefore out of reach of the pointer and the Tab key too. The
+   outgoing slide stays visible until its fade ends; the incoming one is
+   visible, and clickable, at once. */
 .home-slideshow__slide {
   position: absolute;
   inset: 0;
   opacity: 0;
-  transition: opacity 600ms ease;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 600ms ease, visibility 0s 600ms;
 }
 .home-slideshow__slide.is-active {
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 600ms ease, visibility 0s;
 }
 .home-slideshow__slide img {
   width: 100%;
