@@ -448,6 +448,13 @@ Wildlife was 65 photos with nothing between it and a 29-photo album. So:
   page, so nesting Blossom under Flowers would have fixed nothing — it had to
   become a sibling under a different parent. `Roses` remains off the table for the
   reason above.
+- **`Acacias` is a sibling of `Trees`, not a child, and a photograph carries one
+  or the other** (Dermot, 27 December 2026: *"Make the split"*). Trees had
+  reached 21 with five acacia frames carrying both words. They keep `Acacias`,
+  and the Trees page links it through `SUBJECT_SEE_ALSO`. *Teide over the Pines*
+  left Trees too: it is a picture of the mountain. That takes Trees to 15. A
+  `Lone Trees` subject was considered and dropped, because it would overlap
+  Acacias.
 - **`Garden Flowers` was added on 21 September 2026, and it sits inside
   `Flowers`.** Dermot's ruling, after I had argued against it: the site already
   draws the wild/cultivated line at `/wild-or-cultivated/`, so a subject on the

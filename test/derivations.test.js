@@ -366,6 +366,8 @@ test("SUBJECT_SEE_ALSO: Birds links the bird kinds without being their parent", 
   assert.deepEqual(subjectsWithParents(["Pigeons and Doves"]), ["Pigeons and Doves"]);
   assert.deepEqual(SUBJECT_SEE_ALSO.Waterbirds, ["Waders", "Cormorants"]);
   assert.deepEqual(SUBJECT_SEE_ALSO.Seabirds, ["Cormorants"]);
+  assert.deepEqual(SUBJECT_SEE_ALSO.Trees, ["Acacias"]);
+  assert.deepEqual(subjectsWithParents(["Acacias"]), ["Acacias"]);
   // see-also is not nesting: a Birds of Prey photo must not roll up into Birds
   assert.deepEqual(subjectsWithParents(["Birds of Prey"]), ["Birds of Prey"]);
 });

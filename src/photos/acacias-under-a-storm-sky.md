@@ -11,7 +11,7 @@ taken: "2025-10-22T16:34:47"
 alt: "Three flat-topped acacias standing on a rise of tall golden grass beneath a heavy dark blue-grey sky"
 order: 153
 competitions: [DCC, WNPA, IPF-Nature]
-subjects: [Storms, Acacias, Trees]
+subjects: [Storms, Acacias]
 ---
 
 The flat tops are not the tree's own idea. Giraffes browse an acacia to a level

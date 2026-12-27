@@ -11,5 +11,5 @@ taken: "2025-10-20T17:35:13"
 alt: "Three acacia trees silhouetted along a ridge against a pale amber dawn sky"
 order: 19
 competitions: [DCC, WNPA, IPF-Nature]
-subjects: [Acacias, Trees, Sunrise and Sunset, Silhouettes]
+subjects: [Acacias, Sunrise and Sunset, Silhouettes]
 ---
