@@ -109,7 +109,8 @@ img {
 }
 .site-nav__list {
   display: flex;
-  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  gap: var(--spacing-xs) var(--spacing-lg);
   list-style: none;
   font-family: var(--font-ui);
 }
@@ -256,14 +257,24 @@ img {
   border-radius: var(--radius);
   background: var(--color-surface);
 }
+/* The slides are stacked, so a slide that is only transparent still takes the
+   click: the last one sat on top and every slide opened its page. Inactive
+   slides are therefore out of reach of the pointer and the Tab key too. The
+   outgoing slide stays visible until its fade ends; the incoming one is
+   visible, and clickable, at once. */
 .home-slideshow__slide {
   position: absolute;
   inset: 0;
   opacity: 0;
-  transition: opacity 600ms ease;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 600ms ease, visibility 0s 600ms;
 }
 .home-slideshow__slide.is-active {
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 600ms ease, visibility 0s;
 }
 .home-slideshow__slide img {
   width: 100%;
@@ -323,6 +334,17 @@ img {
 .home-slideshow__dot.is-active {
   background: var(--color-accent);
 }
+/* Windows high contrast replaces every background with the page's own, which
+   left the dots invisible: there they are outlined, the current one filled. */
+@media (forced-colors: active) {
+  .home-slideshow__dot {
+    border: 1px solid ButtonText;
+  }
+  .home-slideshow__dot.is-active {
+    background: Highlight;
+    border-color: Highlight;
+  }
+}
 /* Pause and play for the automatic advance (WCAG 2.2.2). Hidden until the
    script runs, since without it nothing advances. */
 .home-slideshow__controls {
@@ -348,6 +370,57 @@ img {
 .home-slideshow__pause:hover,
 .home-slideshow__pause:focus-visible {
   color: var(--color-text);
+}
+
+/* --- Search --- */
+.site-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+  font-family: var(--font-ui);
+}
+.site-search__label {
+  flex-basis: 100%;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+.site-search__input {
+  flex: 1 1 12rem;
+  max-width: 28rem;
+  min-width: 0;
+}
+.site-search__input,
+.site-search__button,
+.site-search__more {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--color-text-muted);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-family: var(--font-ui);
+}
+.site-search__button,
+.site-search__more {
+  cursor: pointer;
+}
+.site-search__button:hover,
+.site-search__more:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.site-search__more {
+  display: block;
+  margin: var(--spacing-lg) auto 0;
+}
+.site-search__more[hidden] {
+  display: none;
+}
+.site-search__status {
+  font-family: var(--font-ui);
+  color: var(--color-text-muted);
 }
 
 /* --- Gallery: browse chips, year sections, back to top (#383, ruling 4) --- */
