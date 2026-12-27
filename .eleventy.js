@@ -136,6 +136,7 @@ module.exports = function(eleventyConfig) {
   // Let a photo page link to its own country / wild-or-cultivated bucket
   // without repeating the derivation.
   eleventyConfig.addFilter("countryOf", countryOf);
+  eleventyConfig.addFilter("subjectsWithParents", subjectsWithParents);
   eleventyConfig.addFilter("sharePhoto", sharePhoto);
   eleventyConfig.addFilter("albumDescription", albumDescription);
   eleventyConfig.addFilter("albumSections", albumSections);

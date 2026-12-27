@@ -90,6 +90,7 @@
           <li><a href="/gallery/" {% if "/gallery/" in page.url %}aria-current="page"{% endif %}>Gallery</a></li>
           <li><a href="/albums/" {% if "/albums/" in page.url %}aria-current="page"{% endif %}>Albums</a></li>
           <li><a href="/about/" {% if "/about/" in page.url %}aria-current="page"{% endif %}>About</a></li>
+          <li><a href="/search/" {% if page.url == "/search/" %}aria-current="page"{% endif %}>Search</a></li>
         </ul>
       </nav>
     </div>
@@ -134,6 +135,9 @@
   <script src="/js/site.js?v={{ build.siteJsVersion }}" defer></script>
   {% if page.url == "/" %}
   <script src="/js/slideshow.js?v={{ build.slideshowVersion }}" defer></script>
+  {% endif %}
+  {% if page.url == "/search/" %}
+  <script src="/js/search.js?v={{ build.searchVersion }}" defer></script>
   {% endif %}
 </body>
 </html>

@@ -41,7 +41,8 @@
       if (PHOTO.test(path) && items.indexOf(path) === -1) items.push(path);
     }
     var heading = document.querySelector(".page-title");
-    var set = { url: location.pathname, title: heading ? heading.textContent.trim() : document.title, items: items };
+    // `back` keeps the ?q= of a search, which the referrer check must not see.
+    var set = { url: location.pathname, back: location.pathname + location.search, title: heading ? heading.textContent.trim() : document.title, items: items };
     try { sessionStorage.setItem(KEY, JSON.stringify(set)); } catch (e) { /* storage off: Gallery order */ }
   }
   document.addEventListener("click", remember);
@@ -74,7 +75,7 @@
     var slug = parts[parts.length - 2];
     var backs = document.querySelectorAll(".photo-nav__back");
     for (var b = 0; b < backs.length; b++) {
-      backs[b].setAttribute("href", set.url + "#p-" + slug);
+      backs[b].setAttribute("href", (set.back || set.url) + "#p-" + slug);
       backs[b].textContent = "← Back to " + set.title;
     }
   }

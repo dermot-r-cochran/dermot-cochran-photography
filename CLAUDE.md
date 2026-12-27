@@ -1079,6 +1079,17 @@ it.
   and the photo pages' previous, next and Back, which follow the set the
   visitor came from), `slideshow.js` on the home page.
 
+- **The site's own search is Pagefind** (since 27 December 2026, Dermot's
+  *"Add search"*). `/search/` (`src/search/index.md`, `src/js/search.js`)
+  searches the listed photo pages: title, alt text, note, award and the meta
+  rows, plus each subject's parents. An unlisted page carries no
+  `data-pagefind-body`, so it is never a result. The index is built after
+  Eleventy by npm's `postbuild`, and by its own line in
+  `scripts/cpanel-deploy.sh`, which does not go through npm;
+  `npm run check-links` fails if it is missing or holds an unlisted page.
+  The CSP carries `'wasm-unsafe-eval'` for it. A new row in `photo.njk`
+  needs `data-pagefind-ignore` on its label, or the label matches every page.
+
 - **Image search reads two things the page never shows** (since 7 November
   2026, Dermot's *"Yes, photography first"*). Each listed photo's sitemap
   entry names its image (`src/sitemap.njk`, Google's image-sitemap

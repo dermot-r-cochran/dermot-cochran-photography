@@ -9,7 +9,11 @@ eleventyComputed:
   # invent something, and the formula is better than an empty tag.
   description: "{{ description if description else title + ' — ' + category + ' photograph, ' + location + ', ' + year + '.' }}"
 ---
-<article class="photo-detail">
+{# What the site's own search reads (/search/, Pagefind): this article, for a
+   listed photo only, so an unlisted page is never a result. The picture's
+   alt text is indexed; the row labels, navigation and licence line are
+   not, or "natural" and "licence" would match every page. #}
+<article class="photo-detail"{% if not unlisted %} data-pagefind-body{% endif %}>
   {# A panel picture (`panels:` in front matter) is also cut into one slice per
      panel from the same JPEG, stacked; the CSS shows the strip on a wide
      screen and the stack on a narrow one, never both. The hidden one is
@@ -17,7 +21,7 @@ eleventyComputed:
      rationale: lib/panels.js. #}
   {# A 2400 px copy, where one exists, for high-density screens (#383). #}
   {% set srcset = image | photoSrcset %}
-  <img class="photo-detail__image{% if panels %} photo-detail__image--strip{% endif %}" src="/images/photos/{{ image }}"{% if srcset %} srcset="{{ srcset }}" sizes="(max-width: 1100px) calc(100vw - 4rem), 1036px"{% endif %} alt="{{ alt }}" />
+  <img class="photo-detail__image{% if panels %} photo-detail__image--strip{% endif %}" src="/images/photos/{{ image }}"{% if srcset %} srcset="{{ srcset }}" sizes="(max-width: 1100px) calc(100vw - 4rem), 1036px"{% endif %} alt="{{ alt }}" data-file="{{ image }}"{% if tile_position %} data-tile="{{ tile_position }}"{% endif %}{% if panels %} data-whole="1"{% endif %} data-pagefind-index-attrs="alt" data-pagefind-meta="alt[alt], file[data-file]{% if tile_position %}, tile[data-tile]{% endif %}{% if panels %}, whole[data-whole]{% endif %}" />
   {% if panels %}
   <div class="photo-detail__panels" role="img" aria-label="{{ alt }}">
     {% for s in image | panelSlices(panels) %}
@@ -31,7 +35,7 @@ eleventyComputed:
      in no list, so it carries only the way back. #}
   {% set near = collections.photos | galleryNeighbours(page.url) %}
   {% set backHref = "/gallery/#p-" + page.fileSlug if near else "/gallery/" %}
-  <nav class="photo-nav" aria-label="Photographs">
+  <nav class="photo-nav" aria-label="Photographs" data-pagefind-ignore>
     <a class="photo-nav__prev" rel="prev"{% if near and near.prev %} href="{{ near.prev.url }}"{% else %} hidden{% endif %}>← Previous</a>
     <a class="photo-nav__back" href="{{ backHref }}">← Back to Gallery</a>
     <a class="photo-nav__next" rel="next"{% if near and near.next %} href="{{ near.next.url }}"{% else %} hidden{% endif %}>Next →</a>
@@ -65,26 +69,27 @@ eleventyComputed:
     </div>
     {% endif %}
     <div class="photo-meta__row">
-      <dt>Category</dt>
+      <dt data-pagefind-ignore>Category</dt>
       <dd>{% if collections.photoCategorys | hasGroup(category) %}<a href="/category/{{ category | slugify }}/">{{ category }}</a>{% else %}{{ category }}{% endif %}</dd>
     </div>
     {% if subjects and subjects.length %}
     <div class="photo-meta__row">
-      <dt>Subjects</dt>
-      <dd>{% for s in subjects %}{% if collections.photoSubjects | hasGroup(s) %}<a href="/subjects/{{ s | slugify }}/">{{ s }}</a>{% else %}{{ s }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+      <dt data-pagefind-ignore>Subjects</dt>
+      {# The wider subject too, so a search for Seabirds finds a page tagged Gulls. #}
+      <dd data-subjects="{{ subjects | subjectsWithParents | join(', ') }}" data-pagefind-index-attrs="data-subjects">{% for s in subjects %}{% if collections.photoSubjects | hasGroup(s) %}<a href="/subjects/{{ s | slugify }}/">{{ s }}</a>{% else %}{{ s }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</dd>
     </div>
     {% endif %}
     {% set grown = { category: category, competitions: competitions, wild_or_cultivated: wild_or_cultivated } | wildOrCultivated %}
     {% if grown %}
     <div class="photo-meta__row">
-      <dt>Wild or cultivated</dt>
+      <dt data-pagefind-ignore>Wild or cultivated</dt>
       <dd>{% if collections.photoWildOrCultivated | hasGroup(grown) %}<a href="/wild-or-cultivated/{{ grown | slugify }}/">{{ grown }}</a>{% else %}{{ grown }}{% endif %}</dd>
     </div>
     {% endif %}
     {% set place = { category: category, competitions: competitions, setting: setting } | naturalOrBuilt %}
     {% if place %}
     <div class="photo-meta__row">
-      <dt>Natural or built</dt>
+      <dt data-pagefind-ignore>Natural or built</dt>
       <dd>{% if collections.photoNaturalOrBuilt | hasGroup(place) %}<a href="/natural-or-built/{{ place | slugify }}/">{{ place }}</a>{% else %}{{ place }}{% endif %}</dd>
     </div>
     {% endif %}
@@ -96,7 +101,7 @@ eleventyComputed:
     {% set parts = location.split(", ") %}
     {% set lastPart = parts[parts.length - 1] %}
     <div class="photo-meta__row">
-      <dt>Location</dt>
+      <dt data-pagefind-ignore>Location</dt>
       <dd>
         {%- if parts.length > 1 and country == lastPart -%}
           {%- set place = parts.slice(0, -1).join(", ") -%}
@@ -108,12 +113,12 @@ eleventyComputed:
       </dd>
     </div>
     <div class="photo-meta__row">
-      <dt>Year</dt>
+      <dt data-pagefind-ignore>Year</dt>
       <dd>{% if collections.photoYears | hasGroup(year) %}<a href="/year/{{ year }}/">{{ year }}</a>{% else %}{{ year }}{% endif %}</dd>
     </div>
     {% if album %}
     <div class="photo-meta__row">
-      <dt>Album</dt>
+      <dt data-pagefind-ignore>Album</dt>
       <dd>{% if collections.photoAlbums | hasGroup(album) %}<a href="/albums/{{ album | slugify }}/">{{ album }}</a>{% else %}{{ album }}{% endif %}</dd>
     </div>
     {% endif %}
@@ -122,17 +127,17 @@ eleventyComputed:
        `moment:` key; unlisted pages are never linked (lib/derivations.js). #}
     {% set alsoFrom = collections.photos | momentSiblings(moment, page.url) %}
     {% if alsoFrom.length %}
-    <div class="photo-meta__row">
+    <div class="photo-meta__row" data-pagefind-ignore>
       <dt>Also from this moment</dt>
       <dd>{% for p in alsoFrom %}<a href="{{ p.url }}">{{ p.data.title }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
     </div>
     {% endif %}
   </dl>
-  <p class="photo-license">
+  <p class="photo-license" data-pagefind-ignore>
     © {{ copyrightYear }} Dermot R. Cochran — licensed under
     <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.
   </p>
-  <p><a class="photo-nav__back" href="{{ backHref }}">← Back to Gallery</a></p>
+  <p data-pagefind-ignore><a class="photo-nav__back" href="{{ backHref }}">← Back to Gallery</a></p>
 </article>
 {# What a search engine reads about the photograph: creator, licence, place
    and derived keywords (lib/structured-data.js). Image search shows the credit
