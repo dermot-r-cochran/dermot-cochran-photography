@@ -4,11 +4,6 @@ title: "About"
 description: "About Dermot R. Cochran, a Dublin photographer and member of Dublin Camera Club, and how this site is made."
 ---
 <h1 class="page-title">About</h1>
-<figure class="about-portrait">
-  <img src="/images/about/dermot-cochran-portrait.jpg" width="800" height="1000"
-       alt="Head-and-shoulders portrait of Dermot Cochran in glasses and a blue rain jacket, smiling at the camera in front of a dark green hedge">
-  <figcaption>Photograph &copy;&nbsp;Declan Clarke, Dublin Camera Club.</figcaption>
-</figure>
 <p class="page-intro">
   Dermot R. Cochran photographs wildlife, nature and landscape, mostly in and around Dublin
   and its coast, and on trips further afield: Kenya, Tenerife, Scandinavia.
@@ -58,7 +53,6 @@ description: "About Dermot R. Cochran, a Dublin photographer and member of Dubli
 
 <h2>Licensing</h2>
 <p>
-  Photographs on this site, apart from the portrait above, and the writing about them,
-  are licensed under CC BY-NC-ND 4.0; the
+  Photographs on this site, and the writing about them, are licensed under CC BY-NC-ND 4.0; the
   site's own code is MIT-licensed. The <a href="/license/">Licence page</a> has the full terms.
 </p>
