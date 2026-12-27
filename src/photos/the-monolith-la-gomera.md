@@ -8,7 +8,7 @@ album: "Tenerife, January 2026"
 image: "the-monolith-la-gomera.jpg"
 alt: "A sheer tower of grey volcanic rock rising from pine-covered slopes, with a deep green valley of terraced fields falling away to the right and the sea on the horizon"
 order: 257
-setting: "Altered"
+setting: "Natural"
 competitions: [DCC, WNPA]
 subjects: [Mountains]
 source: "103TNRFE/DSC_7941.NEF"
